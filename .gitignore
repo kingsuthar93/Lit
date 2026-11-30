@@ -1,0 +1,4 @@
+backend/public_html/lpx/config.php
+backend/public_html/lpx/installed.lock
+backend/public_html/lpx/cache/
+*.sqlite

@@ -1,0 +1,574 @@
+{
+ "categories": [
+  {
+   "slug": "emob",
+   "name": "E-Mobility",
+   "subtitle": "Electric scooter & bike batteries",
+   "description": "NMC lithium-ion packs for electric scooters and bikes, built in multiple capacities to match motor power and daily range.",
+   "url": "/products/e-mobility",
+   "image": "/uploads/products/cat-emob.webp",
+   "sort": 1
+  },
+  {
+   "slug": "3w",
+   "name": "3-Wheeler",
+   "subtitle": "E-rickshaw & e-loader batteries",
+   "description": "LiFePO₄ packs for e-rickshaws and loaders, built for long commercial working days.",
+   "url": "/products/3-wheeler",
+   "image": "/uploads/products/cat-3w.webp",
+   "sort": 2
+  },
+  {
+   "slug": "inv",
+   "name": "Inverter & Solar",
+   "subtitle": "Home, office & solar storage",
+   "description": "LiFePO₄ batteries for inverters and solar systems, for homes, shops and offices.",
+   "url": "/products/inverter",
+   "image": "/uploads/products/cat-inv.webp",
+   "sort": 3
+  },
+  {
+   "slug": "port",
+   "name": "Portable Power",
+   "subtitle": "Power banks & portable inverters",
+   "description": "Carry-anywhere lithium power for travel, outdoors, events and home backup.",
+   "url": "/products/portable",
+   "image": "/uploads/products/cat-port.webp",
+   "sort": 4
+  },
+  {
+   "slug": "cycle",
+   "name": "E-Cycle",
+   "subtitle": "Electric cycle batteries",
+   "description": "Compact packs for electric cycles, matched to motor, frame space and riding needs.",
+   "url": "/products/e-cycle",
+   "image": "/uploads/products/cat-cycle.webp",
+   "sort": 5
+  },
+  {
+   "slug": "med",
+   "name": "Medical",
+   "subtitle": "Batteries for medical devices",
+   "description": "Small-format lithium cells and packs for medical equipment, with support on compatibility.",
+   "url": "/products/medical",
+   "image": "/uploads/products/cat-med.webp",
+   "sort": 6
+  },
+  {
+   "slug": "custom",
+   "name": "Custom Packs",
+   "subtitle": "Built to your specification",
+   "description": "Lithium-ion and LiFePO₄ packs built to your voltage, capacity, dimensions and connector needs.",
+   "url": "/products/custom",
+   "image": "",
+   "sort": 7
+  }
+ ],
+ "products": [
+  {
+   "cat": "emob",
+   "name": "48V Electric Bike Battery",
+   "slug": "48v-electric-bike-battery",
+   "sku": "LITPAX-48V",
+   "badge": "48V",
+   "application": "Electric scooters & bikes",
+   "image": "/uploads/products/48v-electric-bike-battery.webp",
+   "url": "/products/electric-bike-battery-48v",
+   "specs": [
+    [
+     "Configuration",
+     "13S · 9P to 20P"
+    ],
+    [
+     "Chemistry",
+     "NMC lithium-ion (18650)"
+    ],
+    [
+     "Capacity",
+     "Multiple Ah options"
+    ],
+    [
+     "Cycle life",
+     "800–1200 cycles"
+    ],
+    [
+     "Warranty",
+     "12–36 months"
+    ]
+   ],
+   "sort": 1
+  },
+  {
+   "cat": "emob",
+   "name": "60V Electric Bike Battery",
+   "slug": "60v-electric-bike-battery",
+   "sku": "LITPAX-60V",
+   "badge": "60V",
+   "application": "Electric scooters & bikes",
+   "image": "/uploads/products/60v-electric-bike-battery.webp",
+   "url": "/products/electric-bike-battery-60v",
+   "specs": [
+    [
+     "Configuration",
+     "16S · 9P to 20P"
+    ],
+    [
+     "Chemistry",
+     "NMC lithium-ion (18650)"
+    ],
+    [
+     "Capacity",
+     "Multiple Ah options"
+    ],
+    [
+     "Cycle life",
+     "800–1200 cycles"
+    ],
+    [
+     "Warranty",
+     "12–36 months"
+    ]
+   ],
+   "sort": 2
+  },
+  {
+   "cat": "emob",
+   "name": "74V Electric Bike Battery",
+   "slug": "74v-electric-bike-battery",
+   "sku": "LITPAX-74V",
+   "badge": "74V",
+   "application": "High-speed scooters (72V class)",
+   "image": "/uploads/products/74v-electric-bike-battery.webp",
+   "url": "/products/electric-bike-battery-74v",
+   "specs": [
+    [
+     "Configuration",
+     "20S · 9P to 20P"
+    ],
+    [
+     "Chemistry",
+     "NMC lithium-ion (18650)"
+    ],
+    [
+     "Capacity",
+     "Multiple Ah options"
+    ],
+    [
+     "Cycle life",
+     "800–1200 cycles"
+    ],
+    [
+     "Warranty",
+     "12–36 months"
+    ]
+   ],
+   "sort": 3
+  },
+  {
+   "cat": "3w",
+   "name": "51.2V E-Rickshaw Battery",
+   "slug": "51-2v-e-rickshaw-battery",
+   "sku": "LITPAX-51.2V",
+   "badge": "51.2V",
+   "application": "Standard & long-range e-rickshaws",
+   "image": "/uploads/products/51-2v-e-rickshaw-battery.webp",
+   "url": "/products/electric-rikshaw-battery-51-2v",
+   "specs": [
+    [
+     "Configuration",
+     "16S LiFePO₄"
+    ],
+    [
+     "Capacity",
+     "105 Ah / 150 Ah"
+    ],
+    [
+     "Energy",
+     "5.37 / 7.68 kWh"
+    ],
+    [
+     "Cycle life",
+     ">4000 @ 80% DOD"
+    ],
+    [
+     "Protection",
+     "IP65 · 36-month warranty"
+    ]
+   ],
+   "sort": 4
+  },
+  {
+   "cat": "3w",
+   "name": "60V E-Rickshaw Battery",
+   "slug": "60v-e-rickshaw-battery",
+   "sku": "LITPAX-60V",
+   "badge": "60V",
+   "application": "High-power e-rickshaws & loaders",
+   "image": "/uploads/products/60v-e-rickshaw-battery.webp",
+   "url": "/products/electric-rikshaw-battery-60v",
+   "specs": [
+    [
+     "Configuration",
+     "19S LiFePO₄"
+    ],
+    [
+     "Capacity",
+     "105 Ah / 150 Ah"
+    ],
+    [
+     "Charge voltage",
+     "69.35 V"
+    ],
+    [
+     "Cycle life",
+     ">4000 cycles"
+    ],
+    [
+     "Protection",
+     "IP65 · Smart BMS"
+    ]
+   ],
+   "sort": 5
+  },
+  {
+   "cat": "inv",
+   "name": "12.8V (12V) Inverter Battery",
+   "slug": "12-8v-12v-inverter-battery",
+   "sku": "LITPAX-12.8V",
+   "badge": "12.8V",
+   "application": "Single-battery home inverters & solar",
+   "image": "/uploads/products/12-8v-12v-inverter-battery.webp",
+   "url": "/products/inverter-battery-12-8v",
+   "specs": [
+    [
+     "Chemistry",
+     "LiFePO₄"
+    ],
+    [
+     "Capacity",
+     "Multiple Ah options"
+    ],
+    [
+     "Life",
+     "3000 cycles"
+    ],
+    [
+     "Self-discharge",
+     "~1% per month"
+    ],
+    [
+     "Weight (100 Ah)",
+     "12 kg"
+    ]
+   ],
+   "sort": 6
+  },
+  {
+   "cat": "inv",
+   "name": "25.6V (24V) Inverter Battery",
+   "slug": "25-6v-24v-inverter-battery",
+   "sku": "LITPAX-25.6V",
+   "badge": "25.6V",
+   "application": "24V home & office inverters",
+   "image": "/uploads/products/25-6v-24v-inverter-battery.webp",
+   "url": "/products/inverter-battery-25-6v",
+   "specs": [
+    [
+     "Chemistry",
+     "LiFePO₄ prismatic · 8S"
+    ],
+    [
+     "Capacity",
+     "100 / 150 / 200 / 300 Ah"
+    ],
+    [
+     "Usable depth",
+     "95% DOD"
+    ],
+    [
+     "Self-discharge",
+     "~1% per month"
+    ],
+    [
+     "Replaces",
+     "Two 12V lead-acid batteries"
+    ]
+   ],
+   "sort": 7
+  },
+  {
+   "cat": "inv",
+   "name": "51.2V (48V) Inverter Battery",
+   "slug": "51-2v-48v-inverter-battery",
+   "sku": "LITPAX-51.2V",
+   "badge": "51.2V",
+   "application": "48V solar & hybrid inverters",
+   "image": "/uploads/products/51-2v-48v-inverter-battery.webp",
+   "url": "/products/inverter-battery-51-2v",
+   "specs": [
+    [
+     "Chemistry",
+     "LiFePO₄ · 16S"
+    ],
+    [
+     "Capacity",
+     "100 / 150 / 200 / 300 Ah"
+    ],
+    [
+     "Works with",
+     "Popular 48V hybrid inverters"
+    ],
+    [
+     "Self-discharge",
+     "~1% per month"
+    ],
+    [
+     "Use",
+     "Solar & large backup systems"
+    ]
+   ],
+   "sort": 8
+  },
+  {
+   "cat": "port",
+   "name": "Portable Inverter 1000W",
+   "slug": "portable-inverter-1000w",
+   "sku": "LITPAX PORTABLE 1000W",
+   "badge": "1000W",
+   "application": "Home backup, outdoors, shops & farms",
+   "image": "/uploads/products/portable-inverter-1000w.webp",
+   "url": "/products/portable-inverter-1000w",
+   "specs": [
+    [
+     "Battery",
+     "2 kWh built-in"
+    ],
+    [
+     "Output",
+     "AC socket + USB"
+    ],
+    [
+     "Charging",
+     "Solar + wall (AC)"
+    ],
+    [
+     "Display",
+     "4-step battery level"
+    ],
+    [
+     "Build",
+     "Metal case, carry handle"
+    ]
+   ],
+   "sort": 9
+  },
+  {
+   "cat": "port",
+   "name": "311Wh Portable Power Bank",
+   "slug": "311wh-portable-power-bank",
+   "sku": "LITPAX-PORTABLE-311WH",
+   "badge": "311Wh",
+   "application": "Laptops, cameras, CPAP & travel",
+   "image": "/uploads/products/311wh-portable-power-bank.webp",
+   "url": "/products/portable",
+   "specs": [
+    [
+     "Capacity",
+     "84,150 mAh (311 Wh)"
+    ],
+    [
+     "AC output",
+     "150 W"
+    ],
+    [
+     "Protection",
+     "Smart power-management IC"
+    ],
+    [
+     "In the box",
+     "Charger, AC inverter, manual"
+    ],
+    [
+     "Warranty",
+     "60 months"
+    ]
+   ],
+   "sort": 10
+  },
+  {
+   "cat": "cycle",
+   "name": "25.6V Electric Cycle Battery",
+   "slug": "25-6v-electric-cycle-battery",
+   "sku": "",
+   "badge": "25.6V",
+   "application": "Electric cycles",
+   "image": "",
+   "url": "/products/e-cycle",
+   "specs": [
+    [
+     "Chemistry",
+     "Lithium-ion"
+    ],
+    [
+     "Capacity",
+     "Multiple Ah options"
+    ],
+    [
+     "Fitment",
+     "Matched to your motor & frame"
+    ]
+   ],
+   "sort": 11
+  },
+  {
+   "cat": "cycle",
+   "name": "36V Electric Cycle Battery",
+   "slug": "36v-electric-cycle-battery",
+   "sku": "",
+   "badge": "36V",
+   "application": "Electric cycles",
+   "image": "",
+   "url": "/products/e-cycle",
+   "specs": [
+    [
+     "Chemistry",
+     "Lithium-ion"
+    ],
+    [
+     "Capacity",
+     "Multiple Ah options"
+    ],
+    [
+     "Fitment",
+     "Matched to your motor & frame"
+    ]
+   ],
+   "sort": 12
+  },
+  {
+   "cat": "med",
+   "name": "3.2V Lithium Battery",
+   "slug": "3-2v-lithium-battery",
+   "sku": "",
+   "badge": "3.2V",
+   "application": "Medical equipment",
+   "image": "",
+   "url": "/products/medical",
+   "specs": [
+    [
+     "Format",
+     "Cell or small pack"
+    ],
+    [
+     "Capacity",
+     "Multiple Ah options"
+    ],
+    [
+     "Support",
+     "Device compatibility help"
+    ]
+   ],
+   "sort": 13
+  },
+  {
+   "cat": "med",
+   "name": "3.7V Lithium Battery",
+   "slug": "3-7v-lithium-battery",
+   "sku": "",
+   "badge": "3.7V",
+   "application": "Medical equipment",
+   "image": "",
+   "url": "/products/medical",
+   "specs": [
+    [
+     "Format",
+     "Cell or small pack"
+    ],
+    [
+     "Capacity",
+     "Multiple Ah options"
+    ],
+    [
+     "Support",
+     "Device compatibility help"
+    ]
+   ],
+   "sort": 14
+  },
+  {
+   "cat": "med",
+   "name": "7.4V Lithium Battery",
+   "slug": "7-4v-lithium-battery",
+   "sku": "",
+   "badge": "7.4V",
+   "application": "Medical equipment",
+   "image": "",
+   "url": "/products/medical",
+   "specs": [
+    [
+     "Format",
+     "Cell or small pack"
+    ],
+    [
+     "Capacity",
+     "Multiple Ah options"
+    ],
+    [
+     "Support",
+     "Device compatibility help"
+    ]
+   ],
+   "sort": 15
+  },
+  {
+   "cat": "med",
+   "name": "11.1V Lithium Battery",
+   "slug": "11-1v-lithium-battery",
+   "sku": "",
+   "badge": "11.1V",
+   "application": "Medical equipment",
+   "image": "",
+   "url": "/products/medical",
+   "specs": [
+    [
+     "Format",
+     "Cell or small pack"
+    ],
+    [
+     "Capacity",
+     "Multiple Ah options"
+    ],
+    [
+     "Support",
+     "Device compatibility help"
+    ]
+   ],
+   "sort": 16
+  },
+  {
+   "cat": "med",
+   "name": "14.8V Lithium Battery",
+   "slug": "14-8v-lithium-battery",
+   "sku": "",
+   "badge": "14.8V",
+   "application": "Medical equipment",
+   "image": "",
+   "url": "/products/medical",
+   "specs": [
+    [
+     "Format",
+     "Cell or small pack"
+    ],
+    [
+     "Capacity",
+     "Multiple Ah options"
+    ],
+    [
+     "Support",
+     "Device compatibility help"
+    ]
+   ],
+   "sort": 17
+  }
+ ]
+}

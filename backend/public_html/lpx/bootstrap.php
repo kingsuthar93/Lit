@@ -114,17 +114,18 @@ function base_url(): string
 /* ---------------- settings ---------------- */
 function setting(string $k, string $default = ''): string
 {
-    static $cache = null;
-    if ($cache === null) {
-        $cache = [];
-        try { foreach (rows('SELECT k, v FROM settings') as $r) $cache[$r['k']] = (string) $r['v']; } catch (Throwable $e) {}
+    if (!isset($GLOBALS['lpx_settings'])) {
+        $GLOBALS['lpx_settings'] = [];
+        try { foreach (rows('SELECT k, v FROM settings') as $r) $GLOBALS['lpx_settings'][$r['k']] = (string) $r['v']; } catch (Throwable $e) {}
     }
-    return array_key_exists($k, $cache) && $cache[$k] !== '' ? $cache[$k] : $default;
+    $c = $GLOBALS['lpx_settings'];
+    return array_key_exists($k, $c) && $c[$k] !== '' ? $c[$k] : $default;
 }
 function set_setting(string $k, string $v): void
 {
     if (row('SELECT k FROM settings WHERE k = ?', [$k])) q('UPDATE settings SET v = ? WHERE k = ?', [$v, $k]);
     else q('INSERT INTO settings (k, v) VALUES (?, ?)', [$k, $v]);
+    if (isset($GLOBALS['lpx_settings'])) $GLOBALS['lpx_settings'][$k] = $v;
 }
 
 /* ---------------- session, CSRF, auth ---------------- */

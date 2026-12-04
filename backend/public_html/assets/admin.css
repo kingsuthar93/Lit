@@ -68,7 +68,7 @@ table.tbl{width:100%;border-collapse:collapse;font-size:14px}
 input,select,textarea{font:14.5px Arial,Helvetica,sans-serif;color:var(--navy);padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;width:100%}
 textarea{resize:vertical;min-height:90px}
 input:focus,select:focus,textarea:focus{outline:2px solid rgba(238,92,94,.35);border-color:var(--coral)}
-input[type=checkbox]{width:auto}
+input[type=checkbox],input[type=radio]{width:auto;flex:none;margin-top:3px}
 .check{flex-direction:row!important;align-items:center;gap:8px!important;font-weight:400!important}
 fieldset{border:1px solid var(--line);border-radius:14px;padding:14px 16px 16px;margin:0;display:grid;gap:12px}
 legend{font-weight:700;padding:0 6px}

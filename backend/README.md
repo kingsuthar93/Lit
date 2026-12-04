@@ -10,6 +10,7 @@ Your designed website plus a private admin panel at `/admin/` for enquiries, dea
 | **Dealers** | Applications from the new `/dealers` page. Approve, add notes, and choose who appears in the public dealer list. |
 | **Products** | Edit name, photo, badge, key specs and order. The online catalogue (`/catalogue`) rebuilds from these records straight away. |
 | **Blog** | Write, schedule and publish articles at `/blog`, with cover image and SEO fields. Five starter articles are published on install (lithium vs lead-acid, 51.2V 150Ah guide, 51.2V or 60V, inverter backup sizing, environmental impact). |
+| **AI writer** | Writes blog articles from a keyword queue with the Claude API: 6 a week by default (one a day, Mon–Sat). 60 researched keywords are preloaded (10 weeks, 6 in Hindi). Facts about Litpax come only from your product records; no prices, certifications or statistics are invented, and only links to your own pages are kept. Drafts go to review by default, or switch to auto-publish. Rankings tab imports Google Search Console positions. |
 | **SEO** | Title, description, share image and noindex for every page, plus redirects, `robots.txt` and an automatic `sitemap.xml`. Structured data for Google (Organization, WebSite, LocalBusiness, breadcrumbs, blog articles) is added automatically with your live domain. A "needs attention" list flags weak titles and descriptions. |
 | **Settings** | Change phone and WhatsApp numbers once and they update on every page. Alert emails, top banner, Google Analytics 4 and Search Console. |
 | **Team** | Separate logins with roles, plus an activity log of who changed what. |
@@ -61,6 +62,16 @@ public_html/
 Each page still opens WhatsApp exactly as before. `assets/forms.js` adds one step: just before WhatsApp opens, it sends the same details to `api/enquiry.php` in the background. If the server is ever down, the visitor's WhatsApp still works; you only miss the saved copy. Taps on call, WhatsApp, email and directions links are counted (no personal data) so the dashboard can show which pages bring calls.
 
 Protection: per-IP rate limits, duplicate detection (double taps within 3 minutes are merged), honeypot field on the dealer form, same-site check on the API, CSRF tokens on every admin form, login lockout after 5 wrong passwords in 15 minutes, hashed passwords, and uploads limited to real JPG/PNG/WebP/GIF images up to 6 MB.
+
+## AI writer setup (10 minutes)
+
+1. Create a Claude API key at console.anthropic.com → API keys, and add a payment method there. Each article is one API call.
+2. Admin → **AI writer → Settings**: paste the key, choose the days and weekly number, tick **Write articles automatically**, and choose **Save as draft for review** (recommended) or **Publish straight away**.
+3. cPanel → **Cron Jobs** → **Once Per Hour**, with the command shown on that settings page (`php /home/USER/public_html/lpx/cron.php`). No cron? Use the secret web address shown there with any external cron service.
+4. Each article triggers an email to the alert addresses. Review drafts under **Blog → Drafts**.
+5. Every month, export **Performance → Queries** from Google Search Console and upload `Queries.csv` in **AI writer → Rankings**. It updates positions and lists other searches you appear for, which you can add to the queue in one click.
+
+PHP needs the cURL extension (on by default on most cPanel hosts).
 
 ## Things to know
 

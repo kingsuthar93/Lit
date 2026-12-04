@@ -31,6 +31,8 @@ function lpx_install(array $in): void
     lpx_config($cfg);
 
     lpx_seed();
+    require_once LPX_DIR . '/migrate.php';
+    lpx_migrate();
     if (!row('SELECT id FROM users WHERE email = ?', [strtolower($in['email'])])) {
         insert('users', ['name' => $in['name'], 'email' => strtolower($in['email']), 'pass' => password_hash($in['pass'], PASSWORD_DEFAULT), 'role' => 'admin', 'active' => 1, 'created_at' => now()]);
     }

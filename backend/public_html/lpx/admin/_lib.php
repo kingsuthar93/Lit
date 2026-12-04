@@ -65,6 +65,7 @@ function ico(string $n): string
         'phone' => '<path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/>',
         'dl' => '<path d="M12 3v12m0 0-4-4m4 4 4-4M4 21h16"/>',
         'plus' => '<path d="M12 5v14M5 12h14"/>',
+        'spark' => '<path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4z"/><path d="M19 15l.7 2.3L22 18l-2.3.7L19 21l-.7-2.3L16 18l2.3-.7z"/>',
     ][$n] ?? '';
     return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' . $p . '</svg>';
 }
@@ -84,6 +85,7 @@ function adm_head(string $title, string $active): void
             ['products', 'Products', 'box', 'products', 0],
             ['categories', 'Categories', 'tag', 'products', 0],
             ['posts', 'Blog', 'pen', 'blog', 0],
+            ['ai', 'AI writer', 'spark', 'blog', 0],
             ['seo', 'SEO & pages', 'search', 'seo', 0],
             ['redirects', 'Redirects', 'route', 'seo', 0],
         ],

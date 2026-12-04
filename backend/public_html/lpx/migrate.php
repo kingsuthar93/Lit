@@ -1,0 +1,93 @@
+<?php
+/** Database upgrades after the first install. Safe to call on every admin load. */
+declare(strict_types=1);
+
+const LPX_DB_VERSION = 2;
+
+function lpx_exec_sql(string $sql): void
+{
+    $driver = lpx_config()['driver'] ?? 'mysql';
+    if ($driver === 'sqlite') {
+        $sql = str_replace('INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY', 'INTEGER PRIMARY KEY AUTOINCREMENT', $sql);
+        $sql = str_replace(['MEDIUMTEXT', 'INT UNSIGNED'], ['TEXT', 'INTEGER'], $sql);
+    }
+    foreach (array_filter(array_map('trim', explode(';', $sql))) as $stmt) {
+        if ($driver !== 'sqlite' && stripos($stmt, 'CREATE TABLE') === 0) $stmt .= ' ENGINE=InnoDB DEFAULT CHARSET=utf8mb4';
+        db()->exec($stmt);
+    }
+}
+
+function lpx_migrate(): void
+{
+    $v = (int) setting('db_version', '1');
+    if ($v >= LPX_DB_VERSION) return;
+
+    if ($v < 2) {
+        // AI blog writer: keyword queue, run log, post source
+        lpx_exec_sql("
+CREATE TABLE keywords (
+  id INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+  keyword VARCHAR(190) NOT NULL,
+  title VARCHAR(255) NOT NULL DEFAULT '',
+  cluster VARCHAR(40) NOT NULL DEFAULT '',
+  intent VARCHAR(20) NOT NULL DEFAULT '',
+  language VARCHAR(5) NOT NULL DEFAULT 'en',
+  priority INT NOT NULL DEFAULT 2,
+  week INT NOT NULL DEFAULT 0,
+  target_page VARCHAR(255) NOT NULL DEFAULT '',
+  competitors TEXT NULL,
+  status VARCHAR(20) NOT NULL DEFAULT 'queued',
+  attempts INT NOT NULL DEFAULT 0,
+  post_id INT UNSIGNED NULL,
+  position DECIMAL(6,1) NULL,
+  clicks INT NULL,
+  impressions INT NULL,
+  position_at DATETIME NULL,
+  created_at DATETIME NOT NULL,
+  updated_at DATETIME NOT NULL
+);
+CREATE UNIQUE INDEX kw_keyword ON keywords (keyword);
+CREATE INDEX kw_status ON keywords (status, week, priority);
+CREATE TABLE ai_runs (
+  id INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+  keyword_id INT UNSIGNED NULL,
+  post_id INT UNSIGNED NULL,
+  status VARCHAR(20) NOT NULL,
+  trigger_by VARCHAR(20) NOT NULL DEFAULT 'schedule',
+  message TEXT NULL,
+  tokens_in INT NULL,
+  tokens_out INT NULL,
+  created_at DATETIME NOT NULL
+);
+CREATE INDEX ai_runs_created ON ai_runs (created_at);
+ALTER TABLE posts ADD COLUMN source VARCHAR(20) NOT NULL DEFAULT 'manual'
+");
+        $defaults = [
+            'ai_enabled' => '0', 'ai_api_key' => '', 'ai_model' => 'claude-sonnet-5-5', 'ai_per_week' => '6',
+            'ai_days' => '1,2,3,4,5,6', 'ai_hour' => '10', 'ai_publish' => 'review', 'ai_words' => '1200',
+            'ai_endpoint' => 'https://api.anthropic.com/v1/messages', 'cron_key' => bin2hex(random_bytes(16)),
+        ];
+        foreach ($defaults as $k => $d) if (!row('SELECT k FROM settings WHERE k = ?', [$k])) set_setting($k, $d);
+        lpx_seed_keywords();
+        set_setting('db_version', '2');
+    }
+}
+
+/** Load the researched keyword plan into the queue (skips keywords already there). */
+function lpx_seed_keywords(): int
+{
+    $f = LPX_DIR . '/seed_keywords.json';
+    if (!is_file($f)) return 0;
+    $n = 0; $t = now();
+    foreach (json_decode((string) file_get_contents($f), true) ?: [] as $k) {
+        if (row('SELECT id FROM keywords WHERE keyword = ?', [$k['keyword']])) continue;
+        insert('keywords', [
+            'keyword' => $k['keyword'], 'title' => $k['title'], 'cluster' => $k['cluster'], 'intent' => $k['intent'],
+            'language' => $k['language'], 'priority' => (int) $k['priority'], 'week' => (int) $k['week'],
+            'target_page' => $k['target_page'], 'competitors' => $k['competitors'], 'status' => 'queued', 'attempts' => 0,
+            'created_at' => $t, 'updated_at' => $t,
+        ]);
+        $n++;
+    }
+    return $n;
+}

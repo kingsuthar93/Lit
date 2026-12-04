@@ -16,7 +16,7 @@ COMP = {
 }
 PAGE = {
     'erickshaw': '/products/3-wheeler', 'inverter': '/catalogue#cat-inv', 'solar': '/products/inverter-battery-51-2v',
-    'escooter': '/products/e-mobility', 'portable': '/products/portable-inverter-1000w', 'ecycle': '/products/e-cycle',
+    'escooter': '/products/electric-bike-battery-48v', 'portable': '/products/portable-inverter-1000w', 'ecycle': '/products/e-cycle',
     'brand': '/about', 'haryana': '/contact', 'custom': '/products/custom',
 }
 
@@ -26,7 +26,7 @@ T = [
  ('erickshaw','e rickshaw lithium battery price','commercial',1,'E-rickshaw lithium battery price in India (2026): what you pay for and why','en'),
  ('inverter','12v 100ah lithium battery price','commercial',1,'12V 100Ah lithium inverter battery price: what decides it, and how to compare','en'),
  ('erickshaw','lead acid vs lithium battery for e rickshaw','informational',1,'Lead-acid vs lithium battery for e-rickshaw: daily earnings, life and cost per km','en'),
- ('solar','48v lithium battery for solar','commercial',1,'48V lithium battery for solar: sizing, inverter compatibility and what to check','en'),
+ ('escooter','48v lithium battery for electric scooter','commercial',1,'48V lithium battery for electric scooters: fit, range and charging','en'),
  ('erickshaw','ई रिक्शा लिथियम बैटरी','commercial',1,'ई-रिक्शा लिथियम बैटरी: कीमत, लाइफ और सही बैटरी कैसे चुनें','hi'),
  ('brand','lithium battery manufacturer in india','commercial',1,'How to choose a lithium battery manufacturer in India: a buyer checklist','en'),
  # week 2
@@ -48,7 +48,7 @@ T = [
  ('erickshaw','best battery for e rickshaw','commercial',1,'Best battery for an e-rickshaw: how to judge claims, warranty and BMS','en'),
  ('brand','lifepo4 battery manufacturer india','commercial',2,'What makes a good LiFePO4 battery pack: cells, BMS, welding and testing','en'),
  ('ecycle','electric cycle battery 36v','commercial',2,'36V electric cycle battery: Ah, range and replacement tips','en'),
- ('escooter','48v lithium battery for e bike','commercial',2,'48V lithium battery for e-bikes and scooters: Ah options and range','en'),
+ ('solar','51.2v lithium battery for solar','commercial',2,'51.2V lithium battery for solar and hybrid inverters: sizing and settings','en'),
  ('erickshaw','ई रिक्शा बैटरी कितने दिन चलती है','informational',2,'ई-रिक्शा बैटरी कितने साल चलती है? लेड-एसिड और लिथियम की तुलना','hi'),
  # week 5
  ('erickshaw','e rickshaw battery warranty','informational',2,'E-rickshaw battery warranty explained: what is covered and how to claim','en'),

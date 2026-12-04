@@ -34,14 +34,14 @@
  },
  {
   "week": 1,
-  "keyword": "48v lithium battery for solar",
-  "cluster": "solar",
+  "keyword": "48v lithium battery for electric scooter",
+  "cluster": "escooter",
   "intent": "commercial",
   "priority": 1,
-  "title": "48V lithium battery for solar: sizing, inverter compatibility and what to check",
+  "title": "48V lithium battery for electric scooters: fit, range and charging",
   "language": "en",
-  "target_page": "/products/inverter-battery-51-2v",
-  "competitors": "Moglix (V-Tron, Musclegrid), IndustryBuying (Pulstron), IndiaMART, L&T-SuFin (Loom Solar), pv-magazine"
+  "target_page": "/products/electric-bike-battery-48v",
+  "competitors": "IndiaMART, Flipkart, L&T-SuFin (Antler, Massive), Volta Lithium Hub"
  },
  {
   "week": 1,
@@ -106,7 +106,7 @@
   "priority": 2,
   "title": "60V lithium battery for electric scooters: range, Ah and compatibility",
   "language": "en",
-  "target_page": "/products/e-mobility",
+  "target_page": "/products/electric-bike-battery-48v",
   "competitors": "IndiaMART, Flipkart, L&T-SuFin (Antler, Massive), Volta Lithium Hub"
  },
  {
@@ -243,14 +243,14 @@
  },
  {
   "week": 4,
-  "keyword": "48v lithium battery for e bike",
-  "cluster": "escooter",
+  "keyword": "51.2v lithium battery for solar",
+  "cluster": "solar",
   "intent": "commercial",
   "priority": 2,
-  "title": "48V lithium battery for e-bikes and scooters: Ah options and range",
+  "title": "51.2V lithium battery for solar and hybrid inverters: sizing and settings",
   "language": "en",
-  "target_page": "/products/e-mobility",
-  "competitors": "IndiaMART, Flipkart, L&T-SuFin (Antler, Massive), Volta Lithium Hub"
+  "target_page": "/products/inverter-battery-51-2v",
+  "competitors": "Moglix (V-Tron, Musclegrid), IndustryBuying (Pulstron), IndiaMART, L&T-SuFin (Loom Solar), pv-magazine"
  },
  {
   "week": 4,
@@ -359,7 +359,7 @@
   "priority": 2,
   "title": "Electric scooter battery replacement: cost factors and choosing a compatible pack",
   "language": "en",
-  "target_page": "/products/e-mobility",
+  "target_page": "/products/electric-bike-battery-48v",
   "competitors": "IndiaMART, Flipkart, L&T-SuFin (Antler, Massive), Volta Lithium Hub"
  },
  {
@@ -524,7 +524,7 @@
   "priority": 3,
   "title": "74V lithium battery for high-performance scooters: who needs it",
   "language": "en",
-  "target_page": "/products/e-mobility",
+  "target_page": "/products/electric-bike-battery-48v",
   "competitors": "IndiaMART, Flipkart, L&T-SuFin (Antler, Massive), Volta Lithium Hub"
  },
  {
@@ -623,7 +623,7 @@
   "priority": 2,
   "title": "Electric scooter battery life: cycles, care and when to replace",
   "language": "en",
-  "target_page": "/products/e-mobility",
+  "target_page": "/products/electric-bike-battery-48v",
   "competitors": "IndiaMART, Flipkart, L&T-SuFin (Antler, Massive), Volta Lithium Hub"
  },
  {

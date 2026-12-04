@@ -24,6 +24,8 @@ any pack it has not seen. Each article is given the next free publish slot
 ```
 
 ## Writing rules
+- Naming: "48V" always means the Litpax 48V electric scooter battery. Never call a solar or inverter
+  battery 48V: those are the 12.8V, 25.6V and 51.2V LiFePO₄ batteries.
 - Facts about Litpax products only from the product pages (`backend/public_html/site/*.html`)
   and `backend/public_html/lpx/seed_products.json`. No rupee prices, no invented specs,
   certifications, statistics, subsidies or laws. Never name or criticise competitor brands.

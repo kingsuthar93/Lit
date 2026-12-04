@@ -193,66 +193,75 @@ body_html="""
 """))
 
 A.append(dict(
-keyword="48v lithium battery for solar", language="en", category="Buying guides",
-cover="/uploads/products/51-2v-48v-inverter-battery.webp",
-slug="48v-lithium-battery-for-solar",
-title="48V lithium battery for solar: sizing, inverter settings and what to check",
-seo_title="48V Lithium Battery for Solar: Sizing & Setup Guide | Litpax",
-seo_desc="Choosing a 48V (51.2V) LiFePO₄ battery for solar or hybrid inverters: how many kWh you need, inverter settings, BMS communication and backup time.",
-excerpt="A 48V lithium battery is the heart of most home and shop solar systems. Here is how to size it, which inverter settings matter and what to check before you buy.",
+keyword="48v lithium battery for electric scooter", language="en", category="Buying guides",
+cover="/uploads/products/48v-electric-bike-battery.webp",
+slug="48v-lithium-battery-for-electric-scooter",
+title="48V lithium battery for electric scooters: fit, range and charging",
+seo_title="48V Lithium Battery for Electric Scooter: Guide | Litpax",
+seo_desc="Will a 48V lithium battery fit your electric scooter? Motor and controller match, range per charge, charging, BMS protection and how to choose capacity.",
+excerpt="Upgrading or replacing an electric scooter battery? Here is how to check a 48V lithium pack fits, how to estimate range and how to look after it.",
 body_html="""
-<p>Most hybrid and off-grid solar inverters for homes, shops and small businesses run at 48V. A 48V lithium battery, which is 51.2V for LiFePO₄ cells, stores daytime solar for the evening and covers power cuts. Choosing the right one comes down to three things: capacity, compatibility and protection.</p>
+<p>A 48V lithium battery is the most common upgrade for electric scooters with 1,000–1,200 W motors. It is lighter than a lead-acid set, charges faster and lasts several times longer. Before you buy one, check three things: that it matches your scooter, that it has enough capacity for your daily ride, and that it has a proper BMS.</p>
 
-<h2>Why 48V (51.2V) for solar</h2>
-<p>A higher battery voltage means lower current for the same power, so cables and inverters run cooler and more efficiently. That is why most 3–10 kW solar inverters use a 48V battery bank. A LiFePO₄ battery with 16 cells in series has a nominal voltage of 51.2V and works as a 48V battery on the inverter.</p>
-
-<h2>Step 1: decide how much energy you need</h2>
-<p>Add up the watts you want to run after sunset or during a cut, and for how many hours:</p>
-<p><strong>Energy needed (kWh) ≈ load (W) × hours ÷ 1,000 ÷ 0.95</strong></p>
-<p>Then pick the nearest capacity:</p>
+<h2>Will a 48V lithium battery fit my scooter?</h2>
+<p>The battery must match your controller and motor. The Litpax 48V pack suits scooters and mopeds with:</p>
 <table>
-<thead><tr><th>Capacity</th><th>Energy</th><th>Backup at 1,000 W (estimate)</th><th>Typical use</th></tr></thead>
 <tbody>
-<tr><td>100 Ah</td><td>5.12 kWh</td><td>about 5 h</td><td>3–5 kW home solar</td></tr>
-<tr><td>150 Ah</td><td>7.68 kWh</td><td>about 7 h</td><td>Evening-to-morning backup</td></tr>
-<tr><td>200 Ah</td><td>10.24 kWh</td><td>about 10 h</td><td>Shops, clinics, offices</td></tr>
-<tr><td>300 Ah</td><td>15.36 kWh</td><td>about 15 h</td><td>Large storage for business</td></tr>
+<tr><td>Motor</td><td>1,000–1,200 W BLDC hub motor</td></tr>
+<tr><td>Controller</td><td>48 V rated (operating range about 42–54.6 V)</td></tr>
+<tr><td>Continuous current</td><td>Up to 30 A</td></tr>
+<tr><td>Peak current</td><td>Up to 60 A</td></tr>
+<tr><td>Typical load</td><td>100–130 kg (rider and luggage)</td></tr>
+<tr><td>Fitting</td><td>Under-seat or chassis battery box; the enclosure can be made to suit your scooter model</td></tr>
 </tbody>
 </table>
-<p>These estimates assume a steady 1,000 W load and 95% of stored energy. Real backup depends on your inverter and appliances.</p>
+<p>If your controller is 60 V or 72 V, you need a <a href="/products/electric-bike-battery-60v">60V</a> or <a href="/products/electric-bike-battery-74v">74V</a> pack instead. Never fit a higher-voltage battery to a 48 V controller.</p>
 
-<h2>Step 2: check inverter compatibility</h2>
+<h2>What is inside a 48V lithium scooter battery</h2>
 <ul>
-<li><strong>Battery type setting:</strong> choose Lithium (LiFePO₄) or a user-defined profile.</li>
-<li><strong>Nominal voltage:</strong> 48V on the inverter.</li>
-<li><strong>Charge voltage:</strong> 56.0–58.4 V.</li>
-<li><strong>Low-voltage cut-off:</strong> 40.0–44.0 V, to prevent deep discharge.</li>
-<li><strong>Charge current:</strong> up to 50 A for the 100 Ah battery (0.5C); discharge up to 100 A (1C).</li>
+<li><strong>Cells:</strong> 18650 NMC lithium-ion cells, 13 in series (13S), giving 48.1 V nominal and 54.6 V when full.</li>
+<li><strong>Capacity:</strong> set by how many cells are connected in parallel (9P to 20P), so several Ah options are available.</li>
+<li><strong>Life:</strong> 800–1,200 cycles to 80% capacity.</li>
+<li><strong>BMS:</strong> protects against over-charge, over-discharge, over-current, short circuit and high temperature, and balances the cells.</li>
+<li><strong>Warranty:</strong> 12–36 months, depending on the pack.</li>
 </ul>
-<p>The <a href="/products/inverter-battery-51-2v">51.2V battery page</a> lists hybrid and off-grid inverter models it works with, plus a full setup table for installers.</p>
+<p>NMC lithium-ion is used for scooters because it packs a lot of energy into little weight and space.</p>
 
-<h2>Step 3: BMS communication (optional)</h2>
-<p>Many smart hybrid inverters can talk to the battery's BMS over CAN or RS485. The inverter then reads the real state of charge and adjusts charging automatically. Litpax 51.2V batteries offer CAN / RS485 as an option, which is worth choosing if your inverter supports it.</p>
+<h2>How far will it go on one charge?</h2>
+<p>Range depends on capacity, motor power, rider weight, speed and roads. Estimate it like this:</p>
+<p><strong>Range (km) ≈ battery energy (Wh) × 0.9 ÷ your scooter's Wh per km</strong></p>
+<p>Battery energy is volts × Ah. A larger pack (more cells in parallel) stores more energy and goes further, and a 1,000 W motor usually goes further on the same pack than a 1,200 W motor. The <a href="/products/electric-bike-battery-48v">48V battery page</a> has a capacity slider with estimated range for each size.</p>
 
-<h2>Step 4: check what protects the battery</h2>
-<p>A built-in BMS should protect against over-charge, deep discharge, over-current, short circuit and temperature extremes, and balance the cells. Also check the rated cycle life: Litpax LiFePO₄ storage is rated for 3,000 cycles at 80% depth of discharge.</p>
+<h2>Lithium vs lead-acid for a scooter</h2>
+<table>
+<thead><tr><th></th><th>48V lithium</th><th>Lead-acid</th></tr></thead>
+<tbody>
+<tr><td>Cycle life</td><td>800–1,200</td><td>250–300</td></tr>
+<tr><td>Charging time</td><td>3–4 hours</td><td>8–10 hours</td></tr>
+<tr><td>Efficiency</td><td>90–95%</td><td>70–75%</td></tr>
+<tr><td>Weight</td><td>60–70% lighter</td><td>Very heavy</td></tr>
+<tr><td>Maintenance</td><td>None</td><td>Water topping, corrosion</td></tr>
+</tbody>
+</table>
+<p>A lithium pack costs more once, but typically gives 3–5 years of use compared with about a year for lead-acid, so one lithium pack replaces several lead-acid sets.</p>
 
-<h2>Common sizing mistakes</h2>
+<h2>Charging and care</h2>
 <ul>
-<li>Sizing by the inverter's kVA instead of the hours of backup you need.</li>
-<li>Leaving the inverter on a lead-acid profile after fitting lithium.</li>
-<li>Choosing too small a battery, so it cycles deeply every night.</li>
+<li>Use a 54.6 V CC-CV lithium charger; 5–10 A is recommended. A full charge takes about 3–4 hours.</li>
+<li>Charge between 0 °C and 45 °C. Let a hot battery cool in the shade after a long ride before charging.</li>
+<li>Top up whenever convenient: lithium does not need to be fully emptied first.</li>
+<li>If the scooter will stand unused for weeks, leave the battery partly charged rather than empty.</li>
 </ul>
 
 <h2>FAQ</h2>
-<h3>Can I add a second battery later?</h3>
-<p>Ask before you buy. Expansion depends on the battery model and your inverter, and is easiest when planned from the start.</p>
-<h3>Is 51.2V the same as 48V?</h3>
-<p>Yes, for the inverter. 51.2V is the nominal voltage of a 16-cell LiFePO₄ battery used in 48V systems.</p>
-<h3>Does it need maintenance?</h3>
-<p>No water or acid. Keep it in a ventilated, shaded place and keep firmware and settings correct.</p>
+<h3>Can I replace my scooter's lead-acid batteries with a 48V lithium pack?</h3>
+<p>Usually yes, if your controller is 48 V and the battery box has room. You will also need a lithium charger.</p>
+<h3>Which capacity should I choose?</h3>
+<p>Work out your longest daily ride, add a safety margin, and pick the pack that covers it. Send us your scooter model, motor power and daily distance and we will suggest a size.</p>
+<h3>Can the pack fit an unusual battery box?</h3>
+<p>Yes. The enclosure can be built to suit your scooter model.</p>
 
-<p>See capacities and the full setup table on the <a href="/products/inverter-battery-51-2v">51.2V solar and inverter battery page</a>. For smaller systems, read <a href="/blog/lithium-inverter-battery-backup-time-and-size">how to work out backup time and size</a>.</p>
+<p>See the full specifications and range estimates on the <a href="/products/electric-bike-battery-48v">48V electric bike battery page</a>, or compare all sizes in the <a href="/products/e-mobility">e-mobility battery range</a>.</p>
 """))
 
 A.append(dict(

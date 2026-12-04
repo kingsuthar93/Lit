@@ -50,7 +50,7 @@ posts.append(dict(
 
 <h2>Switching from lead-acid to lithium</h2>
 <ul>
-<li>Match the system voltage: 12V, 24V or 48V for inverters; 48V or 60V for e-rickshaws.</li>
+<li>Match the system voltage: 12.8V, 25.6V or 51.2V lithium for inverters and solar; 51.2V or 60V for e-rickshaws.</li>
 <li>Use a charger or inverter setting meant for lithium. A lead-acid charging profile is not suitable.</li>
 <li>Tell us your inverter or vehicle model and we will confirm compatibility.</li>
 </ul>
@@ -161,9 +161,9 @@ posts.append(dict(
     title="Lithium inverter battery: how to work out backup time and the right size",
     category="Guides",
     cover="/uploads/products/25-6v-24v-inverter-battery.webp",
-    excerpt="A simple formula for inverter backup time, and how to choose between 12V, 24V and 48V lithium batteries for your home, shop or solar system.",
+    excerpt="A simple formula for inverter backup time, and how to choose between 12.8V, 25.6V and 51.2V lithium batteries for your home, shop or solar system.",
     seo_title="Inverter Battery Backup Time & Sizing Guide | Litpax",
-    seo_desc="Work out inverter backup time with one formula, then choose a 12V, 24V or 48V LiFePO₄ battery for your home, shop or solar system.",
+    seo_desc="Work out inverter backup time with one formula, then choose a 12.8V, 25.6V or 51.2V LiFePO₄ battery for your home, shop or solar system.",
     body="""
 <p>The two questions everyone asks about an inverter battery are “how long will it run?” and “which one do I need?”. Both are easier to answer with lithium than with lead-acid, because a lithium battery delivers almost all of its rated energy.</p>
 
@@ -181,7 +181,7 @@ posts.append(dict(
 <tbody>
 <tr><td>12V (single battery)</td><td><a href="/products/inverter-battery-12-8v">12.8V</a></td><td>100 Ah</td><td>1.28 kWh</td></tr>
 <tr><td>24V (two batteries)</td><td><a href="/products/inverter-battery-25-6v">25.6V</a></td><td>100–300 Ah</td><td>2.56–7.68 kWh</td></tr>
-<tr><td>48V (solar / hybrid)</td><td><a href="/products/inverter-battery-51-2v">51.2V</a></td><td>100–300 Ah</td><td>5.12–15.36 kWh</td></tr>
+<tr><td>Solar / hybrid inverter</td><td><a href="/products/inverter-battery-51-2v">51.2V</a></td><td>100–300 Ah</td><td>5.12–15.36 kWh</td></tr>
 </tbody>
 </table>
 <p>The battery voltage must match the inverter. A 24V inverter that used two 12V lead-acid batteries takes one 25.6V lithium battery.</p>

@@ -93,7 +93,7 @@ else {
     echo '<div class="tbl-wrap"><table class="tbl"><thead><tr><th></th><th>Title</th><th class="hide-sm">Category</th><th>Status</th><th class="hide-sm">Date</th></tr></thead><tbody>';
     foreach ($list as $r) {
         $sched = $r['status'] === 'published' && strtotime((string) $r['published_at']) > time();
-        echo '<tr><td>' . ($r['cover'] ? '<img class="thumb" src="' . e($r['cover']) . '" alt="" loading="lazy">' : '') . '</td><td><a class="row-link" href="' . adm_url('post', ['id' => $r['id']]) . '">' . e($r['title']) . '</a>' . (($r['source'] ?? '') === 'ai' ? ' <span class="bdg">AI</span>' : '') . '<br><span class="muted small">/blog/' . e($r['slug']) . '</span></td><td class="hide-sm">' . e($r['category']) . '</td><td>' . ($sched ? bdg('quoted', 'Scheduled') : bdg($r['status'])) . '</td><td class="hide-sm">' . fmt_date($r['published_at'] ?: $r['created_at'], 'd M Y') . '</td></tr>';
+        echo '<tr><td>' . ($r['cover'] ? '<img class="thumb" src="' . e($r['cover']) . '" alt="" loading="lazy">' : '') . '</td><td><a class="row-link" href="' . adm_url('post', ['id' => $r['id']]) . '">' . e($r['title']) . '</a>' . (in_array($r['source'] ?? '', ['ai', 'pack'], true) ? ' <span class="bdg">Auto</span>' : '') . '<br><span class="muted small">/blog/' . e($r['slug']) . '</span></td><td class="hide-sm">' . e($r['category']) . '</td><td>' . ($sched ? bdg('quoted', 'Scheduled') : bdg($r['status'])) . '</td><td class="hide-sm">' . fmt_date($r['published_at'] ?: $r['created_at'], 'd M Y') . '</td></tr>';
     }
     echo '</tbody></table></div>';
 }

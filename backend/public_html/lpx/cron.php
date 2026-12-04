@@ -2,8 +2,8 @@
 /**
  * Scheduled jobs. Add in cPanel → Cron Jobs, once an hour:
  *   php /home/YOUR_CPANEL_USER/public_html/lpx/cron.php
- * It writes at most one AI article per day, on the days and up to the weekly
- * number set in Admin → AI writer.
+ * It checks the GitHub article source for new article packs (every 6 hours) and
+ * emails the team when scheduled articles go live. Articles publish on their own.
  */
 declare(strict_types=1);
 if (PHP_SAPI !== 'cli') { http_response_code(404); exit; }

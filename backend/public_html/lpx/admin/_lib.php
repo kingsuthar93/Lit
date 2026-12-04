@@ -85,7 +85,7 @@ function adm_head(string $title, string $active): void
             ['products', 'Products', 'box', 'products', 0],
             ['categories', 'Categories', 'tag', 'products', 0],
             ['posts', 'Blog', 'pen', 'blog', 0],
-            ['ai', 'AI writer', 'spark', 'blog', 0],
+            ['ai', 'Blog autopilot', 'spark', 'blog', 0],
             ['seo', 'SEO & pages', 'search', 'seo', 0],
             ['redirects', 'Redirects', 'route', 'seo', 0],
         ],

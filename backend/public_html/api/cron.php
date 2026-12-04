@@ -1,5 +1,5 @@
 <?php
-/** Web trigger for hosts without cron: https://yourdomain/api/cron.php?key=CRON_KEY (key in Admin → AI writer). */
+/** Web trigger for hosts without cron: https://yourdomain/api/cron.php?key=CRON_KEY (key in Admin → Blog autopilot). */
 declare(strict_types=1);
 require_once dirname(__DIR__) . '/lpx/bootstrap.php';
 header('Content-Type: application/json; charset=UTF-8');

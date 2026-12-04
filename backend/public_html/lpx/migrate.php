@@ -2,7 +2,7 @@
 /** Database upgrades after the first install. Safe to call on every admin load. */
 declare(strict_types=1);
 
-const LPX_DB_VERSION = 2;
+const LPX_DB_VERSION = 3;
 
 function lpx_exec_sql(string $sql): void
 {
@@ -70,6 +70,17 @@ ALTER TABLE posts ADD COLUMN source VARCHAR(20) NOT NULL DEFAULT 'manual'
         foreach ($defaults as $k => $d) if (!row('SELECT k FROM settings WHERE k = ?', [$k])) set_setting($k, $d);
         lpx_seed_keywords();
         set_setting('db_version', '2');
+    }
+
+    if ($v < 3) {
+        // no API: articles arrive as packs; drop the API settings
+        q("DELETE FROM settings WHERE k IN ('ai_api_key', 'ai_endpoint', 'ai_model', 'ai_words')");
+        set_setting('ai_enabled', '1');
+        set_setting('ai_publish', 'auto');
+        foreach (['pack_source' => 'https://raw.githubusercontent.com/kingsuthar93/Lit/main/articles/index.json', 'packs_imported' => '[]', 'notify_published_at' => now()] as $k => $d) {
+            if (!row('SELECT k FROM settings WHERE k = ?', [$k])) set_setting($k, $d);
+        }
+        set_setting('db_version', '3');
     }
 }
 

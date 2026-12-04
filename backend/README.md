@@ -9,8 +9,8 @@ Your designed website plus a private admin panel at `/admin/` for enquiries, dea
 | **Enquiries** | Every quote form, contact form and catalogue list is saved before WhatsApp opens. Filter, search, change status (New → Contacted → Quoted → Won/Lost), assign to a person, add notes, reply on WhatsApp or call in one tap, export to Excel (CSV). An email alert goes out for each new enquiry. |
 | **Dealers** | Applications from the new `/dealers` page. Approve, add notes, and choose who appears in the public dealer list. |
 | **Products** | Edit name, photo, badge, key specs and order. The online catalogue (`/catalogue`) rebuilds from these records straight away. |
-| **Blog** | Write, schedule and publish articles at `/blog`, with cover image and SEO fields. |
-| **SEO** | Title, description, share image and noindex for every page, plus redirects, `robots.txt` and an automatic `sitemap.xml`. A "needs attention" list flags weak titles and descriptions. |
+| **Blog** | Write, schedule and publish articles at `/blog`, with cover image and SEO fields. Five starter articles are published on install (lithium vs lead-acid, 51.2V 150Ah guide, 51.2V or 60V, inverter backup sizing, environmental impact). |
+| **SEO** | Title, description, share image and noindex for every page, plus redirects, `robots.txt` and an automatic `sitemap.xml`. Structured data for Google (Organization, WebSite, LocalBusiness, breadcrumbs, blog articles) is added automatically with your live domain. A "needs attention" list flags weak titles and descriptions. |
 | **Settings** | Change phone and WhatsApp numbers once and they update on every page. Alert emails, top banner, Google Analytics 4 and Search Console. |
 | **Team** | Separate logins with roles, plus an activity log of who changed what. |
 
@@ -50,7 +50,7 @@ public_html/
   install.php       one-time installer (delete after use)
   admin/            the admin panel
   api/              enquiry.php (form saves), event.php (call/WhatsApp tap counts)
-  assets/           forms.js (site), admin.css, admin.js
+  assets/           img/ and media/ (page photos, home video, 3D viewer), docs/ (PDFs), forms.js, admin files
   site/             the designed pages (not reachable directly)
   uploads/          images uploaded in the admin (scripts blocked)
   lpx/              code, schema, config.php (blocked from the web)
@@ -63,6 +63,8 @@ Each page still opens WhatsApp exactly as before. `assets/forms.js` adds one ste
 Protection: per-IP rate limits, duplicate detection (double taps within 3 minutes are merged), honeypot field on the dealer form, same-site check on the API, CSRF tokens on every admin form, login lockout after 5 wrong passwords in 15 minutes, hashed passwords, and uploads limited to real JPG/PNG/WebP/GIF images up to 6 MB.
 
 ## Things to know
+
+- **Page speed.** Photos, the home video and the 3D viewer are separate files in `assets/`, so pages download about 100–200 KB (compressed) instead of up to 2 MB, and browsers cache images between pages.
 
 - **Product pages are designed pages.** The admin controls the product records that power the catalogue, plus each page's SEO and the phone numbers. Changing the text or photos *inside* a designed product page still means editing its file in `site/`. To add a brand-new designed page, upload the `.html` into `site/` and give it an address in **SEO & pages → Publish a new designed page**.
 - **Links that were not built yet** (`/dealer-enquiry`, `/oem-enquiry`, `/solutions/*`, `/service-support`, `/warranty-support`, `/resources`, `/downloads`, old blog links) redirect to the closest existing page. Change them any time in **Redirects**.

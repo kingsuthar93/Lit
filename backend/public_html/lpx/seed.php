@@ -75,6 +75,18 @@ function lpx_seed(): void
         '/products/inverter' => '/catalogue#cat-inv',
         '/products/solar'    => '/catalogue#cat-inv',
         '/products/all'      => '/catalogue',
+        '/resources'         => '/blog',
+        '/imported/38d2f1ed69a7-battery-sizes.pdf' => '/assets/docs/litpax-battery-sizes.pdf',
+        '/downloads'         => '/catalogue',
+        '/dealer-enquiry'    => '/dealers',
+        '/oem-enquiry'       => '/products/custom',
+        '/warranty-support'  => '/contact',
+        '/service-support'   => '/contact',
+        '/solutions/industrial' => '/solutions',
+        '/solutions/telecom'    => '/solutions',
+        '/solutions/marine'     => '/solutions',
+        '/solutions/renewable'  => '/solutions',
+        '/solutions/healthcare' => '/solutions',
     ];
     foreach ($redir as $from => $to) {
         if (!row('SELECT id FROM redirects WHERE from_path = ?', [$from])) {
@@ -98,15 +110,17 @@ function lpx_seed(): void
         }
     }
 
-    // a first blog post so the blog is not empty
-    if ((int) val('SELECT COUNT(*) FROM posts') === 0) {
-        insert('posts', [
-            'title' => '51.2V or 60V: which e-rickshaw battery do I need?', 'slug' => '51-2v-or-60v-which-e-rickshaw-battery',
-            'excerpt' => 'A quick guide to choosing between Litpax 51.2V and 60V LiFePO₄ e-rickshaw batteries, based on your motor, controller and daily load.',
-            'body' => '<p>Both packs use LiFePO₄ cells, a smart BMS and an IP65 enclosure. The right choice depends on your vehicle.</p><h2>Choose 51.2V if</h2><ul><li>Your motor is 1000–1500 W</li><li>Your controller is 48 V compatible</li><li>You run regular passenger routes</li></ul><h2>Choose 60V if</h2><ul><li>Your motor is 1200–2000 W</li><li>Your controller is 60 V compatible</li><li>You carry heavy loads or run an e-loader</li></ul><p>Not sure? Send us your vehicle model and motor power on WhatsApp and we will confirm the right pack.</p>',
-            'cover' => '/uploads/products/51-2v-e-rickshaw-battery.webp', 'category' => 'Guides', 'status' => 'draft',
-            'seo_title' => '51.2V vs 60V E-Rickshaw Battery: Which Do I Need? | Litpax', 'seo_desc' => 'Compare Litpax 51.2V and 60V LiFePO₄ e-rickshaw batteries by motor power, controller voltage and load.',
-            'author_id' => null, 'published_at' => null, 'created_at' => $now, 'updated_at' => $now,
-        ]);
+    // starter blog posts (published, newest first in the order given)
+    if (is_file(LPX_DIR . '/seed_posts.json')) {
+        $posts = json_decode((string) file_get_contents(LPX_DIR . '/seed_posts.json'), true) ?: [];
+        foreach (array_reverse($posts) as $i => $p) {
+            if (row('SELECT id FROM posts WHERE slug = ?', [$p['slug']])) continue;
+            $t = date('Y-m-d H:i:s', time() - (count($posts) - $i) * 3600);
+            insert('posts', [
+                'title' => $p['title'], 'slug' => $p['slug'], 'excerpt' => $p['excerpt'], 'body' => $p['body'], 'cover' => $p['cover'],
+                'category' => $p['category'], 'status' => 'published', 'seo_title' => $p['seo_title'], 'seo_desc' => $p['seo_desc'],
+                'author_id' => null, 'published_at' => $t, 'created_at' => $t, 'updated_at' => $t,
+            ]);
+        }
     }
 }

@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Litpax Portable Power Station · 3D View</title>
+
+<style>
+  :root{
+    --ink:#061c38; --muted:#65788a; --line:rgba(6,28,56,.10);
+    --navy:#061c38; --pink:#ee5c5e; --amber:#f2c94c;
+    --card:rgba(255,255,255,.78);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%;overflow:hidden;font-family:Arial,Helvetica,sans-serif;color:var(--ink);
+    background:radial-gradient(120% 90% at 50% 40%,#ffffff 0%,#eef0f6 55%,#dfe3ee 100%);}
+  #stage{position:fixed;inset:0}
+  canvas{display:block;outline:none;touch-action:none}
+
+  header{position:fixed;top:20px;left:24px;right:24px;display:flex;justify-content:space-between;align-items:flex-start;pointer-events:none;gap:16px}
+  .brand{pointer-events:auto}
+  .eyebrow{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
+  h1{margin:4px 0 2px;font-size:24px;font-weight:700;letter-spacing:-.01em}
+  h1 span{background:linear-gradient(90deg,var(--pink),var(--amber));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{font-size:13px;color:var(--muted)}
+
+  .specs{pointer-events:auto;background:var(--card);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    border:1px solid var(--line);border-radius:14px;padding:14px 16px;width:272px;box-shadow:0 8px 30px rgba(20,24,58,.08)}
+  .specs h2{margin:0 0 8px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600;display:flex;justify-content:space-between;align-items:center}
+  .specs h2 button{all:unset;cursor:pointer;font-size:16px;line-height:1;color:var(--muted);padding:2px 4px;border-radius:6px}
+  .specs h2 button:focus-visible{outline:2px solid var(--navy)}
+  .specs dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 12px;font-size:13px}
+  .specs dt{color:var(--muted)}
+  .specs dd{margin:0;font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
+  .specs.collapsed dl{display:none}
+
+  .bar{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);display:flex;gap:4px;padding:5px;
+    background:var(--card);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:999px;
+    box-shadow:0 8px 30px rgba(20,24,58,.10);max-width:calc(100vw - 24px);overflow-x:auto;scrollbar-width:none}
+  .bar::-webkit-scrollbar{display:none}
+  .bar button{all:unset;cursor:pointer;white-space:nowrap;font-size:13px;font-weight:500;padding:9px 14px;border-radius:999px;color:var(--ink);transition:background .15s,color .15s}
+  .bar button:hover{background:rgba(20,24,58,.06)}
+  .bar button:focus-visible{outline:2px solid var(--navy);outline-offset:1px}
+  .bar button.on{background:var(--navy);color:#fff}
+  .bar .sep{width:1px;background:var(--line);margin:6px 2px}
+
+  .hint{position:fixed;left:24px;bottom:28px;font-size:12px;color:var(--muted);pointer-events:none}
+
+  .hot{position:fixed;left:0;top:0;transform:translate(-50%,-50%);pointer-events:auto;transition:opacity .2s}
+  .hot.hidden{opacity:0;pointer-events:none}
+  .dot{all:unset;cursor:pointer;display:block;width:22px;height:22px;border-radius:50%;background:#ee5c5e;
+    border:2px solid #fff;box-shadow:0 0 0 0 rgba(238,92,94,.55),0 3px 10px rgba(0,0,0,.25);animation:pulse 2.2s infinite}
+  .dot::after{content:"";position:absolute;inset:7px;border-radius:50%;background:#fff}
+  .dot:focus-visible{outline:2px solid var(--pink);outline-offset:2px}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(238,92,94,.55),0 3px 10px rgba(0,0,0,.25)}70%{box-shadow:0 0 0 12px rgba(238,92,94,0),0 3px 10px rgba(0,0,0,.25)}100%{box-shadow:0 0 0 0 rgba(238,92,94,0),0 3px 10px rgba(0,0,0,.25)}}
+  @media (prefers-reduced-motion:reduce){.dot{animation:none}}
+  .tip{position:absolute;left:30px;top:50%;transform:translateY(-50%);width:220px;background:#fff;border:1px solid var(--line);border-radius:12px;
+    padding:10px 12px;font-size:12.5px;line-height:1.45;color:var(--muted);box-shadow:0 10px 30px rgba(20,24,58,.15);display:none}
+  .tip b{display:block;color:var(--ink);font-size:13px;margin-bottom:2px}
+  .hot.open .tip{display:block}
+  .hot.left .tip{left:auto;right:30px}
+
+  #loader{position:fixed;inset:0;display:grid;place-items:center;font-size:13px;color:var(--muted);transition:opacity .4s}
+  #loader.done{opacity:0;pointer-events:none}
+
+  @media (max-width:720px){
+    header{flex-direction:column;top:14px;left:14px;right:14px}
+    h1{font-size:19px}
+    .specs{width:100%}
+    .specs:not(.touched){}
+    .hint{display:none}
+  }
+
+  html.embed header, html.embed .hint{display:none}
+  html.embed .bar{bottom:12px}
+  html.embed .bar button{padding:8px 12px;font-size:12.5px}
+  html.nobg, html.nobg body{background:transparent}
+</style>
+<script>document.documentElement.classList.add('embed','nobg');setTimeout(function(){var l=document.getElementById('loader');if(l&&!l.classList.contains('done'))l.textContent='3D view needs an internet connection.';},15000);</script>
+</head>
+<body>
+<div id="stage"></div>
+<div id="loader">Loading 3D model…</div>
+
+
+
+<nav class="bar" aria-label="Camera views">
+  <button data-view="hero" class="on">Overview</button>
+  <button data-view="front">Front</button>
+  <button data-view="right">AC side</button>
+  <button data-view="back">Back</button>
+  <button data-view="left">Solar &amp; fan</button>
+  <button data-view="top">Top</button>
+  <span class="sep"></span>
+  <button id="spin" aria-pressed="true">Auto-rotate</button>
+  <button id="pins" aria-pressed="true">Hotspots</button>
+</nav>
+
+
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+}}
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
+
+// Real proportions taken from the photos: width : height : depth ≈ 1 : 1.12 : 0.48
+const TEX = {
+  front: '/assets/img/12e1fa4bac69.jpg',
+  back: '/assets/img/dd5d30a4ddf3.jpg',
+  left: '/assets/img/7c2707c25714.jpg',
+  right: '/assets/img/5281f57c6a76.jpg'
+};
+const W = 2.0, H = 2.24, D = 0.96;
+const BODY = 0xeceef0;
+
+// Options: ?embed=1 hides title/specs for use inside your own page; ?bg=none makes the background transparent
+const params = new URLSearchParams(location.search);
+const EMBED = true;
+if (EMBED) document.documentElement.classList.add('embed');
+
+const stage = document.getElementById('stage');
+const renderer = new THREE.WebGLRenderer({ antialias:true, alpha:true, preserveDrawingBuffer:true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setSize(innerWidth, innerHeight);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.NeutralToneMapping;
+renderer.toneMappingExposure = 1.0;
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+stage.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+const pmrem = new THREE.PMREMGenerator(renderer);
+scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+scene.environmentIntensity = 0.55;
+
+const camera = new THREE.PerspectiveCamera(32, innerWidth/innerHeight, 0.1, 100);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true;
+controls.dampingFactor = 0.08;
+controls.minDistance = 3.2;
+controls.maxDistance = 12;
+controls.maxPolarAngle = Math.PI * 0.62;
+controls.target.set(0, 0.05, 0);
+controls.autoRotate = true;
+controls.autoRotateSpeed = 0.9;
+// Inside a website, don't hijack page scrolling: wheel-zoom only after the visitor clicks the model
+if (EMBED) {
+  controls.enableZoom = false;
+  renderer.domElement.addEventListener('pointerdown', () => { controls.enableZoom = true; });
+  renderer.domElement.addEventListener('pointerleave', () => { controls.enableZoom = false; });
+}
+
+// Lights — textures already carry the photographed shading, so keep lighting soft
+scene.add(new THREE.HemisphereLight(0xffffff, 0xdfe3ee, 1.35));
+const key = new THREE.DirectionalLight(0xffffff, 1.3);
+key.position.set(1.2, 10, 1.6);
+key.castShadow = false;
+key.shadow.mapSize.set(2048, 2048);
+key.shadow.camera.left = -3; key.shadow.camera.right = 3;
+key.shadow.camera.top = 3; key.shadow.camera.bottom = -3;
+key.shadow.radius = 14; key.shadow.bias = -0.0005;
+scene.add(key);
+const rim = new THREE.DirectionalLight(0xdfe6ff, 0.5);
+rim.position.set(-4, 3, -4);
+scene.add(rim);
+const fill = new THREE.DirectionalLight(0xffffff, 0.9);
+fill.position.set(-1, 2.5, -6);
+scene.add(fill);
+
+// Textures
+const manager = new THREE.LoadingManager();
+manager.onLoad = () => document.getElementById('loader').classList.add('done');
+const loader = new THREE.TextureLoader(manager);
+const maxAniso = renderer.capabilities.getMaxAnisotropy();
+const tex = (f) => { const t = loader.load(f); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = maxAniso; return t; };
+const faceMat = (f) => new THREE.MeshStandardMaterial({ map: tex(f), roughness: 0.55, metalness: 0.0 });
+const plainMat = new THREE.MeshStandardMaterial({ color: BODY, roughness: 0.55, metalness: 0.0 });
+
+const product = new THREE.Group();
+scene.add(product);
+
+// u,v are texture coordinates on each face (0,0 = top-left of the photo)
+function facePoint(face, u, v){
+  const y = (0.5 - v) * H;
+  switch(face){
+    case 'front': return { p: new THREE.Vector3((u-0.5)*W, y, D/2), n: new THREE.Vector3(0,0,1) };
+    case 'right': return { p: new THREE.Vector3(W/2, y, (0.5-u)*D), n: new THREE.Vector3(1,0,0) };
+    case 'left':  return { p: new THREE.Vector3(-W/2, y, (u-0.5)*D), n: new THREE.Vector3(-1,0,0) };
+    case 'back':  return { p: new THREE.Vector3((0.5-u)*W, y, -D/2), n: new THREE.Vector3(0,0,-1) };
+  }
+}
+// Main body: rounded-edge shell in the same white as the panels
+const R = 0.06;
+const body = new THREE.Mesh(new RoundedBoxGeometry(W, H, D, 8, R), plainMat);
+body.castShadow = true; body.receiveShadow = true;
+product.add(body);
+
+// Photo panels sit on the flat part of each side; their edges fade into the shell colour.
+// rect = [u0, u1, v0, v1] of the original face that each trimmed photo covers.
+const PANELS = {
+  front: { f:TEX.front, rect:[0.0384,0.9616,0.0329,0.9657], w:W, rotY:0 },
+  right: { f:TEX.right, rect:[0.1033,0.9300,0.0314,0.9657], w:D, rotY:Math.PI/2 },
+  back:  { f:TEX.back,  rect:[0.0368,0.9632,0.0329,0.9657], w:W, rotY:Math.PI },
+  left:  { f:TEX.left,  rect:[0.0700,0.8700,0.0314,0.9657], w:D, rotY:-Math.PI/2 },
+};
+Object.entries(PANELS).forEach(([face, p]) => {
+  const [u0,u1,v0,v1] = p.rect;
+  const m = new THREE.Mesh(new THREE.PlaneGeometry((u1-u0)*p.w, (v1-v0)*H), faceMat(p.f));
+  m.material.polygonOffset = true; m.material.polygonOffsetFactor = -2;
+  const fp = facePoint(face, (u0+u1)/2, (v0+v1)/2);
+  m.position.copy(fp.p).addScaledVector(fp.n, 0.0015);
+  m.rotation.y = p.rotY;
+  m.receiveShadow = true;
+  product.add(m);
+});
+
+// Carry handle (folding, light grey) — spans the width, centred on depth
+const handleMat = new THREE.MeshStandardMaterial({ color: 0xe3e6ea, roughness: 0.42 });
+const pinMat = new THREE.MeshStandardMaterial({ color: 0x9aa0a8, roughness: 0.3, metalness: 0.6 });
+const handle = new THREE.Group();
+const span = 1.06;                                 // bracket-to-bracket, from the front photo
+[-1, 1].forEach(s => {
+  const base = new THREE.Mesh(new THREE.BoxGeometry(0.22, 0.05, 0.30), handleMat);
+  base.position.set(s*span/2, H/2 + 0.025, 0);
+  const lug = new THREE.Mesh(new THREE.BoxGeometry(0.14, 0.13, 0.22), handleMat);
+  lug.position.set(s*span/2, H/2 + 0.11, 0);
+  const pin = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.03, 0.24, 20), pinMat);
+  pin.rotation.x = Math.PI/2; pin.position.set(s*span/2, H/2 + 0.12, 0);
+  [base, lug, pin].forEach(m => { m.castShadow = true; handle.add(m); });
+});
+// Grip: a flattened rounded bar following a gentle arch
+const curve = new THREE.CatmullRomCurve3([
+  new THREE.Vector3(-span/2, H/2 + 0.13, 0),
+  new THREE.Vector3(-span/2 + 0.18, H/2 + 0.20, 0),
+  new THREE.Vector3(0, H/2 + 0.22, 0),
+  new THREE.Vector3(span/2 - 0.18, H/2 + 0.20, 0),
+  new THREE.Vector3(span/2, H/2 + 0.13, 0),
+]);
+const grip = new THREE.Mesh(new THREE.TubeGeometry(curve, 64, 0.06, 20, false), handleMat);
+grip.scale.z = 1.6;
+grip.castShadow = true;
+handle.add(grip);
+product.add(handle);
+
+// Rubber feet
+const footMat = new THREE.MeshStandardMaterial({ color: 0xdfe2e6, roughness: 0.7 });
+[[-1,-1],[-1,1],[1,-1],[1,1]].forEach(([sx,sz]) => {
+  const f = new THREE.Mesh(new THREE.CylinderGeometry(0.1, 0.11, 0.08, 32), footMat);
+  f.position.set(sx*(W/2 - 0.22), -H/2 - 0.04, sz*(D/2 - 0.17));
+  f.castShadow = true;
+  product.add(f);
+});
+
+// Ground shadow
+const floorY = -H/2 - 0.08;
+const ground = new THREE.Mesh(new THREE.PlaneGeometry(14, 14), new THREE.ShadowMaterial({ opacity: 0.0 }));
+ground.rotation.x = -Math.PI/2; ground.position.y = floorY; ground.receiveShadow = true;
+scene.add(ground);
+// soft contact blob
+const blobCanvas = document.createElement('canvas'); blobCanvas.width = blobCanvas.height = 256;
+const bc = blobCanvas.getContext('2d');
+const grd = bc.createRadialGradient(128,128,10,128,128,128);
+grd.addColorStop(0,'rgba(20,24,58,0.42)'); grd.addColorStop(1,'rgba(20,24,58,0)');
+bc.fillStyle = grd; bc.fillRect(0,0,256,256);
+const blob = new THREE.Mesh(new THREE.PlaneGeometry(W*1.5, D*2.2),
+  new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(blobCanvas), transparent:true, depthWrite:false }));
+blob.rotation.x = -Math.PI/2; blob.position.y = floorY + 0.002;
+scene.add(blob);
+
+// ---------- Hotspots ----------
+const hotspots = [
+  { face:'front', u:0.50, v:0.19, title:'Control panel', text:'Battery level LEDs (25 / 50 / 75 / 100%), USB port, DC and AC status lights, plus AC and DC power switches.' },
+  { face:'right', u:0.33, v:0.15, title:'AC output', text:'Universal AC socket for fans, lights, TV and laptop chargers, up to 1000 W.' },
+  { face:'right', u:0.74, v:0.15, title:'AC input', text:'Mains charging inlet, rated max 10 A.' },
+  { face:'right', u:0.52, v:0.58, title:'Ventilation grille', text:'Slotted intake panel that keeps the inverter cool under load.' },
+  { face:'left',  u:0.74, v:0.16, title:'Solar input', text:'Plug in a solar panel here to recharge the built-in battery.' },
+  { face:'left',  u:0.48, v:0.46, title:'Cooling fan', text:'Active fan behind a hexagonal guard for heat dissipation.' },
+  { face:'back',  u:0.50, v:0.10, title:'Wall-mount slots', text:'Two keyhole slots on the back panel.' },
+];
+const hotLayer = document.body;
+hotspots.forEach((h, i) => {
+  const fp = facePoint(h.face, h.u, h.v);
+  h.pos = fp.p.clone().addScaledVector(fp.n, 0.01);
+  h.normal = fp.n;
+  const el = document.createElement('div');
+  el.className = 'hot';
+  el.innerHTML = `<button class="dot" aria-label="${h.title}" aria-expanded="false"></button><div class="tip" role="tooltip"><b>${h.title}</b>${h.text}</div>`;
+  const btn = el.querySelector('.dot');
+  btn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const open = !el.classList.contains('open');
+    hotspots.forEach(o => { o.el.classList.remove('open'); o.el.querySelector('.dot').setAttribute('aria-expanded','false'); });
+    if (open){ el.classList.add('open'); btn.setAttribute('aria-expanded','true'); setSpin(false); }
+  });
+  hotLayer.appendChild(el);
+  h.el = el;
+});
+document.addEventListener('click', () => hotspots.forEach(o => o.el.classList.remove('open')));
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') hotspots.forEach(o => o.el.classList.remove('open')); });
+
+let showPins = true;
+const tmp = new THREE.Vector3(), toCam = new THREE.Vector3();
+function updateHotspots(){
+  hotspots.forEach(h => {
+    toCam.copy(camera.position).sub(h.pos).normalize();
+    const facing = toCam.dot(h.normal) > 0.25;
+    tmp.copy(h.pos).project(camera);
+    const x = (tmp.x * 0.5 + 0.5) * innerWidth;
+    const y = (-tmp.y * 0.5 + 0.5) * innerHeight;
+    h.el.style.transform = `translate(${x}px, ${y}px) translate(-50%,-50%)`;
+    h.el.classList.toggle('left', x > innerWidth - 280);
+    const vis = showPins && facing;
+    h.el.classList.toggle('hidden', !vis);
+    if (!vis) h.el.classList.remove('open');
+  });
+}
+
+// ---------- Views ----------
+const views = {
+  hero:  { az:  0.62, el: 0.22, r: 7.0 },
+  front: { az:  0.0,  el: 0.08, r: 6.4 },
+  right: { az:  Math.PI/2, el: 0.08, r: 6.0 },
+  back:  { az:  Math.PI,   el: 0.08, r: 6.4 },
+  left:  { az: -Math.PI/2, el: 0.08, r: 6.0 },
+  top:   { az:  0.35, el: 1.05, r: 6.6 },
+};
+function sph(v){ return new THREE.Vector3(Math.sin(v.az)*Math.cos(v.el), Math.sin(v.el), Math.cos(v.az)*Math.cos(v.el)).multiplyScalar(v.r).add(controls.target); }
+function fitR(r){ return r * Math.max(1, 1 / ((innerWidth/innerHeight) * 1.2)); }
+let anim = null;
+function goTo(name){
+  const v = { ...views[name], r: fitR(views[name].r) };
+  const from = camera.position.clone();
+  const to = sph(v);
+  // interpolate on a sphere for a smooth orbit rather than cutting through the product
+  const s0 = new THREE.Spherical().setFromVector3(from.clone().sub(controls.target));
+  const s1 = new THREE.Spherical().setFromVector3(to.clone().sub(controls.target));
+  let dTheta = s1.theta - s0.theta;
+  dTheta = Math.atan2(Math.sin(dTheta), Math.cos(dTheta));
+  anim = { t:0, s0, s1, dTheta };
+  document.querySelectorAll('[data-view]').forEach(b => b.classList.toggle('on', b.dataset.view === name));
+}
+const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+function stepAnim(dt){
+  if (!anim) return;
+  anim.t = reduceMotion ? 1 : Math.min(1, anim.t + dt / 1.1);
+  const e = 1 - Math.pow(1 - anim.t, 3);
+  const s = new THREE.Spherical(
+    THREE.MathUtils.lerp(anim.s0.radius, anim.s1.radius, e),
+    THREE.MathUtils.lerp(anim.s0.phi, anim.s1.phi, e),
+    anim.s0.theta + anim.dTheta * e
+  );
+  camera.position.setFromSpherical(s).add(controls.target);
+  if (anim.t >= 1) anim = null;
+}
+
+document.querySelectorAll('[data-view]').forEach(b => b.addEventListener('click', () => {
+  setSpin(b.dataset.view === 'hero' && spinWanted);
+  goTo(b.dataset.view);
+}));
+
+const spinBtn = document.getElementById('spin');
+let spinWanted = true;
+function setSpin(on){ controls.autoRotate = on; spinBtn.classList.toggle('on', on); spinBtn.setAttribute('aria-pressed', String(on)); }
+spinBtn.addEventListener('click', () => { spinWanted = !controls.autoRotate; setSpin(spinWanted); });
+setSpin(!reduceMotion);
+
+const pinBtn = document.getElementById('pins');
+pinBtn.classList.add('on');
+pinBtn.addEventListener('click', () => { showPins = !showPins; pinBtn.classList.toggle('on', showPins); pinBtn.setAttribute('aria-pressed', String(showPins)); });
+
+controls.addEventListener('start', () => { anim = null; setSpin(false); document.querySelectorAll('[data-view]').forEach(b => b.classList.remove('on')); });
+
+const specs = null, specToggle = null;
+function setSpecs(open){ specs.classList.toggle('collapsed', !open); specToggle.textContent = open ? '–' : '+'; specToggle.setAttribute('aria-expanded', String(open)); specToggle.setAttribute('aria-label', (open?'Collapse':'Expand')+' specifications'); }
+
+
+// initial camera
+camera.position.copy(sph({ ...views.hero, r: fitR(views.hero.r) }));
+controls.update();
+
+addEventListener('resize', () => {
+  camera.aspect = innerWidth/innerHeight; camera.updateProjectionMatrix();
+  renderer.setSize(innerWidth, innerHeight);
+});
+
+const clock = new THREE.Clock();
+renderer.setAnimationLoop(() => {
+  const dt = clock.getDelta();
+  stepAnim(dt);
+  controls.update();
+  renderer.render(scene, camera);
+  updateHotspots();
+});
+</script>
+</body>
+</html>

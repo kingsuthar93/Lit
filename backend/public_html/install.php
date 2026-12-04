@@ -7,7 +7,7 @@
  */
 declare(strict_types=1);
 require_once __DIR__ . '/lpx/bootstrap.php';
-require __DIR__ . '/lpx/seed.php';
+require_once __DIR__ . '/lpx/seed.php';
 
 function lpx_install(array $in): void
 {

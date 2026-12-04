@@ -35,7 +35,7 @@ function lpx_send(string $html, int $code = 200, string $type = 'text/html; char
 
 /* ---------- before installation: plain static site ---------- */
 if (!lpx_installed()) {
-    require __DIR__ . '/lpx/seed.php';
+    require_once __DIR__ . '/lpx/seed.php';
     $file = LPX_PAGES[$path][0] ?? null;
     if ($file && is_file(__DIR__ . '/site/' . $file)) lpx_send((string) file_get_contents(__DIR__ . '/site/' . $file));
     lpx_send('<!doctype html><title>Not found</title><p>Not found. <a href="/">Home</a></p>', 404);
@@ -100,7 +100,7 @@ try {
         } else {
             $html = (string) file_get_contents(__DIR__ . '/site/' . $seo['file']);
         }
-        lpx_send(lpx_finish(lpx_apply_meta($html, $seo, $path)));
+        lpx_send(lpx_finish(lpx_apply_meta($html, $seo + ['jsonld' => lpx_page_schema($path)], $path)));
     }
 
     lpx_send(lpx_404(), 404, 'text/html; charset=UTF-8', 0);

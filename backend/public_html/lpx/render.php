@@ -1,6 +1,7 @@
 <?php
 /** Public-side rendering helpers used by router.php. */
 declare(strict_types=1);
+require_once __DIR__ . '/seed.php';
 
 /** Numbers baked into the static pages, and the setting that replaces each. */
 const LPX_NUMBERS = [
@@ -72,7 +73,9 @@ function lpx_apply_meta(string $html, array $m, string $path): string
         $ga = e($ga);
         $add .= "\n<script async src=\"https://www.googletagmanager.com/gtag/js?id=$ga\"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','$ga');</script>";
     }
-    if (!empty($m['jsonld'])) $add .= "\n" . '<script type="application/ld+json">' . json_encode($m['jsonld'], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) . '</script>';
+    $blocks = $m['jsonld'] ?? [];
+    if ($blocks && isset($blocks['@context'])) $blocks = [$blocks];
+    foreach ($blocks as $b) $add .= "\n" . '<script type="application/ld+json">' . json_encode(array_filter($b, fn($v) => $v !== null && $v !== ''), JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) . '</script>';
     return $head . $add . "\n" . $rest;
 }
 
@@ -88,6 +91,55 @@ function lpx_finish(string $html): string
     }
     $html = str_replace('</body>', '<script src="/assets/forms.js?v=' . LPX_VERSION . '" defer></script></body>', $html);
     return lpx_swap_numbers($html);
+}
+
+/* ---------------- structured data (schema.org) ---------------- */
+function lpx_org(): array
+{
+    $b = base_url();
+    $addr = setting('address', '72B HSIIDC Industrial Area, Hisar Road, Sirsa – 125055, Haryana, India');
+    return [
+        '@context' => 'https://schema.org', '@type' => 'Organization', '@id' => $b . '/#organization',
+        'name' => setting('company_name', 'Litpax Technology Pvt. Ltd.'), 'alternateName' => 'Litpax', 'url' => $b . '/',
+        'logo' => $b . '/assets/img/litpax-logo.png', 'email' => setting('email_main', 'info@litpaxtechnology.com'),
+        'telephone' => clean_phone(setting('phone_main', '08069859776')),
+        'address' => ['@type' => 'PostalAddress', 'streetAddress' => '72B HSIIDC Industrial Area, Hisar Road', 'addressLocality' => 'Sirsa', 'postalCode' => '125055', 'addressRegion' => 'Haryana', 'addressCountry' => 'IN', 'description' => $addr],
+        'contactPoint' => array_values(array_filter([
+            ['@type' => 'ContactPoint', 'contactType' => 'sales', 'telephone' => '+' . wa_number(setting('phone_sales', '919729082922')), 'areaServed' => 'IN', 'availableLanguage' => ['en', 'hi']],
+            ['@type' => 'ContactPoint', 'contactType' => 'customer service', 'telephone' => '+' . wa_number(setting('phone_care', '917988982922')), 'areaServed' => 'IN', 'availableLanguage' => ['en', 'hi']],
+        ])),
+        'sameAs' => ['https://www.facebook.com/litpaxtechnology', 'https://www.instagram.com/litpax_technology/'],
+    ];
+}
+
+/** Breadcrumb trail for a path, using the page names from LPX_PAGES. */
+function lpx_breadcrumb(string $path, string $last = ''): ?array
+{
+    if ($path === '/' || $path === '/404') return null;
+    $b = base_url();
+    $trail = [['Home', '/']];
+    if (strpos($path, '/products/') === 0) $trail[] = ['Products', '/products'];
+    if (strpos($path, '/blog/') === 0) $trail[] = ['Blog', '/blog'];
+    $trail[] = [$last !== '' ? $last : (LPX_PAGES[$path][1] ?? ucfirst(trim(strrchr($path, '/'), '/'))), $path];
+    $items = [];
+    foreach ($trail as $i => [$name, $p]) $items[] = ['@type' => 'ListItem', 'position' => $i + 1, 'name' => $name, 'item' => $b . ($p === '/' ? '/' : $p)];
+    return ['@context' => 'https://schema.org', '@type' => 'BreadcrumbList', 'itemListElement' => $items];
+}
+
+/** JSON-LD for a designed page. */
+function lpx_page_schema(string $path): array
+{
+    $out = [];
+    if ($path === '/') {
+        $out[] = lpx_org();
+        $out[] = ['@context' => 'https://schema.org', '@type' => 'WebSite', '@id' => base_url() . '/#website', 'name' => 'Litpax Technology', 'url' => base_url() . '/', 'publisher' => ['@id' => base_url() . '/#organization'], 'inLanguage' => 'en-IN'];
+    }
+    if ($path === '/contact' || $path === '/about') {
+        $o = lpx_org(); $o['@type'] = 'LocalBusiness'; $o['@id'] = base_url() . '/#localbusiness'; $o['image'] = $o['logo']; $o['parentOrganization'] = ['@id' => base_url() . '/#organization'];
+        if ($path === '/contact') $out[] = $o;
+    }
+    if ($bc = lpx_breadcrumb($path)) $out[] = $bc;
+    return $out;
 }
 
 /* ---------------- shared page shell (header + footer from about.html) ---------------- */
@@ -131,6 +183,11 @@ const LPX_PAGE_CSS = <<<'CSS'
 .lp-art{max-width:780px;margin:0 auto;font-size:17px;line-height:1.75;color:#24384d}
 .lp-art h2{font-size:26px;color:#061c38;margin:36px 0 10px}.lp-art h3{font-size:20px;color:#061c38;margin:28px 0 8px}
 .lp-art img{max-width:100%;height:auto;border-radius:16px}.lp-art a{color:#ee5c5e}
+.lp-art table{width:100%;border-collapse:collapse;margin:18px 0;font-size:15px;display:block;overflow-x:auto}
+.lp-art th,.lp-art td{text-align:left;padding:10px 12px;border-bottom:1px solid #e0e6eb;vertical-align:top}
+.lp-art thead th{background:#061c38;color:#fff;font-size:13px;letter-spacing:.02em}.lp-art thead th:first-child{border-radius:10px 0 0 0}.lp-art thead th:last-child{border-radius:0 10px 0 0}
+.lp-art tbody tr:nth-child(even) td{background:#f5f8fb}.lp-art td:first-child{font-weight:700;color:#061c38}
+.lp-art ul{padding-left:20px}.lp-art li{margin:6px 0}
 .lp-art blockquote{margin:20px 0;padding:14px 20px;border-left:4px solid #ee5c5e;background:#f5f8fb;border-radius:0 12px 12px 0}
 .lp-cover{max-width:980px;margin:-40px auto 30px;position:relative;z-index:2}.lp-cover img{width:100%;max-height:420px;object-fit:contain;background:#fff;border-radius:22px;box-shadow:0 30px 60px -35px rgba(6,28,56,.6)}
 .lp-meta{color:#b8d9ee;font-size:14px;margin-top:14px}
@@ -183,6 +240,7 @@ function lpx_blog_index(string $cat = ''): string
         . '<section class="lp-sec"><div class="wrap">' . $tags . ($cards ? '<div class="lp-grid">' . $cards . '</div>' : '<p class="lp-empty">New articles are on the way. Meanwhile, <a href="/catalogue">browse the catalogue</a>.</p>') . '</div></section>';
     $seo = row('SELECT * FROM seo_pages WHERE path = ?', ['/blog']) ?: [];
     $meta = ['title' => $seo['title'] ?? '' ?: 'Blog – Lithium Battery Guides & News | Litpax Technology', 'description' => $seo['description'] ?? '' ?: 'Guides on choosing lithium batteries for e-rickshaws, e-bikes, inverters and solar, plus news from Litpax Technology.', 'noindex' => $seo['noindex'] ?? 0];
+    $meta['jsonld'] = [lpx_breadcrumb('/blog', 'Blog')];
     return lpx_page('/blog', $meta, $main, LPX_PAGE_CSS);
 }
 
@@ -194,13 +252,15 @@ function lpx_blog_post(array $p): string
         . '<section class="lp-sec"><div class="wrap"><article class="lp-art">' . lpx_safe_html((string) $p['body']) . '</article>'
         . '<div class="lp-cta"><div><h3>Need help choosing a battery?</h3><p>Tell us your vehicle or load. We reply within working hours.</p></div><a class="btn btn-coral" target="_blank" rel="noopener" href="https://wa.me/' . $wa . '?text=' . rawurlencode('Hello Litpax, I read "' . $p['title'] . '" and have a question.') . '">Ask on WhatsApp</a></div>'
         . '</div></section>';
-    $main = str_replace('</h1>', '</h1><div class="lp-meta">' . fmt_date($p['published_at'], 'd M Y') . ' · ' . max(1, (int) round(str_word_count(strip_tags((string) $p['body'])) / 200)) . ' min read</div>', $main);
+    $main = str_replace('</h1>', '</h1><div class="lp-meta">' . fmt_date($p['published_at'], 'd M Y') . ' · ' . max(1, (int) ceil(count(preg_split('/\s+/u', trim(strip_tags((string) $p['body'])))) / 200)) . ' min read</div>', $main);
     $meta = [
         'title' => $p['seo_title'] ?: $p['title'] . ' | Litpax Blog', 'description' => $p['seo_desc'] ?: (string) $p['excerpt'],
         'og_image' => $p['cover'], 'og_type' => 'article', 'noindex' => $p['status'] !== 'published',
         'jsonld' => ['@context' => 'https://schema.org', '@type' => 'BlogPosting', 'headline' => $p['title'], 'datePublished' => date('c', strtotime((string) ($p['published_at'] ?: $p['created_at']))), 'dateModified' => date('c', strtotime((string) $p['updated_at'])),
-            'image' => $p['cover'] ? base_url() . $p['cover'] : null, 'author' => ['@type' => 'Organization', 'name' => 'Litpax Technology'], 'publisher' => ['@type' => 'Organization', 'name' => 'Litpax Technology'], 'mainEntityOfPage' => base_url() . '/blog/' . $p['slug']],
+            'image' => $p['cover'] ? base_url() . $p['cover'] : null, 'description' => $p['seo_desc'] ?: (string) $p['excerpt'], 'articleSection' => $p['category'] ?: null, 'inLanguage' => 'en-IN',
+            'author' => ['@type' => 'Organization', 'name' => 'Litpax Technology', 'url' => base_url() . '/'], 'publisher' => ['@type' => 'Organization', 'name' => 'Litpax Technology', 'logo' => ['@type' => 'ImageObject', 'url' => base_url() . '/assets/img/litpax-logo.png']], 'mainEntityOfPage' => base_url() . '/blog/' . $p['slug']],
     ];
+    $meta['jsonld'] = [$meta['jsonld'], lpx_breadcrumb('/blog/' . $p['slug'], $p['title'])];
     return lpx_page('/blog/' . $p['slug'], $meta, $main, LPX_PAGE_CSS);
 }
 
@@ -245,6 +305,7 @@ function lpx_dealers_page(string $state = '', ?string $msg = null): string
         . ($cards ? '<section class="lp-sec" style="padding-top:0"><div class="wrap"><h2 class="h2">Find a dealer near you</h2><div class="lp-dl">' . $cards . '</div></div></section>' : '');
     $seo = row('SELECT * FROM seo_pages WHERE path = ?', ['/dealers']) ?: [];
     $meta = ['title' => $seo['title'] ?? '' ?: 'Become a Lithium Battery Dealer | Litpax Technology', 'description' => $seo['description'] ?? '' ?: 'Apply to become a Litpax dealer or distributor for e-rickshaw, EV, inverter and solar lithium batteries made in India.', 'noindex' => $seo['noindex'] ?? 0];
+    $meta['jsonld'] = [lpx_breadcrumb('/dealers', 'Dealers')];
     return lpx_page('/dealers', $meta, $main, LPX_PAGE_CSS);
 }
 

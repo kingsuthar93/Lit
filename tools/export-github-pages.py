@@ -73,7 +73,8 @@ for sub in ['assets/img', 'assets/media', 'assets/docs', 'uploads/products']:
 for f in os.listdir(OUT + '/assets/media'):
     if f.endswith('.html'):
         p = OUT + '/assets/media/' + f
-        open(p, 'w', encoding='utf-8').write(rewrite(open(p, encoding='utf-8').read()))
+        txt = rewrite(open(p, encoding='utf-8').read())
+        open(p, 'w', encoding='utf-8').write(txt)
 open(OUT + '/.nojekyll', 'w').write('')
 # preview copy: keep it out of Google so it never competes with the real domain
 open(OUT + '/robots.txt', 'w').write('User-agent: *\nDisallow: /\n')
@@ -90,4 +91,6 @@ for r_, _, fs in os.walk(OUT):
             for m in re.finditer(r'["\'(`]/(assets|uploads)/', t): left.add(m.group(0))
 print('pages', len(pages), 'posts', len(posts), 'redirects', len(redirects))
 print('unprefixed:', sorted(left)[:15])
+for f in os.listdir(OUT + '/assets/media'):
+    assert os.path.getsize(OUT + '/assets/media/' + f) > 1000, f + ' is empty'
 print('files', sum(len(fs) for r_, _, fs in os.walk(OUT) if '.git' not in r_))

@@ -3,7 +3,7 @@
  * Litpax backend installer.
  * Web:  open https://yourdomain/install.php once, fill in the form.
  * CLI:  php install.php --sqlite=/path/db.sqlite --name="Admin" --email=a@b.c --pass=secret [--url=http://localhost:8080]
- * After a successful install this file refuses to run again (lpx/installed.lock). Delete it from the server afterwards.
+ * After a successful install this file deletes itself (and litpax-installer.php) and refuses to run again (lpx/installed.lock).
  */
 declare(strict_types=1);
 require_once __DIR__ . '/lpx/bootstrap.php';
@@ -63,8 +63,11 @@ if (lpx_installed()) {
         lpx_install(['driver' => 'mysql', 'db_host' => trim($_POST['db_host']), 'db_port' => trim($_POST['db_port'] ?? ''), 'db_name' => trim($_POST['db_name']), 'db_user' => trim($_POST['db_user']), 'db_pass' => (string) ($_POST['db_pass'] ?? ''),
             'url' => trim($_POST['url'] ?? ''), 'name' => trim($_POST['name']), 'email' => trim($_POST['email']), 'pass' => $_POST['pass']]);
         $done = 'ok';
+        // remove the installers so nobody can run them again
+        $removed = true;
+        foreach ([__FILE__, __DIR__ . '/litpax-installer.php'] as $f) if (is_file($f) && !@unlink($f)) $removed = false;
     } catch (PDOException $ex) {
-        $err = 'Could not connect to the database. Check the database name, user and password in cPanel → MySQL Databases, and that the user is added to the database with ALL PRIVILEGES. (' . e($ex->getMessage()) . ')';
+        $err = 'Could not connect to the database. Check the database name, user and password. On Hostinger: hPanel → Databases → Management (names start with u…_). On cPanel: MySQL Databases, and add the user to the database with ALL PRIVILEGES. (' . e($ex->getMessage()) . ')';
     } catch (Throwable $ex) {
         $err = e($ex->getMessage());
     }
@@ -76,12 +79,17 @@ $guessUrl = base_url();
 <div class="auth-logo"><span class="lg">L</span> Litpax <b>website manager</b></div>
 <?php if ($done === 'ok'): ?>
   <h1>All set</h1><p>The database is ready and your admin account is created. Products, page titles and redirects were imported from the website.</p>
-  <p class="note warn"><b>Important:</b> delete <code>install.php</code> from the server now (cPanel → File Manager).</p>
+  <?php if (empty($removed)): ?><p class="note warn"><b>Important:</b> delete <code>install.php</code> and <code>litpax-installer.php</code> from the server now (File Manager).</p><?php else: ?><p class="note ok">The installer files were removed from the server.</p><?php endif; ?>
+  <h2 style="font-size:17px;margin:18px 0 6px">Last step: one scheduled job</h2>
+  <p class="muted small" style="margin:0 0 8px">It fetches new blog articles every week and emails you when they go live. Add it once, set to run <b>every hour</b>:</p>
+  <p><b>Hostinger:</b> hPanel → Advanced → <b>Cron Jobs</b> → Custom → paste:<br><b>cPanel:</b> Cron Jobs → Once Per Hour → paste:</p>
+  <p><code style="display:block;white-space:pre-wrap;word-break:break-all;padding:10px;background:#f5f8fb;border-radius:10px">/usr/bin/php <?= e(LPX_DIR) ?>/cron.php</code></p>
   <a class="btn" href="/admin/">Go to the admin login</a>
 <?php elseif ($done === 'already'): ?>
   <h1>Already installed</h1><p>This site is already set up. For safety, the installer will not run again. Delete <code>install.php</code> from the server.</p><a class="btn" href="/admin/">Admin login</a>
 <?php else: ?>
-  <h1>Set up the backend</h1><p class="muted">Create a MySQL database and user first in cPanel → <b>MySQL® Databases</b>, then fill this in. Takes one minute.</p>
+  <h1>Set up the backend</h1><p class="muted">First create a MySQL database and user in your hosting panel, then fill this in.</p>
+  <p class="note small"><b>Hostinger:</b> hPanel → Databases → <b>Management</b> → create database. Hostinger adds a prefix, so the names look like <code>u123456789_litpax</code>. Host is <code>localhost</code>.<br><b>cPanel:</b> MySQL® Databases → create database and user → add the user with ALL PRIVILEGES.</p>
   <?php if ($err): ?><p class="note bad"><?= $err ?></p><?php endif; ?>
   <form method="post" class="form" autocomplete="off">
     <fieldset><legend>1 · Database</legend>

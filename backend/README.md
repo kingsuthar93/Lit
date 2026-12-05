@@ -24,7 +24,11 @@ Your designed website plus a private admin panel at `/admin/` for enquiries, dea
 | Service | Only enquiries assigned to them or not yet assigned |
 | Content editor | Products, blog and SEO. No customer data |
 
-## Install on cPanel (about 15 minutes)
+## Easiest: one-file installer (Hostinger, cPanel, any PHP host)
+
+Upload `litpax-installer.php` into `public_html` with File Manager, open `https://yourdomain/litpax-installer.php`, and follow the steps. It checks the server, moves the host's placeholder page aside, unpacks the site, connects the database, creates your admin login, and deletes itself. Step-by-step for Hostinger: `INSTALL-ON-HOSTINGER.md`.
+
+## Install on cPanel by hand (about 15 minutes)
 
 1. **Create the database.** cPanel → *MySQL® Databases*: create a database (e.g. `litpax`), create a user with a strong password, then *Add User to Database* with **ALL PRIVILEGES**. Note the full names cPanel shows, such as `cpuser_litpax`.
 2. **Check PHP.** cPanel → *Select PHP Version* (or *MultiPHP Manager*): choose **PHP 8.1 or newer** (7.4 works). Make sure `pdo_mysql`, `mbstring` and `gd` are ticked.

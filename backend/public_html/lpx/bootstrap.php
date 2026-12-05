@@ -8,7 +8,7 @@ declare(strict_types=1);
 
 define('LPX_DIR', __DIR__);
 define('LPX_ROOT', dirname(__DIR__));
-define('LPX_VERSION', '1.0.0');
+define('LPX_VERSION', '1.1.0');
 
 date_default_timezone_set('Asia/Kolkata');
 
@@ -103,12 +103,21 @@ function wa_number(string $p): string
     if (strlen($d) === 10) $d = '91' . $d;
     return $d;
 }
+/** True when the visitor reached us over HTTPS, also behind a CDN or proxy (Hostinger, Cloudflare). */
+function lpx_is_https(): bool
+{
+    if (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') return true;
+    if (($_SERVER['SERVER_PORT'] ?? '') == 443) return true;
+    if (strtolower((string) ($_SERVER['HTTP_X_FORWARDED_PROTO'] ?? '')) === 'https') return true;
+    return strpos((string) ($_SERVER['HTTP_CF_VISITOR'] ?? ''), 'https') !== false;
+}
+
 function base_url(): string
 {
     $c = lpx_config();
     if (!empty($c['base_url'])) return rtrim($c['base_url'], '/');
-    $https = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') || (($_SERVER['SERVER_PORT'] ?? '') == 443);
-    return ($https ? 'https' : 'http') . '://' . ($_SERVER['HTTP_HOST'] ?? 'localhost');
+    $host = preg_replace('/[^A-Za-z0-9.:-]/', '', (string) ($_SERVER['HTTP_HOST'] ?? 'localhost'));
+    return (lpx_is_https() ? 'https' : 'http') . '://' . $host;
 }
 
 /* ---------------- settings ---------------- */
@@ -132,7 +141,7 @@ function set_setting(string $k, string $v): void
 function lpx_session(): void
 {
     if (session_status() === PHP_SESSION_ACTIVE) return;
-    $secure = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off');
+    $secure = lpx_is_https();
     session_name('lpxadmin');
     session_set_cookie_params(['lifetime' => 0, 'path' => '/', 'secure' => $secure, 'httponly' => true, 'samesite' => 'Lax']);
     session_start();

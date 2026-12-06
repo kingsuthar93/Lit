@@ -65,6 +65,16 @@ function lpx_seed(): void
 
     // redirects for retired URLs
     $redir = [
+        // old website (before Dec 2026)
+        '/Contact-Us'                => '/contact',
+        '/About-Us'                  => '/about',
+        '/News-Media'                => '/blog',
+        '/Solar-Battery'             => '/products',
+        '/Electric-Bike-Battery'     => '/products/e-mobility',
+        '/Electric-Rickshaw-Battery' => '/products/3-wheeler',
+        '/Electric-Cycle-Battery'    => '/products/e-cycle',
+        '/Portable-Battery'          => '/products/portable',
+        '/Medical-Application'       => '/products/medical',
         '/products/medical-3-2v-lithium-batteries'  => '/products/medical',
         '/products/medical-3-7v-lithium-batteries'  => '/products/medical',
         '/products/medical-7-4v-lithium-batteries'  => '/products/medical',

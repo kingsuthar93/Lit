@@ -313,15 +313,7 @@ function lpx_dealers_page(string $state = '', ?string $msg = null): string
 function lpx_privacy_page(): string
 {
     $body = setting('privacy_html');
-    if ($body === '') {
-        $co = e(setting('company_name', 'Litpax Technology Pvt. Ltd.')); $mail = e(setting('email_main', 'info@litpaxtechnology.com'));
-        $body = "<p>This policy explains how $co collects and uses information sent through this website.</p>"
-            . '<h2>What we collect</h2><p>When you send an enquiry, quote request or dealer application we receive the details you type in: usually your name, phone number, city, email (optional) and your requirement. We also count anonymous clicks on call and WhatsApp buttons to understand which pages help visitors.</p>'
-            . '<h2>How we use it</h2><p>Only to reply to your enquiry, prepare quotes, process dealer applications and provide warranty or service support. We do not sell your information.</p>'
-            . '<h2>WhatsApp and email</h2><p>If you choose to contact us on WhatsApp or by email, your message is also handled by that service under its own privacy policy.</p>'
-            . '<h2>How long we keep it</h2><p>Enquiry records are kept for as long as needed to serve you and for normal business records, then deleted.</p>'
-            . "<h2>Your choices</h2><p>To see, correct or delete the details you sent us, email <a href=\"mailto:$mail\">$mail</a>.</p>";
-    }
+    if ($body === '') $body = (string) @file_get_contents(__DIR__ . '/privacy_default.html');
     $main = lpx_hero('Legal', 'Privacy policy', '', ['' => 'Privacy']) . '<section class="lp-sec"><div class="wrap"><article class="lp-art">' . lpx_safe_html($body) . '</article></div></section>';
     return lpx_page('/privacy', ['title' => 'Privacy Policy | Litpax Technology', 'description' => 'How Litpax Technology handles information sent through this website.'], $main, LPX_PAGE_CSS);
 }

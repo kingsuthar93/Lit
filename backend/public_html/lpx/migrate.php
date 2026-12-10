@@ -2,7 +2,7 @@
 /** Database upgrades after the first install. Safe to call on every admin load. */
 declare(strict_types=1);
 
-const LPX_DB_VERSION = 3;
+const LPX_DB_VERSION = 4;
 
 function lpx_exec_sql(string $sql): void
 {
@@ -81,6 +81,29 @@ ALTER TABLE posts ADD COLUMN source VARCHAR(20) NOT NULL DEFAULT 'manual'
             if (!row('SELECT k FROM settings WHERE k = ?', [$k])) set_setting($k, $d);
         }
         set_setting('db_version', '3');
+    }
+
+    if ($v < 4) {
+        // new designed pages (e.g. /lithium-battery-manufacturer-india) and old-website redirects
+        require_once __DIR__ . '/seed.php';
+        $now = now();
+        foreach (LPX_PAGES as $path => [$file, $label]) {
+            if (row('SELECT id FROM seo_pages WHERE path = ?', [$path])) continue;
+            $f = LPX_ROOT . '/site/' . $file;
+            if (!is_file($f)) continue;
+            $head = (string) file_get_contents($f, false, null, 0, 400000); $title = ''; $desc = '';
+            if (preg_match('~<title>(.*?)</title>~s', $head, $m)) $title = html_entity_decode(trim($m[1]));
+            if (preg_match('~<meta name="description" content="([^"]*)"~', $head, $m)) $desc = html_entity_decode($m[1]);
+            insert('seo_pages', ['path' => $path, 'file' => $file, 'title' => $title, 'description' => $desc, 'og_image' => '', 'noindex' => 0, 'in_sitemap' => 1, 'updated_at' => $now]);
+        }
+        foreach (['/Contact-Us' => '/contact', '/About-Us' => '/about', '/News-Media' => '/blog', '/Solar-Battery' => '/products',
+                  '/Electric-Bike-Battery' => '/products/e-mobility', '/Electric-Rickshaw-Battery' => '/products/3-wheeler',
+                  '/Electric-Cycle-Battery' => '/products/e-cycle', '/Portable-Battery' => '/products/portable',
+                  '/Medical-Application' => '/products/medical'] as $from => $to) {
+            if (!row('SELECT id FROM redirects WHERE from_path = ?', [$from])) insert('redirects', ['from_path' => $from, 'to_path' => $to, 'code' => 301, 'hits' => 0, 'created_at' => $now]);
+        }
+        @unlink(LPX_DIR . '/cache/catalogue.html');
+        set_setting('db_version', '4');
     }
 }
 

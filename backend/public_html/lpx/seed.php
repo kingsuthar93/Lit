@@ -10,6 +10,7 @@ const LPX_PAGES = [
     '/catalogue'                                => ['catalogue.html', 'Catalogue'],
     '/solutions'                                => ['solutions.html', 'Solutions'],
     '/contact'                                  => ['contact.html', 'Contact'],
+    '/lithium-battery-manufacturer-india'       => ['lithium-battery-manufacturer-india.html', 'Lithium battery manufacturer'],
     '/products/e-mobility'                      => ['e-mobility.html', 'E-mobility batteries'],
     '/products/electric-bike-battery-48v'       => ['electric-bike-battery-48v.html', '48V e-bike battery'],
     '/products/electric-bike-battery-60v'       => ['electric-bike-battery-60v.html', '60V e-bike battery'],

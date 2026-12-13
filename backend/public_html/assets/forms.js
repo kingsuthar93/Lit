@@ -30,11 +30,11 @@
       });
     } else if (f.id === 'cf') {
       const name = val(f, 'name'), phone = val(f, 'phone'), msg = val(f, 'msg'), email = val(f, 'email');
-      if (!name || !okPhone(phone) || !msg || (email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email))) return;
+      if (!name || !okPhone(phone) || (email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email))) return;
       const tp = document.querySelector('.tp.on'), topic = tp ? tp.dataset.t : 'Enquiry';
-      const via = e.submitter && e.submitter.dataset.via === 'mail' ? 'email' : 'whatsapp';
+      const sv = e.submitter && e.submitter.dataset.via, via = sv === 'mail' ? 'email' : sv === 'call' ? 'form' : 'whatsapp';
       send('/api/enquiry.php', {
-        type: /dealer/i.test(topic) ? 'dealer' : /oem|custom/i.test(topic) ? 'custom' : 'contact',
+        type: /dealer/i.test(topic) ? 'dealer' : /oem|custom/i.test(topic) ? 'custom' : /service|warranty/i.test(topic) ? 'service' : /export/i.test(topic) ? 'export' : via === 'form' ? 'callback' : 'contact',
         name, phone, email, city: val(f, 'city'), message: msg, product: topic, page, channel: via
       });
     }

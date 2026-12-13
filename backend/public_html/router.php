@@ -83,6 +83,21 @@ try {
         if ($p) lpx_send(lpx_blog_post($p), 200, 'text/html; charset=UTF-8', $preview ? 0 : 300);
     }
 
+    if ($path === '/service' || $path === '/exports') {
+        $msg = null;
+        if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+            require __DIR__ . '/lpx/intake.php';
+            $in = $_POST;
+            $in['type'] = $path === '/service' ? 'service' : 'export';
+            $in['channel'] = 'form';
+            $in['page'] = $path;
+            if ($path === '/exports' && trim((string) ($in['company'] ?? '')) !== '') $in['message'] = 'Company: ' . trim((string) $in['company']) . "\n" . ($in['message'] ?? '');
+            if ($path === '/exports' && !filter_var(trim((string) ($in['email'] ?? '')), FILTER_VALIDATE_EMAIL)) $msg = 'Please enter a valid email address.';
+            else { $r = lpx_save_enquiry($in); $msg = $r['ok'] ? 'ok' : ($r['error'] ?? 'Could not send. Please call us.'); }
+        }
+        lpx_send($path === '/service' ? lpx_service_page($msg) : lpx_exports_page($msg), 200, 'text/html; charset=UTF-8', $msg ? 0 : 300);
+    }
+
     if ($path === '/dealers') {
         $msg = null;
         if ($_SERVER['REQUEST_METHOD'] === 'POST') {

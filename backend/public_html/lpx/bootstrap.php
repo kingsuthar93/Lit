@@ -8,7 +8,7 @@ declare(strict_types=1);
 
 define('LPX_DIR', __DIR__);
 define('LPX_ROOT', dirname(__DIR__));
-define('LPX_VERSION', '1.1.0');
+define('LPX_VERSION', '1.2.0');
 
 date_default_timezone_set('Asia/Kolkata');
 
@@ -240,4 +240,4 @@ function send_mail(string $to, string $subject, string $html): bool
 }
 
 const ENQ_STATUSES = ['new' => 'New', 'contacted' => 'Contacted', 'quoted' => 'Quoted', 'won' => 'Won', 'lost' => 'Lost'];
-const ENQ_TYPES = ['quote' => 'Quote request', 'contact' => 'Contact form', 'catalogue' => 'Catalogue list', 'dealer' => 'Dealer application', 'custom' => 'Custom pack', 'other' => 'Other'];
+const ENQ_TYPES = ['quote' => 'Quote request', 'contact' => 'Contact form', 'callback' => 'Call-back request', 'service' => 'Service & warranty', 'export' => 'Export enquiry', 'catalogue' => 'Catalogue list', 'dealer' => 'Dealer application', 'custom' => 'Custom pack', 'other' => 'Other'];

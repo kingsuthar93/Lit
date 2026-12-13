@@ -89,8 +89,81 @@ function lpx_finish(string $html): string
             . '<style>.lpx-banner a{color:#fff;text-decoration:underline;text-underline-offset:3px}</style>' . $inner . '</div>';
         $html = preg_replace('~(<body[^>]*>)~', '$1' . $b, $html, 1);
     }
-    $html = str_replace('</body>', '<script src="/assets/forms.js?v=' . LPX_VERSION . '" defer></script></body>', $html);
+    $html = lpx_service_chrome($html);
+    $html = str_replace('</body>', '<script src="/assets/forms.js?v=' . LPX_VERSION . '" defer></script><script src="/assets/site-extra.js?v=' . LPX_VERSION . '" defer></script></body>', $html);
     return lpx_swap_numbers($html);
+}
+
+const LPX_IC = [
+    'phone'  => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>',
+    'wa'     => '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>',
+    'tool'   => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/></svg>',
+    'chat'   => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>',
+    'x'      => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>',
+    'check'  => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>',
+];
+
+/** Phone numbers used for service, formatted for display and for links. */
+function lpx_service_numbers(): array
+{
+    $help = setting('phone_main', '08069859776');
+    $hd = preg_replace('/\D/', '', $help);
+    $helpShow = strlen($hd) === 11 && $hd[0] === '0' ? substr($hd, 0, 3) . ' ' . substr($hd, 3, 4) . ' ' . substr($hd, 7) : $help;
+    $wa = wa_number(setting('whatsapp_care', '917988982922'));
+    return ['help' => clean_phone($help), 'help_show' => $helpShow, 'wa' => $wa, 'wa_show' => lpx_fmt_mobile($wa), 'hours' => setting('service_hours', 'Mon–Sat, 9:00 AM – 7:00 PM')];
+}
+
+/** Service strip above the header, Service/Exports in the menu, mobile Call/WhatsApp/Enquire bar and the quick enquiry sheet. */
+function lpx_service_chrome(string $html): string
+{
+    if (strpos($html, 'class="hdr"') === false || strpos($html, 'id="lxSheet"') !== false) return $html;
+    $n = lpx_service_numbers(); $ic = LPX_IC;
+    $path = rtrim((string) parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH), '/') ?: '/';
+
+    $html = str_replace(['href="/warranty-support"', 'href="/service-support"'], 'href="/service"', $html);
+    // menu: Resources (which only pointed to the blog) becomes Service; Exports is added
+    $html = str_replace('<li><a href="/resources">Resources</a></li>', '', $html);
+    $html = preg_replace('~<a href="/resources"(?: class="active" aria-current="page")?>Resources</a>~', '<a href="/service">Service</a><a href="/exports">Exports</a>', $html);
+    if (in_array($path, ['/service', '/exports'], true)) {
+        $html = str_replace(' class="active" aria-current="page"', '', $html);
+        $html = preg_replace('~(<nav class="nav"[^>]*>.*?)<a href="' . $path . '">~s', '$1<a href="' . $path . '" class="active" aria-current="page">', $html, 1);
+    }
+    $html = str_replace('<li><a href="/about">About</a></li><li><a href="/lithium-battery-manufacturer-india">', '<li><a href="/about">About</a></li><li><a href="/service">Service &amp; warranty</a></li><li><a href="/exports">Exports</a></li><li><a href="/lithium-battery-manufacturer-india">', $html);
+
+    $strip = '<div class="lx-svc" role="region" aria-label="Service and warranty helpline"><div class="wrap">'
+        . '<b>' . $ic['tool'] . '<span><span class="lbl-long">Service &amp; </span>warranty claims</span></b>'
+        . '<a class="call" href="tel:' . e($n['help']) . '">' . $ic['phone'] . '<span class="d">Call</span><span class="m">Service helpline</span> ' . e($n['help_show']) . '</a>'
+        . '<a class="wa2" href="https://wa.me/' . e($n['wa']) . '?text=' . rawurlencode('Hello Litpax, I need service / warranty help for my battery.') . '" target="_blank" rel="noopener">' . $ic['wa'] . 'WhatsApp ' . e($n['wa_show']) . '</a>'
+        . '<span class="hrs">' . e($n['hours']) . '</span>'
+        . '<a class="more" href="/service">How to claim</a>'
+        . '</div></div>';
+    $html = preg_replace('~(<header class="hdr")~', $strip . '$1', $html, 1);
+
+    $bar = '<nav class="lx-bar" aria-label="Quick contact">'
+        . '<a class="b-call" href="tel:' . e($n['help']) . '">' . $ic['phone'] . 'Call</a>'
+        . '<a class="b-wa" href="https://wa.me/' . e($n['wa']) . '" target="_blank" rel="noopener">' . $ic['wa'] . 'WhatsApp</a>'
+        . '<a class="b-enq" href="/contact" data-enquire="">' . $ic['chat'] . 'Enquire</a></nav>';
+
+    $topics = ['buy' => 'Buy a battery', 'service' => 'Service & warranty', 'dealer' => 'Become a dealer', 'export' => 'Export', 'oem' => 'OEM / custom pack'];
+    $chips = '';
+    foreach ($topics as $k => $l) $chips .= '<label><input type="radio" name="topic" value="' . $k . '"' . ($k === 'buy' ? ' checked' : '') . '><span>' . e($l) . '</span></label>';
+    $sheet = '<div class="lx-sheet" id="lxSheet" aria-hidden="true"><div class="lx-card" role="dialog" aria-modal="true" aria-labelledby="lxT">'
+        . '<button class="lx-x" type="button" aria-label="Close">' . $ic['x'] . '</button>'
+        . '<div class="lx-body"><h2 id="lxT">We’ll call you back</h2><p class="sub">Leave your name and number. Our team calls you, usually within working hours the same day.</p>'
+        . '<form class="lx-f" novalidate><fieldset class="lx-tps"><legend>What do you need?</legend>' . $chips . '</fieldset>'
+        . '<div class="g2"><label class="fl">Your name<input type="text" name="name" autocomplete="name" maxlength="150" required></label>'
+        . '<label class="fl">Phone number<input type="tel" name="phone" autocomplete="tel" inputmode="tel" maxlength="40" required></label></div>'
+        . '<label class="fl"><span>City <i class="op">(optional)</i></span><input type="text" name="city" autocomplete="address-level2" maxlength="120"></label>'
+        . '<label class="fl"><span>Message <i class="op">(optional)</i></span><textarea name="msg" rows="2" maxlength="2000" placeholder="E.g. 51.2V e-rickshaw battery, 5 units · or battery model and problem"></textarea></label>'
+        . '<input type="text" name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">'
+        . '<p class="lx-err" role="alert"></p><button class="lx-go" type="submit">Request a call back</button>'
+        . '<div class="lx-alt">Or <a href="tel:' . e($n['help']) . '">call ' . e($n['help_show']) . '</a> · <a href="https://wa.me/' . e($n['wa']) . '" target="_blank" rel="noopener">WhatsApp us</a></div>'
+        . '<small style="color:#65788a;text-align:center">Your details are only used to reply. <a href="/privacy" style="color:#65788a">Privacy</a></small></form></div>'
+        . '<div class="lx-ok" hidden role="status"><div class="tick">' . $ic['check'] . '</div><h2>Thank you, <span class="who"></span>!</h2><p>We have your request. Our team will call you on <b class="num"></b>.</p>'
+        . '<div class="row"><a class="c" href="tel:' . e($n['help']) . '">' . str_replace('<svg', '<svg width="16" height="16"', $ic['phone']) . 'Call now</a><a class="w" href="https://wa.me/' . e($n['wa']) . '" target="_blank" rel="noopener">WhatsApp</a></div></div>'
+        . '</div></div>';
+    $html = str_replace('</body>', $bar . $sheet . '</body>', $html);
+    return str_replace('</head>', '<link rel="stylesheet" href="/assets/site-extra.css?v=' . LPX_VERSION . '"></head>', $html);
 }
 
 /* ---------------- structured data (schema.org) ---------------- */
@@ -171,6 +244,7 @@ const LPX_PAGE_CSS = <<<'CSS'
 .lp-hero p{color:#b8d9ee;font-size:17px;max-width:640px;margin:0}
 .lp-hero .crumbs{display:flex;gap:8px;align-items:center;font-size:13px;color:#b8d9ee;margin-bottom:14px}.lp-hero .crumbs a{color:#fff}.lp-hero .crumbs span{color:#b8d9ee!important}
 .lp-sec{padding:60px 0}
+.lp-h2{font-size:clamp(26px,3vw,36px);line-height:1.15;color:#061c38;margin:8px 0 0}
 .lp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .lp-card{display:flex;flex-direction:column;background:#fff;border:1px solid #e0e6eb;border-radius:20px;overflow:hidden;transition:transform .3s,box-shadow .3s,border-color .3s;color:inherit}
 .lp-card:hover{transform:translateY(-4px);border-color:rgba(238,92,94,.45);box-shadow:0 24px 48px -30px rgba(6,28,56,.45)}
@@ -302,11 +376,125 @@ function lpx_dealers_page(string $state = '', ?string $msg = null): string
         . '<small style="color:#65788a">Or WhatsApp our sales team: <a href="https://wa.me/' . $wa . '" target="_blank" rel="noopener">' . e(lpx_fmt_mobile($wa)) . '</a></small></form>'
         . '<div class="lp-perks"><div class="lp-perk"><b>Dealer pricing</b><span>Margins that work for your shop, with clear price lists.</span></div><div class="lp-perk"><b>Factory warranty support</b><span>Direct service help from our Sirsa plant.</span></div><div class="lp-perk"><b>Marketing material</b><span>Shop boards, brochures and an online catalogue you can share.</span></div><div class="lp-perk"><b>Fast dispatch</b><span>Common e-rickshaw and inverter packs ready to ship.</span></div></div>'
         . '</div></section>'
-        . ($cards ? '<section class="lp-sec" style="padding-top:0"><div class="wrap"><h2 class="h2">Find a dealer near you</h2><div class="lp-dl">' . $cards . '</div></div></section>' : '');
+        . ($cards ? '<section class="lp-sec" style="padding-top:0"><div class="wrap"><h2 class="lp-h2">Find a dealer near you</h2><div class="lp-dl">' . $cards . '</div></div></section>' : '');
     $seo = row('SELECT * FROM seo_pages WHERE path = ?', ['/dealers']) ?: [];
     $meta = ['title' => $seo['title'] ?? '' ?: 'Become a Lithium Battery Dealer | Litpax Technology', 'description' => $seo['description'] ?? '' ?: 'Apply to become a Litpax dealer or distributor for e-rickshaw, EV, inverter and solar lithium batteries made in India.', 'noindex' => $seo['noindex'] ?? 0];
     $meta['jsonld'] = [lpx_breadcrumb('/dealers', 'Dealers')];
     return lpx_page('/dealers', $meta, $main, LPX_PAGE_CSS);
+}
+
+/* ---------------- service & warranty ---------------- */
+function lpx_service_page(?string $msg = null): string
+{
+    $n = lpx_service_numbers(); $ic = LPX_IC;
+    $waText = rawurlencode('Hello Litpax, I need service / warranty help.' . "\n" . 'Battery model: ' . "\n" . 'Serial number: ' . "\n" . 'Problem: ');
+    $cats = ['E-rickshaw / e-loader battery', 'Electric scooter / bike battery', 'Inverter / solar battery', 'E-cycle battery', 'Portable power', 'Medical battery', 'Custom pack', 'Not sure'];
+    $opt = '<option value="">Choose…</option>'; foreach ($cats as $c) $opt .= '<option>' . e($c) . '</option>';
+    $note = $msg === 'ok' ? '<p class="lp-ok" role="status">Thank you. Your service request has reached our team. We will call you soon. For anything urgent, call ' . e($n['help_show']) . '.</p>' : ($msg ? '<p class="lp-err" role="alert">' . e($msg) . '</p>' : '');
+    $main = lpx_hero('Service & warranty', 'Battery problem? <span class="acc">Call us first.</span>', 'Most problems are sorted out on the phone. Our service team handles warranty claims for every Litpax battery, whether you bought it from a dealer or directly from us.', ['' => 'Service & warranty'])
+        . '<section class="lp-sec sv-top"><div class="wrap sv-call">'
+        . '<a class="sv-big" href="tel:' . e($n['help']) . '"><span class="sv-ic">' . $ic['phone'] . '</span><small>Service helpline</small><b>' . e($n['help_show']) . '</b><span class="sv-sub">' . e($n['hours']) . ' · Tap to call</span></a>'
+        . '<a class="sv-big sv-wa" href="https://wa.me/' . e($n['wa']) . '?text=' . $waText . '" target="_blank" rel="noopener"><span class="sv-ic">' . $ic['wa'] . '</span><small>WhatsApp service</small><b>' . e($n['wa_show']) . '</b><span class="sv-sub">Send photos or a short video of the problem</span></a>'
+        . '</div></section>'
+        . '<section class="lp-sec" id="claim" style="padding-top:10px"><div class="wrap"><span class="eyebrow">Warranty claim</span><h2 class="lp-h2">How a warranty claim works</h2>'
+        . '<ol class="sv-steps">'
+        . '<li><b>Call or WhatsApp us</b><span>Tell us your battery model and what is going wrong. You can call us directly even if you bought from a dealer.</span></li>'
+        . '<li><b>Share the details</b><span>The serial number from the battery label, your invoice or purchase date, the dealer’s name, and a photo or video if you can.</span></li>'
+        . '<li><b>We check it with you</b><span>Our technician goes through the problem with you on the phone. On compatible packs, readings from the Litpax Connect app help us find the cause quickly.</span></li>'
+        . '<li><b>Repair or replacement</b><span>If the battery is covered by warranty, we arrange repair or replacement through your dealer or our Sirsa service centre.</span></li>'
+        . '</ol></div></section>'
+        . '<section class="lp-sec" id="request" style="padding-top:0"><div class="wrap lp-two">'
+        . '<div class="lp-perks"><div class="lp-perk sv-keep"><b>Keep these ready before you call</b><ul><li>Battery model or voltage (for example 51.2V e-rickshaw)</li><li>Serial number from the battery label</li><li>Invoice or purchase date</li><li>Dealer or shop name and city</li><li>What happens: no charge, low backup, cuts off, swelling, error light…</li></ul></div>'
+        . '<div class="lp-perk"><b>Safety first</b><span>If a battery is swollen, very hot, smells of burning or leaks, stop using it, disconnect it if it is safe to do so, keep it away from people and call us straight away.</span></div>'
+        . '<div class="lp-perk"><b>Dealers</b><span>Call the same helpline for customer claims and spare battery support for your shop.</span></div></div>'
+        . '<form class="lp-form" method="post" action="/service#request">' . $note
+        . '<h2 style="margin:0;font-size:24px;color:#061c38">Can’t call now? Send a service request</h2><p style="margin:-6px 0 0;color:#65788a">We will call you back.</p>'
+        . '<div class="g2"><label>Your name *<input name="name" required maxlength="150" autocomplete="name"></label><label>Phone *<input name="phone" type="tel" required maxlength="40" autocomplete="tel" inputmode="tel"></label></div>'
+        . '<div class="g2"><label>Battery type<select name="product">' . $opt . '</select></label><label>Serial number<input name="details" maxlength="120" placeholder="On the battery label"></label></div>'
+        . '<div class="g2"><label>Purchase date<input name="quantity" type="month" maxlength="40"></label><label>City<input name="city" maxlength="120" autocomplete="address-level2"></label></div>'
+        . '<label>What is the problem? *<textarea name="message" rows="3" required maxlength="2000" placeholder="E.g. backup dropped to 2 hours, battery not charging"></textarea></label>'
+        . '<input type="text" name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">'
+        . '<button class="btn btn-coral" type="submit">Send service request</button></form>'
+        . '</div></section>'
+        . '<section class="lp-sec" style="padding-top:0"><div class="wrap lp-faq"><h2 class="lp-h2">Common questions</h2>'
+        . '<details><summary>How long is my battery’s warranty?</summary><p>It depends on the battery model. The warranty period is printed on your warranty card and invoice, and our team will confirm it when you call.</p></details>'
+        . '<details><summary>I bought from a dealer. Whom should I contact?</summary><p>Either. You can call our helpline directly or visit your dealer. We work with the dealer on every claim.</p></details>'
+        . '<details><summary>What does the warranty not cover?</summary><p>Usually physical damage, water damage, opening or modifying the pack, and using the wrong charger. The exact terms are on your warranty card; ask us if you are unsure.</p></details>'
+        . '<details><summary>Do you help with batteries out of warranty?</summary><p>Yes. Call us and we will tell you what can be checked or repaired, and what it would cost.</p></details>'
+        . '</div></section>';
+    $css = LPX_PAGE_CSS . '
+.sv-top{padding:34px 0 30px}.sv-call{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.sv-big{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto auto;column-gap:18px;align-items:center;background:#061c38;color:#fff;border-radius:22px;padding:24px 26px;text-decoration:none;box-shadow:0 24px 50px -32px rgba(6,28,56,.8);transition:transform .2s}
+.sv-big:hover{transform:translateY(-3px)}.sv-big.sv-wa{background:#0f7a3f}
+.sv-ic{grid-row:1/4;width:62px;height:62px;border-radius:18px;background:#ee5c5e;display:grid;place-items:center}.sv-big.sv-wa .sv-ic{background:#25d366}.sv-ic svg{width:30px;height:30px;color:#fff}
+.sv-big small{color:#b8d9ee;font-size:13px;letter-spacing:.06em;text-transform:uppercase;font-weight:700}.sv-big b{font-size:clamp(26px,3.4vw,36px);line-height:1.15}.sv-sub{color:#d8e6f1;font-size:14px}
+.sv-steps{list-style:none;counter-reset:s;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.sv-steps li{counter-increment:s;background:#fff;border:1px solid #e0e6eb;border-radius:18px;padding:20px}
+.sv-steps li::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#ee5c5e;color:#fff;font-weight:700;margin-bottom:12px}
+.sv-steps b{display:block;color:#061c38;font-size:17px;margin-bottom:6px}.sv-steps span{color:#65788a;font-size:14.5px;line-height:1.55}
+.sv-keep ul{margin:8px 0 0;padding-left:18px;color:#65788a;font-size:14.5px;line-height:1.7}
+.lp-faq{max-width:860px}.lp-faq details{background:#fff;border:1px solid #e0e6eb;border-radius:14px;margin:10px 0;padding:0 18px}.lp-faq summary{cursor:pointer;padding:16px 0;font-weight:700;color:#061c38}.lp-faq details p{margin:0 0 16px;color:#65788a;line-height:1.6}
+.lp-h2{font-size:clamp(26px,3vw,36px);line-height:1.15;color:#061c38;margin:8px 0 0}
+@media (max-width:900px){.sv-steps{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.sv-call,.sv-steps{grid-template-columns:1fr}.sv-big{padding:18px}.sv-ic{width:50px;height:50px}}';
+    $meta = ['title' => 'Battery Service & Warranty Claims | Litpax Technology', 'description' => 'Litpax battery service and warranty claims: call ' . $n['help_show'] . ' or WhatsApp ' . $n['wa_show'] . '. How to raise a claim, what to keep ready, and a service request form.'];
+    $meta['jsonld'] = [lpx_breadcrumb('/service', 'Service & warranty')];
+    return lpx_page('/service', $meta, $main, $css);
+}
+
+/* ---------------- exports ---------------- */
+function lpx_exports_page(?string $msg = null): string
+{
+    $n = lpx_service_numbers();
+    $wa = wa_number(setting('whatsapp_sales', '919729082922'));
+    $email = setting('email_main', 'info@litpaxtechnology.com');
+    $cats = ['E-rickshaw / e-loader batteries (LiFePO4)', 'Electric scooter & bike batteries', 'Inverter & solar batteries (LiFePO4)', 'E-cycle batteries', 'Portable power', 'Medical batteries', 'Custom battery packs'];
+    $opt = '<option value="">Choose…</option>'; foreach ($cats as $c) $opt .= '<option>' . e($c) . '</option>';
+    $note = $msg === 'ok' ? '<p class="lp-ok" role="status">Thank you. Your export enquiry has reached our team. We will reply by email or WhatsApp within 2 working days.</p>' : ($msg ? '<p class="lp-err" role="alert">' . e($msg) . '</p>' : '');
+    $main = lpx_hero('Exports', 'Lithium batteries made in India, <span class="acc">for buyers worldwide</span>', 'Litpax designs, assembles and tests LiFePO₄ and lithium-ion battery packs in Sirsa, India, for importers, distributors and OEMs outside India.', ['' => 'Exports'])
+        . '<section class="lp-sec"><div class="wrap"><span class="eyebrow">What we can supply</span><h2 class="lp-h2">Battery packs we build for you</h2>'
+        . '<div class="lp-grid ex-grid">'
+        . '<a class="lp-card" href="/products/3-wheeler"><div class="bd"><small>LiFePO₄ · 51.2V, 60V</small><h3>E-rickshaw &amp; e-loader</h3><p>Long-life packs for three-wheelers and cargo loaders.</p></div></a>'
+        . '<a class="lp-card" href="/products/e-mobility"><div class="bd"><small>Lithium-ion · 48V, 60V, 74V</small><h3>Electric scooter &amp; bike</h3><p>Compact packs for two-wheelers, multiple Ah options.</p></div></a>'
+        . '<a class="lp-card" href="/catalogue#cat-inv"><div class="bd"><small>LiFePO₄ · 12.8V, 25.6V, 51.2V</small><h3>Inverter &amp; solar storage</h3><p>Home, office and solar energy storage.</p></div></a>'
+        . '<a class="lp-card" href="/products/e-cycle"><div class="bd"><small>25.6V, 36V</small><h3>E-cycle</h3><p>Batteries for electric bicycles.</p></div></a>'
+        . '<a class="lp-card" href="/products/medical"><div class="bd"><small>3.2V to 14.8V</small><h3>Medical &amp; devices</h3><p>Small packs for medical and portable equipment.</p></div></a>'
+        . '<a class="lp-card" href="/products/custom"><div class="bd"><small>NMC or LiFePO₄</small><h3>Custom packs</h3><p>Your voltage, capacity, connector and case.</p></div></a>'
+        . '</div></div></section>'
+        . '<section class="lp-sec" style="padding-top:0"><div class="wrap"><span class="eyebrow">Working with Litpax</span><h2 class="lp-h2">How an export order works</h2>'
+        . '<ol class="sv-steps"><li><b>Send your requirement</b><span>Application, voltage and capacity, quantity, destination country and any standards your market needs.</span></li>'
+        . '<li><b>Technical discussion &amp; quote</b><span>Our engineers confirm the pack design and we send a quotation for the shipping terms you need.</span></li>'
+        . '<li><b>Samples &amp; approval</b><span>Ask about sample units so you can test before a bulk order.</span></li>'
+        . '<li><b>Production &amp; dispatch</b><span>Packs are built and tested in Sirsa. We work with you and your freight forwarder on packing and documents for shipping lithium batteries.</span></li></ol>'
+        . '<div class="ex-facts"><div><b>Manufacturer</b><span>Own plant in Sirsa, Haryana, India</span></div><div><b>Quality system</b><span>ISO 9001:2015 certified</span></div><div><b>Chemistries</b><span>LiFePO₄ and lithium-ion (NMC)</span></div><div><b>Documents</b><span>Ask for the test reports and shipping documents your country requires</span></div></div>'
+        . '</div></section>'
+        . '<section class="lp-sec" id="enquiry" style="padding-top:0"><div class="wrap lp-two">'
+        . '<form class="lp-form" method="post" action="/exports#enquiry">' . $note
+        . '<h2 style="margin:0;font-size:24px;color:#061c38">Export enquiry</h2>'
+        . '<div class="g2"><label>Your name *<input name="name" required maxlength="150" autocomplete="name"></label><label>Company<input name="company" maxlength="150" autocomplete="organization"></label></div>'
+        . '<div class="g2"><label>Country *<input name="city" required maxlength="120" autocomplete="country-name"></label><label>Email *<input name="email" type="email" required maxlength="190" autocomplete="email"></label></div>'
+        . '<div class="g2"><label>Phone / WhatsApp (with country code) *<input name="phone" type="tel" required maxlength="40" autocomplete="tel" placeholder="+971 50 123 4567"></label><label>Quantity<input name="quantity" maxlength="40" placeholder="E.g. 200 packs / month"></label></div>'
+        . '<label>Product<select name="product">' . $opt . '</select></label>'
+        . '<label>Requirement<textarea name="message" rows="3" maxlength="2000" placeholder="Voltage, capacity, application, standards needed"></textarea></label>'
+        . '<input type="text" name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">'
+        . '<button class="btn btn-coral" type="submit">Send export enquiry</button></form>'
+        . '<div class="lp-perks"><div class="lp-perk"><b>Email</b><span><a href="mailto:' . e($email) . '?subject=' . rawurlencode('Export enquiry') . '" style="color:#ee5c5e">' . e($email) . '</a></span></div>'
+        . '<div class="lp-perk"><b>WhatsApp</b><span><a href="https://wa.me/' . e($wa) . '?text=' . rawurlencode('Hello Litpax, export enquiry:') . '" target="_blank" rel="noopener" style="color:#ee5c5e">' . e(lpx_fmt_mobile($wa)) . '</a></span></div>'
+        . '<div class="lp-perk"><b>Phone</b><span><a href="tel:+91' . e(ltrim($n['help'], '0')) . '" style="color:#ee5c5e">+91 ' . e(ltrim($n['help_show'], '0')) . '</a> (India, ' . e($n['hours']) . ' IST)</span></div>'
+        . '<div class="lp-perk"><b>Visit the plant</b><span>72B HSIIDC Industrial Area, Hisar Road, Sirsa 125055, Haryana, India</span></div></div>'
+        . '</div></section>';
+    $css = LPX_PAGE_CSS . '
+.sv-steps{list-style:none;counter-reset:s;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.sv-steps li{counter-increment:s;background:#fff;border:1px solid #e0e6eb;border-radius:18px;padding:20px}
+.sv-steps li::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#ee5c5e;color:#fff;font-weight:700;margin-bottom:12px}
+.sv-steps b{display:block;color:#061c38;font-size:17px;margin-bottom:6px}.sv-steps span{color:#65788a;font-size:14.5px;line-height:1.55}
+.ex-grid{margin-top:20px}.ex-facts{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}.ex-facts div{background:#061c38;color:#fff;border-radius:16px;padding:16px 18px}.ex-facts b{display:block;color:#b8d9ee;font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px}.ex-facts span{font-size:15px;line-height:1.45}
+.lp-h2{font-size:clamp(26px,3vw,36px);line-height:1.15;color:#061c38;margin:8px 0 0}
+@media (max-width:900px){.sv-steps,.ex-facts{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.sv-steps,.ex-facts{grid-template-columns:1fr}}';
+    $meta = ['title' => 'Lithium Battery Exporter from India | Litpax Technology', 'description' => 'Export enquiries for LiFePO4 and lithium-ion battery packs made in India: e-rickshaw, EV, inverter and solar, medical and custom packs from Litpax, Sirsa.'];
+    $meta['jsonld'] = [lpx_breadcrumb('/exports', 'Exports')];
+    return lpx_page('/exports', $meta, $main, $css);
 }
 
 /* ---------------- privacy & 404 ---------------- */
@@ -408,6 +596,8 @@ function lpx_sitemap(): string
     }
     $add('/blog', now(), '0.6');
     $add('/dealers', now(), '0.5');
+    $add('/service', now(), '0.7');
+    $add('/exports', now(), '0.6');
     foreach (rows("SELECT slug, updated_at FROM posts WHERE status = 'published' AND published_at <= ? ORDER BY published_at DESC", [now()]) as $p) $add('/blog/' . $p['slug'], $p['updated_at'], '0.5');
     return $x . '</urlset>';
 }

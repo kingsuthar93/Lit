@@ -99,6 +99,11 @@ ALTER TABLE posts ADD COLUMN source VARCHAR(20) NOT NULL DEFAULT 'manual'
         foreach (LPX_OLD_SITE_REDIRECTS as $from => $to) {
             if (!row('SELECT id FROM redirects WHERE from_path = ?', [$from])) insert('redirects', ['from_path' => $from, 'to_path' => $to, 'code' => 301, 'hits' => 0, 'created_at' => $now]);
         }
+        // service and exports pages
+        q("UPDATE redirects SET to_path = '/service' WHERE from_path IN ('/warranty-support', '/service-support')");
+        foreach (['/warranty' => '/service', '/export' => '/exports'] as $from => $to) {
+            if (!row('SELECT id FROM redirects WHERE from_path = ?', [$from])) insert('redirects', ['from_path' => $from, 'to_path' => $to, 'code' => 301, 'hits' => 0, 'created_at' => $now]);
+        }
         @unlink(LPX_DIR . '/cache/catalogue.html');
         set_setting('db_version', '4');
     }

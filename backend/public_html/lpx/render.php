@@ -110,7 +110,7 @@ function lpx_service_numbers(): array
     $hd = preg_replace('/\D/', '', $help);
     $helpShow = strlen($hd) === 11 && $hd[0] === '0' ? substr($hd, 0, 3) . ' ' . substr($hd, 3, 4) . ' ' . substr($hd, 7) : $help;
     $wa = wa_number(setting('whatsapp_care', '917988982922'));
-    return ['help' => clean_phone($help), 'help_show' => $helpShow, 'wa' => $wa, 'wa_show' => lpx_fmt_mobile($wa), 'hours' => setting('service_hours', 'Mon–Sat, 9:00 AM – 7:00 PM')];
+    return ['help' => clean_phone($help), 'help_show' => $helpShow, 'wa' => $wa, 'wa_show' => lpx_fmt_mobile($wa), 'hours' => setting('service_hours', '24×7 helpline')];
 }
 
 /** Service strip above the header, Service/Exports in the menu, mobile Call/WhatsApp/Enquire bar and the quick enquiry sheet. */
@@ -149,7 +149,7 @@ function lpx_service_chrome(string $html): string
     foreach ($topics as $k => $l) $chips .= '<label><input type="radio" name="topic" value="' . $k . '"' . ($k === 'buy' ? ' checked' : '') . '><span>' . e($l) . '</span></label>';
     $sheet = '<div class="lx-sheet" id="lxSheet" aria-hidden="true"><div class="lx-card" role="dialog" aria-modal="true" aria-labelledby="lxT">'
         . '<button class="lx-x" type="button" aria-label="Close">' . $ic['x'] . '</button>'
-        . '<div class="lx-body"><h2 id="lxT">We’ll call you back</h2><p class="sub">Leave your name and number. Our team calls you, usually within working hours the same day.</p>'
+        . '<div class="lx-body"><h2 id="lxT">We’ll call you back</h2><p class="sub">Leave your name and number. Our team calls you back as soon as possible, 24×7.</p>'
         . '<form class="lx-f" novalidate><fieldset class="lx-tps"><legend>What do you need?</legend>' . $chips . '</fieldset>'
         . '<div class="g2"><label class="fl">Your name<input type="text" name="name" autocomplete="name" maxlength="150" required></label>'
         . '<label class="fl">Phone number<input type="tel" name="phone" autocomplete="tel" inputmode="tel" maxlength="40" required></label></div>'

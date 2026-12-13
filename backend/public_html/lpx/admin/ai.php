@@ -87,10 +87,12 @@ if (is_post()) {
         } elseif ($act === 'settings' && can('settings')) {
             set_setting('ai_enabled', isset($_POST['ai_enabled']) ? '1' : '0');
             set_setting('ai_publish', post('ai_publish') === 'review' ? 'review' : 'auto');
-            set_setting('ai_per_week', (string) max(1, min(7, (int) post('ai_per_week', '6'))));
+            set_setting('ai_per_week', (string) max(1, min(14, (int) post('ai_per_week', '6'))));
+            set_setting('ai_per_day', (string) max(1, min(3, (int) post('ai_per_day', '1'))));
             $days = array_values(array_intersect(array_map('intval', is_array($_POST['ai_days'] ?? null) ? $_POST['ai_days'] : []), [1, 2, 3, 4, 5, 6, 7]));
             set_setting('ai_days', implode(',', $days ?: [1, 2, 3, 4, 5, 6]));
             set_setting('ai_hour', (string) max(0, min(23, (int) post('ai_hour', '10'))));
+            lpx_reslot_pack_posts();
             $src = post('pack_source');
             if ($src === '' || preg_match('~^https://\S+\.json$~', $src)) set_setting('pack_source', $src);
             else flash('The article source must be an https:// address ending in .json. It was not changed.', 'warn');
@@ -196,7 +198,7 @@ if ($tab === 'settings') {
     $cronUrl = base_url() . '/api/cron.php?key=' . setting('cron_key');
     echo '<form class="split" method="post">' . csrf_field() . '<input type="hidden" name="act" value="settings"><div>'
         . '<div class="card form"><h2 style="margin:0">Publishing</h2>'
-        . '<div class="g2"><label>Articles per week<input type="number" name="ai_per_week" min="1" max="7" value="' . (int) setting('ai_per_week', '6') . '"></label><label>Publish time (hour, 0–23)<input type="number" name="ai_hour" min="0" max="23" value="' . (int) setting('ai_hour', '10') . '"></label></div>'
+        . '<div class="g2"><label>Articles per week<input type="number" name="ai_per_week" min="1" max="14" value="' . (int) setting('ai_per_week', '6') . '"></label><label>Most per day<input type="number" name="ai_per_day" min="1" max="3" value="' . (int) setting('ai_per_day', '1') . '"></label><label>Publish time (hour, 0–23)<input type="number" name="ai_hour" min="0" max="23" value="' . (int) setting('ai_hour', '10') . '"></label></div>'
         . '<div><span class="lbl">Publishing days (one article per day)</span><div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:8px">' . $dc . '</div></div>'
         . '<fieldset><legend>When new articles arrive</legend>'
         . '<label class="check"><input type="radio" name="ai_publish" value="auto"' . (setting('ai_publish', 'auto') !== 'review' ? ' checked' : '') . '> <span><b>Schedule them</b><br><span class="muted small">Each article gets the next free day and goes live on its own. Preview, edit, hold or publish early from the Schedule tab.</span></span></label>'

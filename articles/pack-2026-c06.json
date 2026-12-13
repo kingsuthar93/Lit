@@ -1,0 +1,203 @@
+{
+ "pack": "2026-c06",
+ "created": "2026-12-14",
+ "articles": [
+  {
+   "keyword": "what is bms in lithium battery",
+   "language": "en",
+   "category": "Guides",
+   "cover": "/uploads/products/60v-e-rickshaw-battery.webp",
+   "slug": "what-is-bms-in-lithium-battery",
+   "title": "What is a BMS in a lithium battery and why it matters",
+   "seo_title": "What Is BMS in a Lithium Battery? Simple Guide | Litpax",
+   "seo_desc": "What a battery management system (BMS) does in a lithium battery: protection, cell balancing, monitoring and smart BMS features, explained simply with examples.",
+   "excerpt": "Every safe lithium battery has a BMS. Here is what it does, what a smart BMS adds, and why a cheap BMS causes problems.",
+   "body_html": "<p>A <strong>BMS (battery management system)</strong> is the electronic circuit inside a lithium battery that watches every cell and protects the battery. Without it, lithium cells can be damaged by over-charging, deep discharge or heat.</p>\n<h2>What a BMS does</h2>\n<table><thead><tr><th>Job</th><th>What it means for you</th></tr></thead><tbody><tr><td>Over-charge protection</td><td>stops charging when cells are full</td></tr><tr><td>Over-discharge protection</td><td>cuts power before cells are drained too far</td></tr><tr><td>Over-current and short-circuit protection</td><td>cuts power if too much current flows</td></tr><tr><td>Temperature protection</td><td>stops charging or discharging if too hot or cold</td></tr><tr><td>Cell balancing</td><td>keeps all cells at the same level so the pack lasts</td></tr><tr><td>Monitoring (smart BMS)</td><td>shows charge %, voltage, temperature and alarms</td></tr></tbody></table>\n<h2>Smart BMS</h2>\n<p>A smart BMS can talk to an app or an inverter. On compatible Litpax packs, the Litpax Connect app shows the battery's state, and our <a href=\"/service\">service team</a> can use the readings to help on the phone. Litpax 60V e-rickshaw batteries have a smart BMS.</p>\n<h2>Why a weak BMS causes trouble</h2>\n<ul><li>Cuts off too early on climbs or heavy loads.</li><li>Poor balancing leaves some cells weaker, so range falls early.</li><li>Missing temperature protection.</li></ul>\n<h2>What to ask before buying</h2>\n<ul><li>Continuous and peak current rating.</li><li>Does it balance cells?</li><li>Temperature sensors?</li><li>Display or app?</li></ul>\n<h2>FAQ</h2><h3>What is BMS in a lithium battery?</h3><p>The battery management system: electronics that protect and balance the cells and, in smart packs, report the battery’s state.</p><h3>Can a lithium battery work without BMS?</h3><p>It should not. Without a BMS, cells can be over-charged or over-discharged, which is unsafe.</p><h3>What is a smart BMS?</h3><p>A BMS that also communicates data to an app, display or inverter.</p>\n<p>Browse the <a href=\"/catalogue\">full Litpax catalogue</a> or <a href=\"/contact\">tell us what you need to power</a>.</p>",
+   "keywords_extra": [
+    "bms lithium",
+    "lifepo4 battery bms",
+    "48v lithium battery bms",
+    "60v lithium ion bms",
+    "bms for lithium battery",
+    "lithium battery with bms",
+    "12v lithium battery bms"
+   ]
+  },
+  {
+   "keyword": "electric scooter battery replacement cost",
+   "language": "en",
+   "category": "Buying guides",
+   "cover": "/uploads/products/60v-electric-bike-battery.webp",
+   "slug": "electric-scooter-battery-replacement-cost",
+   "title": "Electric scooter battery replacement cost: when to replace and what to pay",
+   "seo_title": "Electric Scooter Battery Replacement Cost | Litpax",
+   "seo_desc": "Electric scooter battery replacement cost in India: typical prices by voltage, signs you need a new battery, repair vs replace, and how to avoid overpaying.",
+   "excerpt": "Thinking of replacing your scooter battery? Typical costs, the signs it is due, and when a repair is enough.",
+   "body_html": "<p>Most electric scooter owners replace the main battery once or twice in the scooter's life. Knowing the typical cost and the warning signs helps you plan.</p>\n<h2>Typical replacement cost</h2>\n<table><thead><tr><th>Scooter battery</th><th>Typical pack price (Dec 2026)</th></tr></thead><tbody><tr><td>48V 24–30Ah lithium</td><td>about ₹18,000 – ₹27,000</td></tr><tr><td>60V 30Ah lithium</td><td>about ₹15,000 – ₹35,000</td></tr><tr><td>72V 40–45Ah lithium</td><td>around ₹55,000 – ₹60,000</td></tr></tbody></table>\n<p><em>Price ranges are typical listings seen in India in December 2026, including different brands, cells and warranties. They are a guide, not a quote, and change with cell prices. For today's Litpax price, <a href=\"/contact\">send an enquiry</a> or call the number at the top of this page.</em></p>\n<h2>Signs you need a new battery</h2>\n<ul>\n<li>Range has dropped below about 60–70% of what it was.</li>\n<li>The scooter cuts out under load even with charge showing.</li>\n<li>The pack takes much longer to charge, or stops charging.</li>\n<li>Swelling, heat or a burning smell: stop using it and call service.</li>\n</ul>\n<h2>Repair or replace?</h2>\n<p>A pack with one weak cell group or a failed BMS can sometimes be repaired. A pack where most cells have aged is better replaced. A technician can test cell groups and tell you which applies.</p>\n<h2>Upgrade while you replace</h2>\n<ul>\n<li>Choose more Ah if your box has space, for more range.</li>\n<li>Switch from lead-acid to lithium at the same voltage.</li>\n<li>Ask for a longer warranty.</li>\n</ul>\n<p>Litpax builds <a href=\"/products/e-mobility\">48V, 60V and 74V scooter packs</a> in multiple Ah options to fit common battery boxes.</p>\n<h2>FAQ</h2><h3>How much does it cost to replace an electric scooter battery?</h3><p>In India, a 60V 30Ah lithium pack typically costs about ₹15,000–₹35,000 (December 2026), and a 48V pack about ₹18,000–₹27,000.</p><h3>Can a scooter battery be repaired?</h3><p>Sometimes, if only a cell group or the BMS has failed. A test shows whether repair makes sense.</p><h3>Can I get more range with the replacement?</h3><p>Yes, if a higher-Ah pack fits your battery box at the same voltage.</p>\n<p>Replacing a scooter battery? See the <a href=\"/products/e-mobility\">Litpax 48V, 60V and 74V packs</a> or <a href=\"/contact\">ask for a quote</a>.</p>",
+   "keywords_extra": [
+    "electric scooter battery repair near me",
+    "lithium battery replacement",
+    "scooty battery replacement"
+   ]
+  },
+  {
+   "keyword": "ev battery pack manufacturers in india",
+   "language": "en",
+   "category": "Business",
+   "cover": "/uploads/products/cat-emob.webp",
+   "slug": "oem-lithium-battery-pack-supplier-for-ev-brands",
+   "title": "OEM lithium battery packs for EV brands: what a supplier should provide",
+   "seo_title": "OEM Lithium Battery Pack Supplier for EV Brands | Litpax",
+   "seo_desc": "For EV and equipment makers: what to expect from an OEM lithium battery pack supplier, from specification and samples to validation, production and support.",
+   "excerpt": "Vehicle and equipment makers need more than a battery: design, validation and steady supply. Here is what to expect.",
+   "body_html": "<p>Electric two- and three-wheeler brands, equipment makers and integrators often buy battery packs from a specialist manufacturer. A good OEM supplier works as an engineering partner, not just a seller.</p>\n<h2>What to share with a supplier</h2>\n<table><thead><tr><th>Item</th><th>Example</th></tr></thead><tbody><tr><td>Application</td><td>e-scooter, e-rickshaw, AGV, medical device</td></tr><tr><td>Voltage and capacity</td><td>60V 30Ah, 51.2V 105Ah</td></tr><tr><td>Peak and continuous current</td><td>from motor and controller data</td></tr><tr><td>Space envelope</td><td>box size and mounting</td></tr><tr><td>Connectors and communication</td><td>CAN, UART or none</td></tr><tr><td>Volumes</td><td>samples, pilot, monthly</td></tr></tbody></table>\n<h2>What the supplier should provide</h2>\n<ol><li>Pack design: cell choice, series/parallel layout, BMS, case.</li><li>Samples for fit and road tests.</li><li>Test data and documents your validation needs.</li><li>Production with consistent cells and testing of every pack.</li><li>Warranty and field support for your customers.</li></ol>\n<h2>Litpax for OEMs</h2>\n<p>Litpax supplies 13+ electric mobility and energy brands. We build NMC and LiFePO₄ packs from 3.2V to 74V, in-house, at our ISO 9001:2015 certified plant in Sirsa. Start with a <a href=\"/products/custom\">custom pack enquiry</a>, and see our <a href=\"/blog/custom-lithium-battery-pack-specification-sheet\">custom pack specification sheet</a>.</p>\n<h2>FAQ</h2><h3>How do I find an OEM battery pack supplier in India?</h3><p>Look for in-house design and testing, a quality system, references from other brands and clear support terms.</p><h3>Can Litpax build packs to our specification?</h3><p>Yes, NMC or LiFePO₄, to your voltage, capacity, size and communication needs.</p><h3>Do you supply samples?</h3><p>Yes, samples are part of the development process.</p>\n<p>Browse the <a href=\"/catalogue\">full Litpax catalogue</a> or <a href=\"/contact\">tell us what you need to power</a>.</p>",
+   "keywords_extra": [
+    "ev battery pack manufacturers in india",
+    "lithium ion battery pack manufacturers india",
+    "lithium battery pack manufacturers",
+    "battery pack manufacturer",
+    "li-ion battery pack manufacturer",
+    "lithium battery pack supplier",
+    "lithium battery pack company",
+    "automotive lithium ion battery manufacturer",
+    "74v 59ah lithium battery oem"
+   ]
+  },
+  {
+   "keyword": "lifepo4 battery electric scooter",
+   "language": "en",
+   "category": "Comparisons",
+   "cover": "/uploads/products/60v-electric-bike-battery.webp",
+   "slug": "lifepo4-vs-nmc-electric-scooter-battery",
+   "title": "LiFePO₄ vs NMC for electric scooters: which battery chemistry to choose",
+   "seo_title": "LiFePO4 vs NMC Battery for Electric Scooter | Litpax",
+   "seo_desc": "LiFePO4 or NMC for an electric scooter? Compare weight, size, cycle life, safety and cost, and see which chemistry fits a scooter battery box best.",
+   "excerpt": "Scooter batteries come in NMC and LiFePO₄. Here is how they differ in weight, size, life and safety.",
+   "body_html": "<p>Two lithium chemistries are common in Indian scooter batteries: <strong>NMC</strong> (nickel manganese cobalt) and <strong>LiFePO₄</strong> (lithium iron phosphate, LFP).</p>\n<h2>Comparison</h2>\n<table><thead><tr><th></th><th>NMC</th><th>LiFePO₄</th></tr></thead><tbody><tr><td>Cell voltage</td><td>3.7V nominal</td><td>3.2V nominal</td></tr><tr><td>Energy per kg</td><td>higher</td><td>lower</td></tr><tr><td>Size for same energy</td><td>smaller</td><td>larger</td></tr><tr><td>Cycle life</td><td>about 800 – 1,200 (Litpax NMC packs)</td><td>typically higher</td></tr><tr><td>Heat tolerance</td><td>good with a proper BMS</td><td>very good</td></tr><tr><td>Cells for 60V</td><td>16 in series</td><td>19 – 20 in series</td></tr></tbody></table>\n<h2>Why most scooters use NMC</h2>\n<p>A scooter battery box is small. NMC packs more energy into less space and weight, so the scooter keeps its range and handling. Litpax <a href=\"/products/e-mobility\">48V, 60V and 74V scooter packs</a> use NMC 18650 cells.</p>\n<h2>When LiFePO₄ makes sense</h2>\n<ul>\n<li>Delivery scooters doing very high daily km, where more cycles matter.</li>\n<li>Vehicles with a larger battery space.</li>\n<li>Three-wheelers and inverters, where weight matters less: Litpax uses LiFePO₄ for its <a href=\"/products/3-wheeler\">e-rickshaw</a> and <a href=\"/catalogue#cat-inv\">inverter</a> batteries.</li>\n</ul>\n<h2>Safety</h2>\n<p>Both are safe in a well-built pack with a good BMS, correct charger and proper handling. LiFePO₄ is more tolerant of heat and abuse.</p>\n<h2>FAQ</h2><h3>Which is better for electric scooter, LiFePO4 or NMC?</h3><p>For most scooters, NMC, because it is lighter and smaller. LiFePO₄ suits high-km fleets and vehicles with more battery space.</p><h3>Can I replace an NMC scooter battery with LiFePO4?</h3><p>Only with a pack built for your controller voltage and charger, and if it fits the box.</p><h3>Is NMC safe in Indian heat?</h3><p>Yes, in a quality pack with a good BMS, the right charger and sensible parking in shade.</p>\n<p>Replacing a scooter battery? See the <a href=\"/products/e-mobility\">Litpax 48V, 60V and 74V packs</a> or <a href=\"/contact\">ask for a quote</a>.</p>",
+   "keywords_extra": [
+    "lifepo4 battery ev scooter",
+    "lifepo4 battery electric scooter",
+    "60v lithium phosphate battery",
+    "lfp bike battery",
+    "electric bike lfp battery",
+    "lithium phosphate battery for bike"
+   ]
+  },
+  {
+   "keyword": "best battery for e rickshaw",
+   "language": "en",
+   "category": "Buying guides",
+   "cover": "/uploads/products/cat-3w.webp",
+   "slug": "best-battery-for-e-rickshaw-how-to-choose",
+   "title": "Best battery for e-rickshaw: a 7-point checklist before you buy",
+   "seo_title": "Best Battery for E-Rickshaw: 7-Point Checklist | Litpax",
+   "seo_desc": "How to choose the best e-rickshaw battery: chemistry, voltage, Ah, BMS, IP rating, charger and warranty. A simple checklist to avoid costly mistakes.",
+   "excerpt": "The best e-rickshaw battery is the one that matches your vehicle and route, with proper cells, BMS and warranty. Use this checklist before you pay.",
+   "body_html": "<p>There is no single best e-rickshaw battery for everyone. The best one matches your vehicle's voltage, your daily kilometres and your budget, and is built well enough to last. Use these seven checks.</p>\n<h2>The checklist</h2>\n<ol>\n<li><strong>Chemistry:</strong> LiFePO₄ for daily commercial use. Ask for it in writing.</li>\n<li><strong>Voltage:</strong> 51.2V for 48V vehicles, 60V for 60V controllers. A mismatch can damage the controller.</li>\n<li><strong>Capacity:</strong> 105Ah for most city routes, 150Ah for long shifts or slopes. See <a href=\"/blog/e-rickshaw-battery-capacity-km-kwh\">capacity in km and kWh</a>.</li>\n<li><strong>Cycle life:</strong> ask for the rated cycles and at what depth of discharge. Litpax e-rickshaw packs are rated above 4,000 cycles at 80% DOD.</li>\n<li><strong>BMS:</strong> it should protect against over-charge, deep discharge, over-current, short circuit and heat. A smart BMS lets you see the battery's state.</li>\n<li><strong>Protection rating:</strong> an IP65 case keeps out dust and water from rain and washing.</li>\n<li><strong>Warranty and service:</strong> how many months, what is covered, and who you call. Litpax offers 36 months on 51.2V e-rickshaw batteries and a 24×7 <a href=\"/service\">service helpline</a>.</li>\n</ol>\n<h2>Questions to ask the seller</h2>\n<table><thead><tr><th>Ask</th><th>Good answer</th></tr></thead><tbody><tr><td>Which cells are inside?</td><td>New, graded LiFePO₄ prismatic cells</td></tr><tr><td>Is a lithium charger included?</td><td>Yes, matched to the pack voltage</td></tr><tr><td>What does the warranty cover?</td><td>Capacity and defects, with a clear claim process</td></tr><tr><td>Who services it near me?</td><td>A named dealer or a factory helpline</td></tr><tr><td>Is there a battery meter or app?</td><td>SOC display or app on compatible packs</td></tr></tbody></table>\n<h2>Red flags</h2>\n<ul>\n<li>A price far below the market range for the same voltage and Ah.</li>\n<li>No written chemistry, cycle rating or warranty terms.</li>\n<li>\"Fits any rickshaw\" without asking your controller voltage.</li>\n<li>No charger, or advice to keep using a lead-acid charger.</li>\n</ul>\n<p>For prices by size, read <a href=\"/blog/e-rickshaw-battery-price-105ah-150ah-200ah\">e-rickshaw battery price by Ah</a>.</p>\n<h2>FAQ</h2><h3>Which company battery is best for e-rickshaw?</h3><p>Choose a maker that states cell chemistry, cycle life, BMS features and warranty in writing, and has service near you. Compare those, not only the price.</p><h3>Is lithium better than lead-acid for e-rickshaw?</h3><p>For daily use, usually yes: it lasts many more cycles, weighs far less and can use more of its stored energy.</p><h3>Which Ah is best for e-rickshaw?</h3><p>105Ah suits most city routes; 150Ah suits long shifts, hills and heavy loads.</p>\n<p>Need a 51.2V or 60V e-rickshaw battery? See the <a href=\"/products/3-wheeler\">Litpax e-rickshaw range</a> or <a href=\"/contact\">ask for a quote</a>.</p>",
+   "keywords_extra": [
+    "best e rickshaw battery",
+    "e rickshaw best battery",
+    "best lithium battery for e rickshaw",
+    "best battery for auto rickshaw"
+   ]
+  },
+  {
+   "keyword": "60 वोल्ट लिथियम बैटरी कितने किलोमीटर चलती है",
+   "language": "hi",
+   "category": "हिंदी गाइड",
+   "cover": "/uploads/products/60v-electric-bike-battery.webp",
+   "slug": "60-volt-lithium-battery-kitne-km-chalti-hai",
+   "title": "60 वोल्ट लिथियम बैटरी कितने किलोमीटर चलती है?",
+   "seo_title": "60V लिथियम बैटरी कितने किलोमीटर चलती है? | Litpax",
+   "seo_desc": "60 वोल्ट लिथियम स्कूटर बैटरी एक चार्ज में कितने किलोमीटर चलती है? 30Ah, 40Ah, 45Ah का अंदाज़ा, चार्जिंग समय और रेंज बढ़ाने के तरीके।",
+   "excerpt": "60V 30Ah, 40Ah और 45Ah स्कूटर बैटरी की अंदाज़न रेंज, चार्जिंग समय और रेंज बढ़ाने के आसान तरीके।",
+   "body_html": "<p>60 वोल्ट की लिथियम बैटरी शहर की इलेक्ट्रिक स्कूटी में सबसे आम है। एक चार्ज में यह कितना चलेगी, यह Ah, सवार के वज़न, स्पीड और सड़क पर निर्भर करता है।</p>\n<h2>अंदाज़न रेंज</h2>\n<table><thead><tr><th>बैटरी</th><th>ऊर्जा</th><th>एक चार्ज में</th><th>5A चार्जर से चार्जिंग</th></tr></thead><tbody><tr><td>60V 30Ah</td><td>लगभग 1.8 kWh</td><td>50 – 70 किमी</td><td>लगभग 6–7 घंटे</td></tr><tr><td>60V 40Ah</td><td>लगभग 2.4 kWh</td><td>65 – 90 किमी</td><td>लगभग 8–9 घंटे</td></tr><tr><td>60V 45Ah</td><td>लगभग 2.7 kWh</td><td>75 – 100 किमी</td><td>लगभग 9–10 घंटे</td></tr></tbody></table>\n<p>यह अंदाज़ा 25–35 Wh प्रति किमी खर्च मानकर है।</p>\n<h2>रेंज कम होने के कारण</h2>\n<ul><li>तेज़ स्पीड पर लगातार चलाना</li><li>दो सवारी या भारी सामान</li><li>चढ़ाई</li><li>टायर में कम हवा</li><li>पुरानी बैटरी</li></ul>\n<h2>रेंज बढ़ाने के तरीके</h2>\n<ul><li>धीरे-धीरे स्पीड बढ़ाएं</li><li>टायर प्रेशर सही रखें</li><li>बैटरी 20–30% पर चार्ज करें, पूरी खाली न करें</li><li>छांव में खड़ी करें</li></ul>\n<h2>फुल चार्ज वोल्टेज</h2>\n<p>60V NMC बैटरी (16 सेल) फुल चार्ज पर लगभग 67.2V और खाली होने पर लगभग 48V दिखाती है। पूरी जानकारी: <a href=\"/blog/60v-lithium-battery-voltage-chart\">60V वोल्टेज चार्ट</a>।</p>\n<h2>FAQ</h2><h3>60V 30Ah बैटरी कितना चलती है?</h3><p>आमतौर पर एक चार्ज में 50–70 किमी।</p><h3>60 वोल्ट बैटरी कितने घंटे में चार्ज होती है?</h3><p>60V 30Ah बैटरी 5A चार्जर से लगभग 6–7 घंटे में खाली से फुल होती है।</p><h3>रेंज अचानक कम हो जाए तो?</h3><p>चार्जर और कनेक्शन जांचें, फिर सर्विस हेल्पलाइन पर कॉल करें।</p>\n<p>Litpax की <a href=\"/products/electric-bike-battery-60v\">60V स्कूटर बैटरी</a> देखें।</p>",
+   "keywords_extra": [
+    "60v 30ah lithium battery kitna km chalta hai",
+    "lithium battery kitne kilometre chalti hai",
+    "60v battery",
+    "60v lithium battery range"
+   ]
+  },
+  {
+   "keyword": "lithium battery kitne saal chalti hai",
+   "language": "hi",
+   "category": "हिंदी गाइड",
+   "cover": "/uploads/products/cat-inv.webp",
+   "slug": "lithium-battery-kitne-saal-chalti-hai",
+   "title": "Lithium battery kitne saal chalti hai? Inverter, e-rickshaw aur scooty",
+   "seo_title": "Lithium Battery Kitne Saal Chalti Hai? | Litpax",
+   "seo_desc": "Lithium battery kitne saal chalti hai: inverter, e-rickshaw aur scooty battery ki life cycles aur saalon mein, aur life badhane ke aasaan tarike.",
+   "excerpt": "Inverter, e-rickshaw aur scooty ki lithium battery aam taur par kitne saal chalti hai, aur life kaise badhaayein.",
+   "body_html": "<p>Lithium battery ki life <strong>cycles</strong> mein naapi jaati hai. Ek cycle matlab battery ko poora use karke dobara charge karna. Kitne saal chalegi, yeh is par depend karta hai ki aap roz kitna use karte hain.</p>\n<h2>Andaazan life</h2>\n<table><thead><tr><th>Battery</th><th>Rated cycles</th><th>Aam use mein</th></tr></thead><tbody><tr><td>Inverter (Litpax 12.8V LiFePO₄)</td><td>3,000</td><td>8 – 12 saal (roz power cut)</td></tr><tr><td>E-rickshaw (Litpax 51.2V/60V LiFePO₄)</td><td>4,000+ (80% DOD par)</td><td>kai saal roz chalane par</td></tr><tr><td>Scooty (Litpax NMC pack)</td><td>800 – 1,200</td><td>3 – 6 saal</td></tr></tbody></table>\n<p>Garmi aur galat charger se life kam hoti hai, isliye in aankdon ko andaaza maaniye.</p>\n<h2>Life kaise badhaayein</h2>\n<ul>\n<li>Sirf lithium charger use karein.</li>\n<li>Battery ko 0% tak na chalayein; 20–30% par charge karein.</li>\n<li>Dhoop aur band garam jagah se bachayein.</li>\n<li>Lambe samay ke liye rakhna ho to 50–70% charge par rakhein.</li>\n</ul>\n<h2>Lead-acid se tulna</h2>\n<p>Lead-acid battery roz gehri discharge par jaldi kharab hoti hai. Lithium kai guna zyada cycles deti hai, isliye saalon ka kharcha kam padta hai.</p>\n<h2>Battery kab badlein?</h2>\n<p>Jab range ya backup naye se lagbhag 70% reh jaaye, ya battery phoole, zyada garam ho, ya jalne ki smell aaye. Turant <a href=\"/service\">Litpax service</a> ko call karein.</p>\n<h2>FAQ</h2><h3>Lithium battery kitne saal chalti hai?</h3><p>Inverter LiFePO₄ battery roz use par lagbhag 8–12 saal, scooty ki NMC battery lagbhag 3–6 saal.</p><h3>E-rickshaw ki lithium battery kitne saal chalti hai?</h3><p>4,000+ cycle wali LiFePO₄ battery sahi dekhbhaal ke saath kai saal chalti hai.</p><h3>Kya lithium battery repair ho sakti hai?</h3><p>Kabhi-kabhi, agar sirf ek cell group ya BMS kharab ho. Technician se check karwayein.</p>\n<p>Browse the <a href=\"/catalogue\">full Litpax catalogue</a> or <a href=\"/contact\">tell us what you need to power</a>.</p>",
+   "keywords_extra": [
+    "lithium battery kitne saal chalti hai",
+    "lithium battery kitne sal tak chalti hai",
+    "lithium battery kitne saal tak chalti hai",
+    "lithium battery life kitni hoti hai",
+    "लिथियम बैटरी की लाइफ कितनी होती है"
+   ]
+  },
+  {
+   "keyword": "lithium battery for 3kw inverter",
+   "language": "en",
+   "category": "Guides",
+   "cover": "/uploads/products/51-2v-48v-inverter-battery.webp",
+   "slug": "lithium-battery-for-3kw-5kw-inverter",
+   "title": "Lithium battery for a 3 kW or 5 kW inverter: voltage and size",
+   "seo_title": "Lithium Battery for 3kW and 5kW Inverter | Litpax",
+   "seo_desc": "Which lithium battery for a 3kW or 5kW inverter? Voltage (24V or 48V), how many kWh you need, backup hours and how to size it for homes and shops.",
+   "excerpt": "Larger 3 kW and 5 kW inverters need bigger batteries, usually at 24V or 48V. Here is how to size them.",
+   "body_html": "<p>A 3 kW or 5 kW inverter can run much more than a basic home inverter: several rooms, a fridge, pumps and sometimes an AC. It needs a battery with enough voltage and energy.</p>\n<h2>Which voltage</h2>\n<table><thead><tr><th>Inverter</th><th>Common battery voltage</th><th>Litpax option</th></tr></thead><tbody><tr><td>3 kW</td><td>24V or 48V</td><td><a href=\"/products/inverter-battery-25-6v\">25.6V</a> or <a href=\"/products/inverter-battery-51-2v\">51.2V</a></td></tr><tr><td>5 kW</td><td>48V</td><td><a href=\"/products/inverter-battery-51-2v\">51.2V</a></td></tr></tbody></table>\n<p>Higher voltage means lower current for the same power, so thinner cables and less heat.</p>\n<h2>How much energy</h2>\n<table><thead><tr><th>Battery</th><th>Energy</th><th>Hours at 1.5 kW</th><th>Hours at 3 kW</th></tr></thead><tbody><tr><td>25.6V 200Ah</td><td>5.12 kWh</td><td>about 2.7 h</td><td>about 1.4 h</td></tr><tr><td>51.2V 100Ah</td><td>5.12 kWh</td><td>about 2.7 h</td><td>about 1.4 h</td></tr><tr><td>51.2V 200Ah</td><td>10.24 kWh</td><td>about 5.5 h</td><td>about 2.7 h</td></tr><tr><td>51.2V 300Ah</td><td>15.36 kWh</td><td>about 8.2 h</td><td>about 4.1 h</td></tr></tbody></table>\n<p>An inverter's kW rating is the maximum it can deliver, not what you use all the time. Size the battery for your real average load.</p>\n<h2>Discharge current</h2>\n<p>The battery and its BMS must supply the inverter's peak current. A 5 kW inverter on 48V can draw over 100A. Check the battery's continuous discharge rating.</p>\n<p>For solar systems, see <a href=\"/blog/lithium-battery-for-5kw-solar-system\">lithium battery for a 5kW solar system</a>.</p>\n<h2>FAQ</h2><h3>Which battery is best for a 5kW inverter?</h3><p>A 51.2V LiFePO₄ battery, typically 100–200Ah or more depending on backup hours.</p><h3>How many batteries for a 3kW inverter?</h3><p>One 25.6V 200Ah or one 51.2V 100Ah lithium battery gives about 5 kWh; add more for longer backup.</p><h3>Can a 5kW inverter run on a 24V battery?</h3><p>Most 5 kW inverters are 48V. Use the voltage your inverter specifies.</p>\n<p>Looking for a home or solar battery? See the <a href=\"/catalogue#cat-inv\">Litpax 12.8V, 25.6V and 51.2V LiFePO₄ batteries</a> or <a href=\"/contact\">ask for a quote</a>.</p>",
+   "keywords_extra": [
+    "lithium battery for inverter 3kw",
+    "lithium battery for inverter 5kw",
+    "lithium battery price 5kw",
+    "3kw lithium ion battery",
+    "lithium battery 3 kw",
+    "5kwh lithium battery",
+    "25 kva lithium battery price"
+   ]
+  },
+  {
+   "keyword": "how to check lithium battery health",
+   "language": "en",
+   "category": "Guides",
+   "cover": "/uploads/products/51-2v-e-rickshaw-battery.webp",
+   "slug": "how-to-check-lithium-battery-health",
+   "title": "How to check a lithium battery's health at home",
+   "seo_title": "How to Check Lithium Battery Health at Home | Litpax",
+   "seo_desc": "Simple ways to check lithium battery health: range or backup test, resting voltage, charging time, BMS app readings and warning signs that need a technician.",
+   "excerpt": "Five simple checks that tell you whether your lithium battery is healthy, and when to call a technician.",
+   "body_html": "<p>You do not need special tools to get a good idea of a lithium battery's health. These checks work for inverter, e-rickshaw and scooter batteries.</p>\n<h2>1. Compare range or backup with when it was new</h2>\n<p>The best single test. If an e-rickshaw battery that gave 95 km now gives 70 km on the same route, it has about 75% of its capacity left.</p>\n<h2>2. Check resting voltage after a full charge</h2>\n<table><thead><tr><th>Battery</th><th>Healthy resting voltage after full charge (approx.)</th></tr></thead><tbody><tr><td>12.8V LiFePO₄</td><td>about 13.3 – 13.6V</td></tr><tr><td>51.2V LiFePO₄</td><td>about 53.2 – 54.4V</td></tr><tr><td>48V NMC scooter</td><td>about 53.5 – 54.6V</td></tr><tr><td>60V NMC scooter</td><td>about 66 – 67.2V</td></tr></tbody></table>\n<p>Much lower values may mean a weak cell group or charger fault.</p>\n<h2>3. Time the charge</h2>\n<p>A pack that \"fills\" much faster than before, but runs out quickly, has lost capacity.</p>\n<h2>4. Read the BMS or app</h2>\n<p>Smart packs show cell voltages and temperature. Large differences between cells mean imbalance. Compatible Litpax packs work with the Litpax Connect app.</p>\n<h2>5. Look and feel</h2>\n<ul><li>Swelling or a bulging case</li><li>Heat during light use</li><li>Corroded or burnt connectors</li><li>Unusual smell</li></ul>\n<p>If you see any of these, stop using the battery and call <a href=\"/service\">Litpax service</a>.</p>\n<h2>FAQ</h2><h3>How do I know if my lithium battery is weak?</h3><p>Range or backup drops clearly, it cuts out under load, or the resting voltage after full charge is low.</p><h3>Can I test battery health with a multimeter?</h3><p>A multimeter gives resting voltage, a useful first check, but a range or backup test is more telling.</p><h3>Is a swollen lithium battery dangerous?</h3><p>Yes. Stop using it, keep it away from people and call a technician.</p>\n<p>Already own a Litpax battery? Our <a href=\"/service\">service team</a> handles warranty claims and checks on the phone, 24×7.</p>",
+   "keywords_extra": [
+    "lithium battery kaise check kare",
+    "lithium battery tester",
+    "48v lithium battery tester",
+    "battery performance",
+    "lithium battery health"
+   ]
+  },
+  {
+   "keyword": "lithium battery not working scooter",
+   "language": "en",
+   "category": "Guides",
+   "cover": "/uploads/products/48v-electric-bike-battery.webp",
+   "slug": "scooter-lithium-battery-problems-not-charging",
+   "title": "Scooter lithium battery problems: not charging, cutting out and draining fast",
+   "seo_title": "Scooter Lithium Battery Not Charging? Fixes | Litpax",
+   "seo_desc": "Electric scooter lithium battery not charging, cutting out or draining fast? Common causes, simple checks you can do safely, and when to call service.",
+   "excerpt": "Common electric scooter battery problems, the safe checks you can do yourself, and when to stop and call a technician.",
+   "body_html": "<p>Most scooter battery problems come from the charger, connectors or the BMS protecting the cells. Here are the common symptoms and what to check. Never open a lithium pack yourself.</p>\n<h2>Symptoms and likely causes</h2>\n<table><thead><tr><th>Symptom</th><th>Likely cause</th><th>What you can check</th></tr></thead><tbody><tr><td>Not charging at all</td><td>Charger fault, fuse, BMS in protection</td><td>Charger light, socket, cable and plug pins</td></tr><tr><td>Charges but range is low</td><td>Aged cells, one weak cell group</td><td>Compare with range when new</td></tr><tr><td>Cuts out on climbs</td><td>BMS over-current or a weak cell group</td><td>Does it work on flat roads?</td></tr><tr><td>Shows full, then drops fast</td><td>Cell imbalance or ageing</td><td>Fully charge once and recheck</td></tr><tr><td>Battery gets hot</td><td>Over-current, damaged cell</td><td>Stop using it, call service</td></tr></tbody></table>\n<h2>Safe checks</h2>\n<ol>\n<li>Try the charger on another socket; check its indicator light.</li>\n<li>Look for bent, burnt or loose pins in the charge port and main connector.</li>\n<li>After a deep discharge, leave the charger connected for a while; some BMS units wake slowly.</li>\n<li>Check that the battery is the right voltage for the charger.</li>\n</ol>\n<h2>Stop and call a technician if</h2>\n<ul><li>the pack is swollen, very hot or smells of burning;</li><li>there is liquid, smoke or sparking;</li><li>the scooter was submerged in water.</li></ul>\n<p>Litpax owners can call the 24×7 <a href=\"/service\">service helpline</a>. Keep the serial number and invoice ready.</p>\n<h2>FAQ</h2><h3>Why is my electric scooter battery not charging?</h3><p>Most often a charger, fuse or connector fault, or the BMS has gone into protection after a deep discharge.</p><h3>Why does my scooter battery drain fast?</h3><p>Usually ageing cells or a weak cell group. A technician can test it.</p><h3>Can I open the battery to repair it?</h3><p>No. Opening a lithium pack is dangerous and voids the warranty.</p>\n<p>Already own a Litpax battery? Our <a href=\"/service\">service team</a> handles warranty claims and checks on the phone, 24×7.</p>",
+   "keywords_extra": [
+    "lithium battery not working",
+    "lithium battery draining fast",
+    "lithium battery troubleshooting",
+    "48v lithium battery won't charge",
+    "lithium battery issues",
+    "lithium battery losing charge",
+    "60v lithium battery repair"
+   ]
+  }
+ ]
+}

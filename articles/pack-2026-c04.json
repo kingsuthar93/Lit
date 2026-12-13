@@ -1,0 +1,220 @@
+{
+ "pack": "2026-c04",
+ "created": "2026-12-14",
+ "articles": [
+  {
+   "keyword": "lithium ion vs lifepo4",
+   "language": "en",
+   "category": "Comparisons",
+   "cover": "/uploads/products/cat-inv.webp",
+   "slug": "lithium-ion-vs-lifepo4-which-is-better",
+   "title": "Lithium-ion vs LiFePO₄ (lithium ferro phosphate): which is better?",
+   "seo_title": "Lithium-ion vs LiFePO4: Which Is Better? | Litpax",
+   "seo_desc": "Lithium-ion (NMC) vs LiFePO4 (lithium ferro phosphate): differences in safety, life, weight, cost and voltage, and which one suits inverters, e-rickshaws and scooters.",
+   "excerpt": "\"Lithium-ion\" and \"LiFePO₄\" are both lithium batteries with different strengths. Here is which suits which job.",
+   "body_html": "<p>All these batteries are lithium-ion. In everyday Indian usage, \"lithium-ion\" usually means <strong>NMC</strong> chemistry, while <strong>LiFePO₄</strong> (LFP, lithium ferro phosphate) is a separate type.</p>\n<h2>The differences</h2>\n<table><thead><tr><th></th><th>NMC lithium-ion</th><th>LiFePO₄ (LFP)</th></tr></thead><tbody><tr><td>Cell voltage</td><td>3.6 – 3.7V</td><td>3.2V</td></tr><tr><td>Energy per kg</td><td>higher</td><td>lower</td></tr><tr><td>Cycle life</td><td>hundreds to about 1,200 in many packs</td><td>thousands (Litpax e-rickshaw: over 4,000 at 80% DOD)</td></tr><tr><td>Heat tolerance</td><td>good with a proper BMS</td><td>very good</td></tr><tr><td>Cost per cycle</td><td>higher</td><td>lower</td></tr><tr><td>Typical use</td><td>phones, laptops, scooters</td><td>inverters, solar, e-rickshaws, buses</td></tr></tbody></table>\n<h2>Which is better for what</h2>\n<ul>\n<li><strong>Home inverter and solar:</strong> LiFePO₄. Weight matters little; long life and stability matter a lot. Litpax <a href=\"/catalogue#cat-inv\">inverter batteries</a> are LiFePO₄.</li>\n<li><strong>E-rickshaw:</strong> LiFePO₄ for daily commercial cycling. See <a href=\"/products/3-wheeler\">Litpax e-rickshaw batteries</a>.</li>\n<li><strong>Electric scooter:</strong> usually NMC, because space and weight are tight. Litpax <a href=\"/products/e-mobility\">scooter packs</a> are NMC 18650.</li>\n<li><strong>Medical and portable devices:</strong> depends on size and weight needs.</li>\n</ul>\n<h2>Safety</h2>\n<p>Both are safe in a well-built pack with a BMS and correct charger. LiFePO₄ is more forgiving of heat and abuse, which is why it is preferred for home and commercial use.</p>\n<h2>FAQ</h2><h3>Which is better, lithium-ion or LiFePO4?</h3><p>LiFePO₄ is better for inverters, solar and e-rickshaws; NMC lithium-ion is better where light weight and small size matter, like scooters.</p><h3>Is LiFePO4 a lithium-ion battery?</h3><p>Yes, technically. It is a lithium-ion battery that uses iron phosphate in the cathode.</p><h3>Does LiFePO4 last longer?</h3><p>Generally yes; it is rated for many more cycles than typical NMC packs.</p>\n<p>Browse the <a href=\"/catalogue\">full Litpax catalogue</a> or <a href=\"/contact\">tell us what you need to power</a>.</p>",
+   "keywords_extra": [
+    "lithium ion battery vs lithium ferro phosphate which is better",
+    "lifepo4 battery vs lithium ion battery which is better",
+    "lifepo4 battery vs lithium ion battery",
+    "lithium ion battery vs lithium phosphate battery",
+    "lithium battery vs lithium ion battery",
+    "lithium iron battery",
+    "lithium phosphate battery",
+    "lfp battery"
+   ]
+  },
+  {
+   "keyword": "lithium inverter battery life",
+   "language": "en",
+   "category": "Guides",
+   "cover": "/uploads/products/12-8v-12v-inverter-battery.webp",
+   "slug": "lithium-inverter-battery-life-years",
+   "title": "How long does a lithium inverter battery last? Years, cycles and care",
+   "seo_title": "Lithium Inverter Battery Life: How Many Years? | Litpax",
+   "seo_desc": "How many years does a lithium inverter battery last? Cycle life explained, what it means for daily power cuts and solar, plus simple care tips.",
+   "excerpt": "A LiFePO₄ inverter battery is rated in cycles. Here is what that means in years for homes with occasional and daily power cuts.",
+   "body_html": "<p>Battery life is counted in <strong>cycles</strong>. The Litpax 12.8V inverter battery is rated for <strong>3,000 cycles</strong>. How many years that lasts depends on how often you use it.</p>\n<h2>Cycles to years</h2>\n<table><thead><tr><th>Use</th><th>Full cycles per year (approx.)</th><th>Years to 3,000 cycles</th></tr></thead><tbody><tr><td>Occasional cuts (a few a week)</td><td>100 – 150</td><td>well over 10 years</td></tr><tr><td>Daily cuts of a few hours</td><td>250 – 365</td><td>8 – 12 years</td></tr><tr><td>Solar, cycled every day</td><td>about 365</td><td>about 8 years</td></tr></tbody></table>\n<p>In practice, calendar ageing and heat also matter, so plan on many years rather than an exact number. A battery is usually considered at end of life when it falls to about 70–80% of its original capacity, not when it stops working.</p>\n<h2>Compared with tubular</h2>\n<p>Tubular lead-acid batteries usually need replacing after a few years, sooner with daily deep cycling. That is the main reason lithium costs less per year over time. See <a href=\"/blog/tubular-vs-lithium-inverter-battery\">tubular vs lithium</a>.</p>\n<h2>Care that helps</h2>\n<ul>\n<li>Keep it in a cool, dry, ventilated place.</li>\n<li>Use correct lithium charge settings; turn off equalisation.</li>\n<li>Avoid running it to the BMS cut-off every day if a bigger size is affordable.</li>\n<li>If storing, keep it around 50–70% and recharge every few months.</li>\n</ul>\n<h2>FAQ</h2><h3>How many years does a lithium inverter battery last?</h3><p>Many years: a 3,000-cycle LiFePO₄ battery can last about 8–12 years with daily use, longer with occasional use.</p><h3>Does lithium battery life depend on depth of discharge?</h3><p>Yes. Shallower daily cycles generally extend life.</p><h3>Do lithium inverter batteries need maintenance?</h3><p>No water top-ups; just correct settings and a cool, dry place.</p>\n<p>Looking for a home or solar battery? See the <a href=\"/catalogue#cat-inv\">Litpax 12.8V, 25.6V and 51.2V LiFePO₄ batteries</a> or <a href=\"/contact\">ask for a quote</a>.</p>",
+   "keywords_extra": [
+    "lithium inverter battery ki life kitni hoti hai",
+    "lithium battery life for inverter",
+    "lithium battery lifespan",
+    "lithium battery life kitni hoti hai",
+    "लिथियम बैटरी की लाइफ कितनी होती है",
+    "lithium ion battery ki life kitni hoti hai"
+   ]
+  },
+  {
+   "keyword": "electric scooter battery life",
+   "language": "en",
+   "category": "Guides",
+   "cover": "/uploads/products/48v-electric-bike-battery.webp",
+   "slug": "electric-scooter-battery-life-km-years",
+   "title": "Electric scooter battery life: how many years and km it really lasts",
+   "seo_title": "Electric Scooter Battery Life: Years & km | Litpax",
+   "seo_desc": "How long does an electric scooter battery last? Cycle life, years of use, km over its life and simple habits that make a lithium scooter battery last longer.",
+   "excerpt": "An electric scooter battery is rated in cycles. Here is what that means in years and kilometres, and how to make it last longer.",
+   "body_html": "<p>Battery life is measured in <strong>charge cycles</strong>: one full charge and discharge. Litpax scooter packs (NMC 18650) are rated <strong>800–1,200 cycles</strong>.</p>\n<h2>From cycles to years and km</h2>\n<table><thead><tr><th>Daily riding</th><th>Cycles per year (approx.)</th><th>Years to 800–1,200 cycles</th></tr></thead><tbody><tr><td>20 km a day on a 50 km battery</td><td>about 150</td><td>5 – 8 years</td></tr><tr><td>40 km a day on a 50 km battery</td><td>about 290</td><td>3 – 4 years</td></tr><tr><td>60 km a day on a 70 km battery</td><td>about 315</td><td>2.5 – 4 years</td></tr></tbody></table>\n<p>A partial charge counts as part of a cycle. Over its life a 60V 30Ah pack can cover roughly 50,000–80,000 km at typical range, before it falls to around 70–80% of its original capacity.</p>\n<h2>What shortens battery life</h2>\n<ul>\n<li>Running to 0% often.</li>\n<li>Leaving it fully charged in heat for days.</li>\n<li>Charging right after a hot ride.</li>\n<li>Using a wrong or cheap charger.</li>\n<li>Water entering the pack or connector.</li>\n</ul>\n<h2>Habits that help</h2>\n<ul>\n<li>Recharge at 20–30% rather than running flat.</li>\n<li>Park in shade; let the pack cool before charging.</li>\n<li>Store at around 50% if the scooter will stand for weeks.</li>\n<li>Use only the matched lithium charger.</li>\n</ul>\n<h2>Signs it is time to check</h2>\n<p>A sudden drop in range, the scooter cutting out under load, or a swollen case. Call <a href=\"/service\">Litpax service</a>.</p>\n<h2>FAQ</h2><h3>How many years does an electric scooter battery last?</h3><p>Typically about 3–6 years depending on daily km and care, for a pack rated 800–1,200 cycles.</p><h3>How many km does a scooter battery last in its life?</h3><p>Roughly 50,000–80,000 km for a 60V 30Ah pack, depending on use.</p><h3>Should I charge my scooter battery every day?</h3><p>Charging when it reaches 20–30% is better than running it flat.</p>\n<p>Replacing a scooter battery? See the <a href=\"/products/e-mobility\">Litpax 48V, 60V and 74V packs</a> or <a href=\"/contact\">ask for a quote</a>.</p>",
+   "keywords_extra": [
+    "electric scooter battery life in km",
+    "electric scooter battery life and price",
+    "lithium battery life",
+    "lithium battery life in years",
+    "lithium battery life cycle",
+    "battery life",
+    "scooty battery life"
+   ]
+  },
+  {
+   "keyword": "e cycle battery price",
+   "language": "en",
+   "category": "Buying guides",
+   "cover": "/uploads/products/cat-cycle.webp",
+   "slug": "e-cycle-battery-price-36v-guide",
+   "title": "E-cycle battery price and guide: 24V, 36V and 48V lithium batteries",
+   "seo_title": "E-Cycle Battery Price & Guide: 36V Lithium | Litpax",
+   "seo_desc": "Electric cycle battery guide: 24V, 36V and 48V lithium batteries, how much range each gives, what affects price, charger and fitting tips. Litpax 25.6V and 36V.",
+   "excerpt": "Electric cycle batteries are small but must match the motor and frame. Here is how to choose voltage and capacity.",
+   "body_html": "<p>Electric cycles use small lithium batteries, usually 24V or 36V, sometimes 48V. The battery must match the motor controller and fit the frame or rack.</p>\n<h2>Voltage and range</h2>\n<table><thead><tr><th>Battery</th><th>Energy</th><th>Rough range with pedal assist</th></tr></thead><tbody><tr><td>24V / 25.6V 10Ah</td><td>about 0.25 kWh</td><td>20 – 35 km</td></tr><tr><td>36V 10Ah</td><td>0.36 kWh</td><td>30 – 50 km</td></tr><tr><td>36V 14Ah</td><td>about 0.5 kWh</td><td>40 – 65 km</td></tr><tr><td>48V 13Ah</td><td>about 0.62 kWh</td><td>45 – 75 km</td></tr></tbody></table>\n<p>Range depends heavily on pedalling, rider weight, hills and assist level.</p>\n<h2>What affects price</h2>\n<ul><li>Capacity (Ah) and voltage.</li><li>Cell quality and BMS.</li><li>Case style: frame-mount, rack or custom box.</li><li>Charger included or not.</li></ul>\n<h2>Litpax e-cycle batteries</h2>\n<p>Litpax builds <a href=\"/products/e-cycle\">25.6V and 36V electric cycle batteries</a> in multiple Ah options, matched to your motor and frame. Send your motor voltage, controller details and battery space for a quote.</p>\n<h2>Fitting and charging</h2>\n<ul><li>Match voltage to the controller.</li><li>Use the lithium charger made for the pack.</li><li>Keep the connector dry; store indoors in monsoon.</li></ul>\n<h2>FAQ</h2><h3>What is the price of an e-cycle battery?</h3><p>It depends on voltage, Ah, cells and case. Send your motor details to Litpax for a quote.</p><h3>How many km does a 36V e-cycle battery give?</h3><p>A 36V 10Ah pack gives roughly 30–50 km with pedal assist.</p><h3>Can I use a 48V battery on a 36V cycle?</h3><p>Not without a matching controller; it can damage the electronics.</p>\n<p>See <a href=\"/products/e-cycle\">Litpax e-cycle batteries</a> or <a href=\"/contact\">ask for a quote</a>.</p>",
+   "keywords_extra": [
+    "e cycle battery price",
+    "electric cycle battery 36v",
+    "e-cycle battery",
+    "lithium battery for cycle",
+    "lithium ion battery for cycle",
+    "lithium battery for electric bicycle",
+    "48v electric cycle battery",
+    "lithium cycle battery",
+    "lithium bicycle battery",
+    "lithium battery for cycle price",
+    "lithium battery for bicycle price"
+   ]
+  },
+  {
+   "keyword": "solar battery 200ah price",
+   "language": "en",
+   "category": "Comparisons",
+   "cover": "/uploads/products/12-8v-12v-inverter-battery.webp",
+   "slug": "solar-battery-200ah-price-lithium-vs-tubular",
+   "title": "Solar battery 200Ah price: lithium vs tubular and real cost per year",
+   "seo_title": "Solar Battery 200Ah Price: Lithium vs Tubular | Litpax",
+   "seo_desc": "200Ah solar battery price in India for tubular and lithium, usable kWh, how long each lasts with daily solar cycling, and the cost per year that really matters.",
+   "excerpt": "A 200Ah tubular solar battery looks cheap next to lithium. Here is the full comparison including usable energy and life.",
+   "body_html": "<p>Solar batteries are charged and discharged almost every day, which is very different from an inverter battery that waits for power cuts. That changes which battery is cheaper in the long run.</p>\n<h2>Prices and usable energy</h2>\n<table><thead><tr><th>Battery</th><th>Nominal energy</th><th>Usable each day</th><th>Typical price (Dec 2026)</th></tr></thead><tbody><tr><td>12V 200Ah tubular</td><td>2.4 kWh</td><td>about 1.2 kWh</td><td>₹16,000 – ₹26,000</td></tr><tr><td>12.8V 200Ah LiFePO₄</td><td>2.56 kWh</td><td>about 2.3 kWh</td><td>₹35,000 – ₹85,000</td></tr><tr><td>25.6V 200Ah LiFePO₄</td><td>5.12 kWh</td><td>about 4.6 kWh</td><td>₹45,000 – ₹62,000 and up</td></tr></tbody></table>\n<p><em>Price ranges are typical listings seen in India in December 2026, including different brands, cells and warranties. They are a guide, not a quote, and change with cell prices. For today's Litpax price, <a href=\"/contact\">send an enquiry</a> or call the number at the top of this page.</em></p>\n<h2>Life with daily solar use</h2>\n<ul>\n<li><strong>Tubular:</strong> deep daily cycling wears it out in a few years.</li>\n<li><strong>LiFePO₄:</strong> rated for thousands of cycles (Litpax 12.8V: 3,000), so many years of daily use.</li>\n</ul>\n<h2>Cost per usable kWh over its life</h2>\n<p>Divide the price by (usable kWh per day × number of days it lasts). Because lithium gives about twice the usable energy each day and lasts much longer, its cost per kWh delivered is usually lower, even though the purchase price is higher.</p>\n<h2>Other differences</h2>\n<ul><li>Lithium charges faster, so it fills up even on short sunny spells.</li><li>No distilled water or acid fumes.</li><li>Much lighter: easier on rooftops and walls.</li></ul>\n<p>For bigger systems, see <a href=\"/blog/lithium-battery-for-5kw-solar-system\">batteries for a 5kW solar system</a>.</p>\n<h2>FAQ</h2><h3>What is the price of a 200Ah solar battery?</h3><p>A 12V 200Ah tubular is about ₹16,000–₹26,000; a 12.8V 200Ah lithium about ₹35,000–₹85,000 (December 2026).</p><h3>Which is better for solar, lithium or tubular?</h3><p>For daily solar cycling, lithium usually gives the lower cost per kWh over its life.</p><h3>How much energy does a 200Ah solar battery give per day?</h3><p>A 12V tubular gives about 1.2 kWh usable; a 12.8V LiFePO₄ about 2.3 kWh.</p>\n<p>Looking for a home or solar battery? See the <a href=\"/catalogue#cat-inv\">Litpax 12.8V, 25.6V and 51.2V LiFePO₄ batteries</a> or <a href=\"/contact\">ask for a quote</a>.</p>",
+   "keywords_extra": [
+    "solar battery 200ah price",
+    "solar battery 150ah price",
+    "solar battery 100ah price",
+    "solar battery price",
+    "solar battery 200ah",
+    "lifepo4 solar battery",
+    "lithium ion solar batteries for sale"
+   ]
+  },
+  {
+   "keyword": "60v lithium battery charging time",
+   "language": "en",
+   "category": "Guides",
+   "cover": "/uploads/products/60v-electric-bike-battery.webp",
+   "slug": "electric-scooter-battery-charging-time-charger",
+   "title": "Electric scooter battery charging time and the right charger",
+   "seo_title": "Scooter Battery Charging Time & Charger Guide | Litpax",
+   "seo_desc": "How long does an electric scooter lithium battery take to charge? Charging time by Ah and charger amps, charger voltages for 48V, 60V and 72V, and safe habits.",
+   "excerpt": "Work out how long your scooter battery takes to charge, which charger it needs, and how to charge safely at home.",
+   "body_html": "<p>Charging time depends on two things: battery capacity (Ah) and charger current (A). <strong>Hours ≈ Ah ÷ charger amps</strong>, plus up to an hour for the final balancing stage.</p>\n<h2>Charging time table</h2>\n<table><thead><tr><th>Battery</th><th>3A charger</th><th>5A charger</th><th>8A charger</th></tr></thead><tbody><tr><td>24Ah</td><td>about 8 h</td><td>about 5 h</td><td>about 3.5 h</td></tr><tr><td>30Ah</td><td>about 10 h</td><td>about 6 – 7 h</td><td>about 4 h</td></tr><tr><td>40Ah</td><td>about 13 h</td><td>about 8 – 9 h</td><td>about 5 – 5.5 h</td></tr></tbody></table>\n<h2>Charger voltage for NMC packs</h2>\n<table><thead><tr><th>Battery</th><th>Charger output</th></tr></thead><tbody><tr><td>48V (13S)</td><td>54.6V</td></tr><tr><td>60V (16S)</td><td>67.2V</td></tr><tr><td>72V class (20S)</td><td>84V</td></tr></tbody></table>\n<p>LiFePO₄ packs need different voltages. Always match the charger to the label on your battery.</p>\n<h2>Faster charging: good or bad?</h2>\n<p>A higher-current charger saves time, but every pack has a maximum charge current. Charging faster than the pack's rating heats the cells and shortens life. Ask before buying a faster charger.</p>\n<h2>Safe charging at home</h2>\n<ul>\n<li>Charge on a hard surface, away from curtains and fuel.</li>\n<li>Do not charge right after a hot ride; wait a little.</li>\n<li>Use a proper socket, not a loose extension.</li>\n<li>Unplug once full if your charger does not switch off.</li>\n<li>Stop if the pack is hot, swollen or smells, and call <a href=\"/service\">service</a>.</li>\n</ul>\n<h2>FAQ</h2><h3>How long does a 60V 30Ah battery take to charge?</h3><p>About 6–7 hours from empty with a 5A charger, or about 4 hours with an 8A charger.</p><h3>Can I use any 60V charger?</h3><p>No. It must be a lithium charger with the right output voltage for your pack (67.2V for 16S NMC).</p><h3>Is it okay to charge overnight?</h3><p>With a proper lithium charger and BMS it is common, but charge in a safe place and unplug when full if possible.</p>\n<p>Replacing a scooter battery? See the <a href=\"/products/e-mobility\">Litpax 48V, 60V and 74V packs</a> or <a href=\"/contact\">ask for a quote</a>.</p>",
+   "keywords_extra": [
+    "48v lithium battery charging time",
+    "60v 40ah lithium battery charging time",
+    "electric scooter battery charging at home",
+    "lithium battery charging time",
+    "60v lithium battery charger price",
+    "48v lithium battery charger"
+   ]
+  },
+  {
+   "keyword": "lithium battery customer care number",
+   "language": "en",
+   "category": "Guides",
+   "cover": "/uploads/products/cat-3w.webp",
+   "slug": "lithium-battery-customer-care-warranty-claim",
+   "title": "Litpax customer care: service helpline and how warranty claims work",
+   "seo_title": "Litpax Customer Care Number & Warranty Claims | Litpax",
+   "seo_desc": "Litpax lithium battery customer care: 24x7 service helpline, WhatsApp service, how to raise a warranty claim, documents to keep ready and what happens next.",
+   "excerpt": "How to reach Litpax customer care for any battery problem, and the steps of a warranty claim.",
+   "body_html": "<p>If you own a Litpax battery and something is wrong, the fastest route is a phone call. Our service team solves most problems on the phone, and arranges repair or replacement when needed.</p>\n<h2>How to reach us</h2>\n<ul>\n<li><strong>Service helpline:</strong> 080 6985 9776, 24×7.</li>\n<li><strong>WhatsApp service:</strong> +91 79889 82922. Send photos or a short video of the problem.</li>\n<li><strong>Online:</strong> the <a href=\"/service\">service page</a> has a request form if you cannot call.</li>\n</ul>\n<h2>Keep these ready</h2>\n<table><thead><tr><th>Item</th><th>Where to find it</th></tr></thead><tbody><tr><td>Battery model or voltage</td><td>label on the battery</td></tr><tr><td>Serial number</td><td>label on the battery</td></tr><tr><td>Invoice or purchase date</td><td>from your dealer</td></tr><tr><td>Dealer name and city</td><td>invoice</td></tr><tr><td>What is happening</td><td>no charge, low backup, cuts off, swelling, error light</td></tr></tbody></table>\n<h2>How a claim works</h2>\n<ol><li>Call or WhatsApp us with the details.</li><li>Our technician checks the problem with you; on compatible packs, Litpax Connect app readings help.</li><li>If covered, we arrange repair or replacement through your dealer or our Sirsa service centre.</li></ol>\n<h2>Safety first</h2>\n<p>If a battery is swollen, very hot, smells of burning or leaks, stop using it, disconnect it if safe, keep people away and call us straight away.</p>\n<h2>FAQ</h2><h3>What is the Litpax customer care number?</h3><p>The service helpline is 080 6985 9776 (24×7), and WhatsApp service is +91 79889 82922.</p><h3>Can I claim warranty if I bought from a dealer?</h3><p>Yes. Call us directly or visit your dealer; we work with the dealer on every claim.</p><h3>How long is the warranty?</h3><p>It depends on the model, for example 36 months on Litpax 51.2V e-rickshaw batteries. It is on your warranty card and invoice.</p>\n<p>Already own a Litpax battery? Our <a href=\"/service\">service team</a> handles warranty claims and checks on the phone, 24×7.</p>",
+   "keywords_extra": [
+    "lithium battery customer care number",
+    "lithium battery contact number",
+    "litpax customer care",
+    "litpax battery",
+    "litpax technology",
+    "contact battery lithium",
+    "litpax connect",
+    "litpax app",
+    "specs and troubleshooting"
+   ]
+  },
+  {
+   "keyword": "inverter battery for 2bhk",
+   "language": "en",
+   "category": "Buying guides",
+   "cover": "/uploads/products/25-6v-24v-inverter-battery.webp",
+   "slug": "inverter-battery-size-1bhk-2bhk-3bhk",
+   "title": "Inverter battery size for 1 BHK, 2 BHK and 3 BHK homes",
+   "seo_title": "Inverter Battery Size for 1BHK, 2BHK, 3BHK | Litpax",
+   "seo_desc": "What size inverter battery do you need for a 1 BHK, 2 BHK or 3 BHK home? Typical loads, backup hours and the lithium battery size for each, with a simple formula.",
+   "excerpt": "A quick way to size a home inverter battery by home size and backup hours, with lithium options for each.",
+   "body_html": "<p>Battery size depends on what you run and for how long, not just the number of rooms. These examples use typical Indian homes during a power cut (no AC, no geyser).</p>\n<h2>Typical sizes</h2>\n<table><thead><tr><th>Home</th><th>Typical backup load</th><th>Backup wanted</th><th>Lithium suggestion</th></tr></thead><tbody><tr><td>1 BHK</td><td>150 – 250 W</td><td>4 hours</td><td>12.8V 100Ah</td></tr><tr><td>2 BHK</td><td>250 – 450 W</td><td>4 hours</td><td>25.6V 100Ah or 12.8V 150–200Ah</td></tr><tr><td>3 BHK</td><td>400 – 700 W</td><td>4 hours</td><td>25.6V 150–200Ah</td></tr><tr><td>Home with a fridge running</td><td>add 100 – 200 W</td><td>4+ hours</td><td>one size up</td></tr><tr><td>Solar home</td><td>varies</td><td>night use</td><td>51.2V 100Ah or more</td></tr></tbody></table>\n<h2>Work it out yourself</h2>\n<ol>\n<li>List what runs during a cut: fans (50–75 W), lights (9–12 W), TV (60–100 W), Wi-Fi (10 W), fridge (100–200 W).</li>\n<li>Add the watts: that is your load.</li>\n<li>Battery Wh needed ≈ load × hours ÷ 0.8.</li>\n<li>Ah = Wh ÷ battery voltage.</li>\n</ol>\n<p>Example: 2 BHK, 350 W for 4 hours → 350 × 4 ÷ 0.8 = 1,750 Wh → on 25.6V that is about 68Ah → choose 25.6V 100Ah.</p>\n<h2>Inverter size</h2>\n<p>The inverter's VA rating should cover the load you switch on together, with margin. A common 2 BHK setup is about 1,100–1,500 VA on 12V or 24V.</p>\n<p>See backup tables in <a href=\"/blog/lithium-inverter-battery-backup-time-and-size\">inverter backup time and size</a> and choose from the <a href=\"/catalogue#cat-inv\">Litpax inverter batteries</a>.</p>\n<h2>FAQ</h2><h3>Which battery is best for a 2 BHK flat?</h3><p>For about 4 hours of backup on fans, lights, TV and Wi-Fi, a 25.6V 100Ah lithium battery suits many 2 BHK homes.</p><h3>How many Ah do I need for a 1 BHK?</h3><p>A 12.8V 100Ah lithium battery covers a typical 1 BHK load for about 4 hours.</p><h3>Can an inverter battery run an AC?</h3><p>Only large systems, usually 51.2V with a matching inverter, and for limited hours.</p>\n<p>Looking for a home or solar battery? See the <a href=\"/catalogue#cat-inv\">Litpax 12.8V, 25.6V and 51.2V LiFePO₄ batteries</a> or <a href=\"/contact\">ask for a quote</a>.</p>",
+   "keywords_extra": [
+    "inverter battery for 2bhk",
+    "300ah battery backup time",
+    "1280 wh lithium battery backup time",
+    "100ah 24v lithium battery backup time",
+    "lithium battery backup time",
+    "lithium battery for inverter backup time",
+    "inverter for home with battery 72 hours backup"
+   ]
+  },
+  {
+   "keyword": "lithium battery for inverter 150ah price",
+   "language": "en",
+   "category": "Buying guides",
+   "cover": "/uploads/products/12-8v-12v-inverter-battery.webp",
+   "slug": "lithium-battery-150ah-for-inverter-price",
+   "title": "150Ah lithium battery for inverter: price, backup time and sizing",
+   "seo_title": "150Ah Lithium Inverter Battery: Price & Backup | Litpax",
+   "seo_desc": "150Ah lithium battery for a home inverter: typical price in India, backup hours at common loads, 12.8V vs 25.6V, and when 150Ah is the right size.",
+   "excerpt": "A 150Ah lithium battery suits many homes. Here is what it costs, how long it runs your fans and lights, and how to choose voltage.",
+   "body_html": "<p>150Ah is a popular middle size for home backup: more than a 100Ah battery, without the cost of 200Ah.</p>\n<h2>Energy and price</h2>\n<table><thead><tr><th>Battery</th><th>Energy</th><th>Typical price range (Dec 2026)</th></tr></thead><tbody><tr><td>12.8V 150Ah LiFePO₄</td><td>1.92 kWh</td><td>₹25,000 – ₹45,000</td></tr><tr><td>25.6V 150Ah LiFePO₄</td><td>3.84 kWh</td><td>₹38,000 – ₹55,000</td></tr><tr><td>12V 150Ah tubular (for comparison)</td><td>1.8 kWh, about half usable</td><td>₹14,000 – ₹20,000</td></tr></tbody></table>\n<p><em>Price ranges are typical listings seen in India in December 2026, including different brands, cells and warranties. They are a guide, not a quote, and change with cell prices. For today's Litpax price, <a href=\"/contact\">send an enquiry</a> or call the number at the top of this page.</em></p>\n<h2>Backup time</h2>\n<table><thead><tr><th>Load</th><th>12.8V 150Ah</th><th>25.6V 150Ah</th></tr></thead><tbody><tr><td>200 W</td><td>about 7.7 h</td><td>about 15.4 h</td></tr><tr><td>400 W</td><td>about 3.8 h</td><td>about 7.7 h</td></tr><tr><td>700 W</td><td>about 2.2 h</td><td>about 4.4 h</td></tr></tbody></table>\n<p>Typical loads: ceiling fan 50–75 W, LED bulb 9–12 W, LED TV 60–100 W, Wi-Fi router 10 W, refrigerator 100–200 W while running.</p>\n<h2>Is 150Ah right for you?</h2>\n<ul>\n<li><strong>1 BHK, 12V inverter:</strong> 12.8V 100–150Ah is usually enough.</li>\n<li><strong>2 BHK, 24V inverter:</strong> 25.6V 150Ah gives a comfortable evening of backup.</li>\n<li><strong>Long power cuts or a fridge:</strong> consider 200Ah.</li>\n</ul>\n<p>See <a href=\"/blog/inverter-battery-size-1bhk-2bhk-3bhk\">inverter battery size by home</a>.</p>\n<h2>FAQ</h2><h3>What is the price of a 150Ah lithium inverter battery?</h3><p>A 12.8V 150Ah LiFePO₄ battery typically lists around ₹25,000–₹45,000 in India (December 2026).</p><h3>How long does a 150Ah lithium battery last?</h3><p>At 12.8V, about 3.8 hours on a 400 W load; at 25.6V about twice that.</p><h3>Can I use a 150Ah lithium battery with my old inverter?</h3><p>Usually, if the inverter voltage matches and its charging can be set for lithium. See our compatibility guide.</p>\n<p>Looking for a home or solar battery? See the <a href=\"/catalogue#cat-inv\">Litpax 12.8V, 25.6V and 51.2V LiFePO₄ batteries</a> or <a href=\"/contact\">ask for a quote</a>.</p>",
+   "keywords_extra": [
+    "lithium battery price 150ah",
+    "lithium inverter battery 150ah price",
+    "150ah lithium battery",
+    "lithium battery 150ah price",
+    "lithium battery for inverter 150ah price"
+   ]
+  },
+  {
+   "keyword": "72v lithium battery",
+   "language": "en",
+   "category": "Guides",
+   "cover": "/uploads/products/74v-electric-bike-battery.webp",
+   "slug": "72v-lithium-battery-for-electric-scooter",
+   "title": "72V lithium battery for high-speed electric scooters: what to know",
+   "seo_title": "72V Lithium Battery for Electric Scooter | Litpax",
+   "seo_desc": "72V class lithium battery for high-speed electric scooters: voltage, energy, range, price range and what your controller and charger need. Litpax 74V pack.",
+   "excerpt": "High-speed electric scooters use 72V-class batteries. Here is how they differ from 48V and 60V packs and what to check before buying.",
+   "body_html": "<p>Faster electric scooters and motorcycles often use a <strong>72V-class</strong> battery. Litpax builds this as the <a href=\"/products/electric-bike-battery-74v\">74V Electric Bike Battery</a>: 20 NMC cells in series (20S), nominal 74V.</p>\n<h2>Why \"72V\" and \"74V\" are the same class</h2>\n<p>20 NMC cells × 3.7V = 74V nominal. Many sellers call this a 72V battery. Full charge is 84V (20 × 4.2V) and the BMS usually cuts off around 60V.</p>\n<table><thead><tr><th>Item</th><th>72V-class pack (20S NMC)</th></tr></thead><tbody><tr><td>Full charge</td><td>84V</td></tr><tr><td>Nominal</td><td>74V</td></tr><tr><td>Typical cut-off</td><td>about 60V</td></tr><tr><td>Energy at 40Ah</td><td>about 3.0 kWh</td></tr><tr><td>Rough range at 40Ah</td><td>about 80 – 110 km</td></tr></tbody></table>\n<h2>Benefits of a higher voltage</h2>\n<ul>\n<li>Higher top speed and stronger acceleration with a matching motor.</li>\n<li>Less current for the same power, so less heat in cables.</li>\n<li>More energy per Ah, so more range.</li>\n</ul>\n<h2>Price</h2>\n<p>72V 40–45Ah lithium packs typically list around ₹55,000–₹60,000 in India (December 2026), depending on cells and warranty.</p>\n<p><em>Price ranges are typical listings seen in India in December 2026, including different brands, cells and warranties. They are a guide, not a quote, and change with cell prices. For today's Litpax price, <a href=\"/contact\">send an enquiry</a> or call the number at the top of this page.</em></p>\n<h2>Before you buy</h2>\n<ul>\n<li>Your controller and motor must be rated for 72V-class.</li>\n<li>Use a charger with 84V output for a 20S NMC pack.</li>\n<li>Check battery box size: more cells need more space.</li>\n<li>Litpax 74V packs carry 12–36 months warranty depending on the model.</li>\n</ul>\n<h2>FAQ</h2><h3>Is a 74V battery the same as 72V?</h3><p>Yes, for 20-cell NMC packs. 74V is the nominal voltage; many sellers label it 72V.</p><h3>Can I put a 72V battery in a 60V scooter?</h3><p>Only if the controller and motor are rated for it. Otherwise it can damage them.</p><h3>What is the full charge voltage of a 72V lithium battery?</h3><p>84V for a 20S NMC pack.</p>\n<p>Replacing a scooter battery? See the <a href=\"/products/e-mobility\">Litpax 48V, 60V and 74V packs</a> or <a href=\"/contact\">ask for a quote</a>.</p>",
+   "keywords_extra": [
+    "74 volt lithium battery",
+    "74v lithium battery scooter",
+    "lithium battery for scooter 72 volt",
+    "lithium battery for electric scooter 72v",
+    "74v battery",
+    "battery 74v",
+    "electric scooter battery price 72 volt",
+    "72v lithium battery"
+   ]
+  }
+ ]
+}

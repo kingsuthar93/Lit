@@ -1,0 +1,191 @@
+{
+ "pack": "2026-c08",
+ "created": "2026-12-14",
+ "articles": [
+  {
+   "keyword": "lithium battery wh calculator",
+   "language": "en",
+   "category": "Guides",
+   "cover": "/uploads/products/cat-inv.webp",
+   "slug": "ah-wh-kwh-battery-calculator-explained",
+   "title": "Ah, Wh and kWh explained: how to compare battery sizes correctly",
+   "seo_title": "Ah vs Wh vs kWh: Compare Battery Sizes | Litpax",
+   "seo_desc": "Ah, Wh, kWh and mAh explained simply, with formulas and examples, so you can compare inverter, e-rickshaw, scooter and power bank batteries correctly.",
+   "excerpt": "Ah alone does not tell you how big a battery is. Here is how to convert to Wh and kWh and compare any two batteries.",
+   "body_html": "<p>Battery labels use different units. To compare two batteries fairly, convert them to <strong>watt-hours (Wh)</strong> or <strong>kWh</strong>.</p>\n<h2>The formulas</h2>\n<ul>\n<li><strong>Wh = volts × Ah</strong></li>\n<li><strong>kWh = Wh ÷ 1000</strong></li>\n<li><strong>Ah = mAh ÷ 1000</strong></li>\n<li><strong>Hours of use ≈ usable Wh ÷ load W</strong></li>\n</ul>\n<h2>Examples</h2>\n<table><thead><tr><th>Battery</th><th>Calculation</th><th>Energy</th></tr></thead><tbody><tr><td>12.8V 100Ah inverter</td><td>12.8 × 100</td><td>1,280 Wh (1.28 kWh)</td></tr><tr><td>25.6V 200Ah inverter</td><td>25.6 × 200</td><td>5,120 Wh (5.12 kWh)</td></tr><tr><td>51.2V 105Ah e-rickshaw</td><td>51.2 × 105</td><td>5,376 Wh (5.37 kWh)</td></tr><tr><td>60V 30Ah scooter</td><td>60 × 30</td><td>1,800 Wh (1.8 kWh)</td></tr><tr><td>84,150 mAh power bank at 3.7V</td><td>84.15 × 3.7</td><td>311 Wh</td></tr></tbody></table>\n<h2>Why Ah alone misleads</h2>\n<p>A 12.8V 200Ah battery and a 25.6V 100Ah battery both hold 2.56 kWh. A 48V 200Ah lead-acid set may look bigger than a 51.2V 150Ah lithium pack, but you can only use about half of the lead-acid energy.</p>\n<h2>Usable energy</h2>\n<p>Multiply by depth of discharge: about 50% for lead-acid, 80–95% for LiFePO₄ (Litpax 25.6V: 95%). Then allow about 10–15% for inverter or motor losses.</p>\n<p>Next: <a href=\"/blog/how-many-kwh-battery-for-home-solar\">how many kWh your home needs</a>.</p>\n<h2>FAQ</h2><h3>How do I convert Ah to kWh?</h3><p>Multiply volts by Ah, then divide by 1000.</p><h3>What is the difference between Ah and Wh?</h3><p>Ah is charge; Wh is energy. Wh = volts × Ah, and Wh is the right unit for comparing batteries.</p><h3>How many Wh is a 100Ah battery?</h3><p>At 12.8V, 1,280 Wh; at 51.2V, 5,120 Wh.</p>\n<p>Browse the <a href=\"/catalogue\">full Litpax catalogue</a> or <a href=\"/contact\">tell us what you need to power</a>.</p>",
+   "keywords_extra": [
+    "100ah lithium battery",
+    "100 ah lithium battery price in india",
+    "lithium battery wh calculator",
+    "lithium battery 24v",
+    "100amp lithium battery",
+    "lithium cell 100ah",
+    "4ah battery"
+   ]
+  },
+  {
+   "keyword": "lithium battery charging",
+   "language": "en",
+   "category": "Guides",
+   "cover": "/uploads/products/12-8v-12v-inverter-battery.webp",
+   "slug": "how-to-charge-lithium-battery-correctly",
+   "title": "How to charge a lithium battery correctly (inverter, e-rickshaw, scooter)",
+   "seo_title": "How to Charge a Lithium Battery Correctly | Litpax",
+   "seo_desc": "How to charge a lithium battery the right way: correct charger, voltages, charging time, partial charging, heat, storage and the mistakes that shorten battery life.",
+   "excerpt": "Simple charging rules that keep any lithium battery healthy, with the voltages for common packs.",
+   "body_html": "<p>Lithium batteries are easy to charge, but they need the right charger and a few good habits.</p>\n<h2>Rule 1: use the right charger</h2>\n<table><thead><tr><th>Battery</th><th>Charger full voltage</th></tr></thead><tbody><tr><td>12.8V LiFePO₄</td><td>14.2 – 14.6V</td></tr><tr><td>25.6V LiFePO₄</td><td>28.4 – 29.2V</td></tr><tr><td>51.2V LiFePO₄</td><td>56.8 – 58.4V</td></tr><tr><td>48V NMC scooter (13S)</td><td>54.6V</td></tr><tr><td>60V NMC scooter (16S)</td><td>67.2V</td></tr><tr><td>72V-class NMC (20S)</td><td>84V</td></tr></tbody></table>\n<p>Never use a lead-acid charger on a lithium battery.</p>\n<h2>Rule 2: partial charging is fine</h2>\n<p>Lithium has no \"memory\". Top up whenever convenient. Charging from 20–30% is healthier than running to empty.</p>\n<h2>Rule 3: mind the heat</h2>\n<ul><li>Let a hot battery cool before charging.</li><li>Charge in a ventilated, shaded place.</li><li>Do not charge below freezing.</li></ul>\n<h2>Rule 4: storage</h2>\n<p>For weeks of storage, leave it at about 50–70%, and recharge every few months. Litpax inverter batteries self-discharge only about 1% per month.</p>\n<h2>Charging time</h2>\n<p>Hours ≈ Ah ÷ charger amps, plus a little for balancing. Details: <a href=\"/blog/e-rickshaw-lithium-battery-charger-guide\">e-rickshaw charger</a>, <a href=\"/blog/electric-scooter-battery-charging-time-charger\">scooter charging time</a>.</p>\n<h2>Warning signs</h2>\n<p>Stop charging and call <a href=\"/service\">service</a> if the battery gets very hot, swells, smells or makes noise.</p>\n<h2>FAQ</h2><h3>How should I charge a lithium battery?</h3><p>With a lithium charger at the right voltage, in a cool ventilated place, topping up before it runs flat.</p><h3>Should I charge a lithium battery to 100%?</h3><p>For daily use it is fine; for long storage keep it around 50–70%.</p><h3>Can I leave a lithium battery on charge?</h3><p>With a proper charger and BMS it stops when full, but unplugging when full is a good habit.</p>\n<p>Browse the <a href=\"/catalogue\">full Litpax catalogue</a> or <a href=\"/contact\">tell us what you need to power</a>.</p>",
+   "keywords_extra": [
+    "lithium battery charging",
+    "lithium battery charging voltage",
+    "lithium battery voltage for charging",
+    "lithium battery charging time",
+    "how to charge a 48v lithium battery",
+    "lithium battery charging cycle"
+   ]
+  },
+  {
+   "keyword": "lithium battery safety features",
+   "language": "en",
+   "category": "Guides",
+   "cover": "/uploads/products/cat-inv.webp",
+   "slug": "lithium-battery-safety-fire-swelling",
+   "title": "Lithium battery safety: fire risk, swelling and how to stay safe",
+   "seo_title": "Lithium Battery Safety: Fire & Swelling Risks | Litpax",
+   "seo_desc": "Are lithium batteries safe? What causes fires and swelling, how LiFePO4 and a good BMS reduce risk, and simple safety rules for homes, e-rickshaws and scooters.",
+   "excerpt": "Lithium batteries are safe when built and used properly. Here is what causes problems and the simple rules that prevent them.",
+   "body_html": "<p>Lithium batteries power phones, cars and homes safely every day. Problems usually come from poor cells, a weak BMS, wrong chargers, damage or heat.</p>\n<h2>What causes fires and swelling</h2>\n<table><thead><tr><th>Cause</th><th>How it is prevented</th></tr></thead><tbody><tr><td>Over-charging</td><td>correct charger + BMS over-charge cut-off</td></tr><tr><td>Short circuit</td><td>fuses, BMS, proper insulation</td></tr><tr><td>Physical damage</td><td>strong case, secure mounting</td></tr><tr><td>Poor or reused cells</td><td>new, graded cells from a known maker</td></tr><tr><td>Heat</td><td>shade, ventilation, BMS temperature cut-off</td></tr><tr><td>Water entry</td><td>sealed case (Litpax e-rickshaw packs are IP65)</td></tr></tbody></table>\n<h2>Why LiFePO₄ is preferred for homes and commercial vehicles</h2>\n<p>Lithium iron phosphate is among the most thermally stable common lithium chemistries. That is why Litpax uses it for inverter, solar and e-rickshaw batteries.</p>\n<h2>Safety rules</h2>\n<ul>\n<li>Use only the charger made for your battery.</li>\n<li>Charge on a hard surface, away from curtains, fuel and exits.</li>\n<li>Do not open, puncture or modify a battery pack.</li>\n<li>Do not use a battery that has been crushed, dropped hard or submerged.</li>\n<li>Keep batteries out of direct sun and closed hot spaces.</li>\n</ul>\n<h2>If something goes wrong</h2>\n<p>If a battery is swollen, very hot, smoking or smells of burning: disconnect it if safe, keep people away, do not use water on a large battery fire unless trained, call emergency services if there is fire, and call <a href=\"/service\">Litpax service</a>.</p>\n<h2>FAQ</h2><h3>Are lithium batteries safe at home?</h3><p>Yes, quality LiFePO₄ batteries with a proper BMS, used with the right charger, are safe for home use.</p><h3>Why do lithium batteries swell?</h3><p>Usually from over-charging, damage, heat or ageing cells. A swollen battery should not be used.</p><h3>Is LiFePO4 safer than other lithium batteries?</h3><p>It is generally more thermally stable than NMC or LCO.</p>\n<p>Already own a Litpax battery? Our <a href=\"/service\">service team</a> handles warranty claims and checks on the phone, 24×7.</p>",
+   "keywords_extra": [
+    "lithium battery fire",
+    "lifepo4 battery explosion",
+    "lifepo4 battery dangers",
+    "lithium battery safe",
+    "lithium battery safety features"
+   ]
+  },
+  {
+   "keyword": "portable medical battery packs",
+   "language": "en",
+   "category": "Business",
+   "cover": "/uploads/products/cat-med.webp",
+   "slug": "medical-device-lithium-battery-packs",
+   "title": "Lithium battery packs for medical devices: what manufacturers need",
+   "seo_title": "Lithium Battery Packs for Medical Devices | Litpax",
+   "seo_desc": "Lithium battery packs for medical and portable devices: 3.2V to 14.8V packs, what device makers should specify, safety and reliability points, and how to start.",
+   "excerpt": "Medical and portable devices need small, reliable battery packs. Here is what to specify and how Litpax supports device makers.",
+   "body_html": "<p>Portable medical and healthcare devices, from monitors to pumps and portable equipment, depend on small lithium packs that must be reliable, safe and consistent from batch to batch.</p>\n<h2>Common pack voltages</h2>\n<table><thead><tr><th>Pack</th><th>Cells (typical)</th><th>Litpax product</th></tr></thead><tbody><tr><td>3.2V</td><td>1 LiFePO₄ cell</td><td>3.2V Lithium Battery</td></tr><tr><td>3.7V</td><td>1 NMC/LCO cell</td><td>3.7V Lithium Battery</td></tr><tr><td>7.4V</td><td>2 cells in series</td><td>7.4V Lithium Battery</td></tr><tr><td>11.1V</td><td>3 cells in series</td><td>11.1V Lithium Battery</td></tr><tr><td>14.8V</td><td>4 cells in series</td><td>14.8V Lithium Battery</td></tr></tbody></table>\n<p>All are available as a cell or small pack in multiple Ah options. See the <a href=\"/products/medical\">Litpax medical batteries</a>.</p>\n<h2>What to specify</h2>\n<ul><li>Voltage, capacity and peak current of the device.</li><li>Space, connector and wire length.</li><li>Charging method (in-device charger or external).</li><li>Operating temperature range.</li><li>Required test documents for your market.</li></ul>\n<h2>Reliability points</h2>\n<ul><li>Matched cells and protection circuit in every pack.</li><li>Consistent build between batches.</li><li>Clear labelling and traceability.</li></ul>\n<h2>Working with Litpax</h2>\n<p>We help with device compatibility, samples and steady supply. For non-standard packs, start with a <a href=\"/products/custom\">custom pack enquiry</a>.</p>\n<h2>FAQ</h2><h3>What batteries are used in portable medical devices?</h3><p>Usually small lithium packs from 3.2V to 14.8V, built for the device’s current and space.</p><h3>Can Litpax match an existing device battery?</h3><p>Yes, we help with compatibility; share the old battery’s label, size and connector.</p><h3>Do you supply small quantities?</h3><p>Contact us with your volumes; samples are available.</p>\n<p><a href=\"/contact\">Send your device requirement</a>.</p>",
+   "keywords_extra": [
+    "portable medical battery pack",
+    "portable medical battery packs",
+    "medical lithium battery pack",
+    "medical lithium battery",
+    "medical grade lithium batteries",
+    "compact battery pack for portable medical systems",
+    "lithium power pack for portable healthcare devices",
+    "top-rated small lithium batteries for health monitors",
+    "lithium battery for bp machine",
+    "lithium battery for glucometer",
+    "what is a 3.7 v battery?"
+   ]
+  },
+  {
+   "keyword": "lithium ion battery for bicycle",
+   "language": "en",
+   "category": "Guides",
+   "cover": "/uploads/products/cat-cycle.webp",
+   "slug": "electric-cycle-conversion-lithium-battery",
+   "title": "Converting a bicycle to electric: choosing the lithium battery",
+   "seo_title": "Electric Cycle Conversion: Choosing the Battery | Litpax",
+   "seo_desc": "Converting a normal cycle to electric? How to choose battery voltage and Ah to match the conversion kit, where to mount it, and safety tips for the battery.",
+   "excerpt": "A conversion kit is only as good as its battery. Here is how to match voltage, size the capacity and mount it safely.",
+   "body_html": "<p>Many people convert a normal bicycle to electric with a hub-motor kit. The battery is the most expensive part and decides range and reliability.</p>\n<h2>Match the kit</h2>\n<table><thead><tr><th>Kit motor</th><th>Battery voltage</th></tr></thead><tbody><tr><td>250 W kits</td><td>24V or 36V</td></tr><tr><td>350 – 500 W kits</td><td>36V or 48V</td></tr><tr><td>Higher power kits</td><td>48V and above (check local rules)</td></tr></tbody></table>\n<p>The controller label shows the voltage it accepts. Never exceed it.</p>\n<h2>Size the capacity</h2>\n<p>Wh needed ≈ daily km × 12–20 Wh per km (with pedalling). For 25 km a day: 300–500 Wh → a 36V 10–14Ah battery.</p>\n<h2>Where to mount</h2>\n<ul><li>Down-tube mount keeps weight low and centred.</li><li>Rear rack is easier but makes the cycle tail-heavy.</li><li>A custom box suits unusual frames: Litpax builds e-cycle packs <a href=\"/products/e-cycle\">matched to your motor and frame</a>.</li></ul>\n<h2>Safety</h2>\n<ul><li>Use a fuse and a proper switch.</li><li>Secure cables away from wheels and brakes.</li><li>Use only the matched lithium charger.</li><li>Do not build packs from loose cells without the right tools and BMS.</li></ul>\n<h2>FAQ</h2><h3>Which battery is best for electric cycle conversion?</h3><p>A lithium pack at the kit’s voltage, sized for your daily km, with a proper BMS and charger.</p><h3>How many Ah do I need?</h3><p>For about 25 km a day, a 36V 10–14Ah battery is typical.</p><h3>Can I make my own e-cycle battery?</h3><p>Not recommended without spot-welding, a matched BMS and testing. Ask for a custom pack instead.</p>\n<p>See <a href=\"/products/e-cycle\">Litpax e-cycle batteries</a> or <a href=\"/products/custom\">request a custom pack</a>.</p>",
+   "keywords_extra": [
+    "lithium ion battery for bicycle",
+    "lithium battery for electric bicycle",
+    "48 v battery for ebike",
+    "ebike battery",
+    "lithium ebike battery",
+    "lithium battery for ebike",
+    "lithium battery for e bike",
+    "lithium ion battery for e bike"
+   ]
+  },
+  {
+   "keyword": "how long can lithium batteries be stored before use",
+   "language": "en",
+   "category": "Guides",
+   "cover": "/uploads/products/12-8v-12v-inverter-battery.webp",
+   "slug": "lithium-battery-storage-shelf-life",
+   "title": "Lithium battery storage and shelf life: how to store a battery safely",
+   "seo_title": "Lithium Battery Shelf Life & Storage Tips | Litpax",
+   "seo_desc": "How long can a lithium battery be stored? Shelf life, self-discharge, the best charge level and temperature for storage, and how to wake a battery after months.",
+   "excerpt": "Storing a lithium battery for weeks or months? The right charge level and place keep it healthy.",
+   "body_html": "<p>Lithium batteries lose charge slowly when stored. Litpax inverter batteries self-discharge about <strong>1% per month</strong>. Stored well, a battery can sit for months and come back ready to use.</p>\n<h2>Best way to store</h2>\n<table><thead><tr><th>Factor</th><th>Best practice</th></tr></thead><tbody><tr><td>Charge level</td><td>about 50 – 70%</td></tr><tr><td>Temperature</td><td>cool and dry, out of direct sun</td></tr><tr><td>Connections</td><td>disconnect from loads and chargers</td></tr><tr><td>Check</td><td>every 3 months; top up to 50–70%</td></tr></tbody></table>\n<h2>Why not store full or empty?</h2>\n<ul><li><strong>Full:</strong> high charge in heat speeds up ageing.</li><li><strong>Empty:</strong> slow self-discharge plus BMS draw can take cells too low, and the BMS may lock out.</li></ul>\n<h2>Shelf life</h2>\n<p>Even unused, a battery ages with time and temperature. Buy batteries close to when you will use them, and ask the seller how long stock has been stored.</p>\n<h2>Bringing a stored battery back</h2>\n<ol><li>Check for swelling or damage.</li><li>Connect the correct charger and charge fully.</li><li>If it does not take charge, the BMS may need waking; leave the charger on for some time, then call <a href=\"/service\">service</a> if needed.</li></ol>\n<h2>Seasonal vehicles and spare packs</h2>\n<p>For an e-rickshaw or scooter parked for weeks, switch it off fully, store the battery at mid-charge and check it monthly.</p>\n<h2>FAQ</h2><h3>How long can a lithium battery be stored?</h3><p>Many months, at about 50–70% charge in a cool place, topped up every 3 months.</p><h3>What is the shelf life of a lithium-ion battery?</h3><p>It ages slowly even unused; buy fresh stock and store it at mid-charge.</p><h3>Should I store a lithium battery fully charged?</h3><p>No. About 50–70% is best for storage.</p>\n<p>Browse the <a href=\"/catalogue\">full Litpax catalogue</a> or <a href=\"/contact\">tell us what you need to power</a>.</p>",
+   "keywords_extra": [
+    "lithium battery shelf life",
+    "lithium ion battery shelf life",
+    "shelf life of lithium ion battery",
+    "battery shelf life",
+    "how long do batteries last in storage",
+    "how to increase shelf life",
+    "shelf life on batteries"
+   ]
+  },
+  {
+   "keyword": "e loader battery",
+   "language": "en",
+   "category": "Guides",
+   "cover": "/uploads/products/60v-e-rickshaw-battery.webp",
+   "slug": "e-loader-lithium-battery-guide",
+   "title": "E-loader battery guide: choosing a lithium battery for cargo three-wheelers",
+   "seo_title": "E-Loader Lithium Battery: Voltage, Ah & Range | Litpax",
+   "seo_desc": "Choosing a lithium battery for an e-loader: 51.2V or 60V, 105Ah or 150Ah, range with load, charging between trips and what a heavy-duty BMS needs.",
+   "excerpt": "Cargo e-loaders work harder than passenger e-rickshaws. Here is how to size a lithium battery for heavy loads and long days.",
+   "body_html": "<p>An e-loader carries goods, gas cylinders, vegetables or parcels, often all day. Heavy loads pull more current, so the battery needs enough capacity and a BMS that can handle it.</p>\n<h2>Voltage and capacity for loaders</h2>\n<table><thead><tr><th>Use</th><th>Suggested battery</th><th>Why</th></tr></thead><tbody><tr><td>Light loads, city deliveries</td><td>51.2V 105Ah LiFePO₄</td><td>Good value for shorter days</td></tr><tr><td>Heavy loads, long days</td><td>51.2V 150Ah LiFePO₄</td><td>More energy, lower daily depth of discharge</td></tr><tr><td>60V loader controllers</td><td>60V 105Ah or 150Ah LiFePO₄</td><td>More power for pulling and slopes</td></tr></tbody></table>\n<p>Litpax builds the <a href=\"/products/electric-rikshaw-battery-60v\">60V e-rickshaw battery</a> for high-power e-rickshaws and loaders, with IP65 protection and a smart BMS.</p>\n<h2>Range with a load</h2>\n<p>A loaded vehicle can use 20–40% more energy per km than an empty one. Plan with the lower end of the range figures in <a href=\"/blog/e-rickshaw-battery-capacity-km-kwh\">e-rickshaw battery capacity</a>, or choose 150Ah.</p>\n<h2>What a loader battery needs</h2>\n<ul>\n<li><strong>High continuous current</strong> without the BMS cutting off on climbs.</li>\n<li><strong>Strong case and mounting</strong> to handle vibration on rough roads.</li>\n<li><strong>IP65 protection</strong> for rain and washing.</li>\n<li><strong>Opportunity charging:</strong> LiFePO₄ can be topped up during lunch or between trips.</li>\n</ul>\n<h2>Running cost</h2>\n<p>Loaders run more hours than most passenger rickshaws, so long cycle life matters even more. A battery rated above 4,000 cycles at 80% DOD spreads its cost over many years of work.</p>\n<h2>FAQ</h2><h3>Which battery is best for an e-loader?</h3><p>A LiFePO₄ battery, 51.2V or 60V depending on the controller, with 150Ah for heavy daily loads.</p><h3>Can I charge an e-loader battery during the day?</h3><p>Yes. Lithium can be topped up between trips without harm.</p><h3>Does load reduce e-loader battery range?</h3><p>Yes, often by 20–40% compared with running empty.</p>\n<p>Need a 51.2V or 60V e-rickshaw battery? See the <a href=\"/products/3-wheeler\">Litpax e-rickshaw range</a> or <a href=\"/contact\">ask for a quote</a>.</p>",
+   "keywords_extra": [
+    "lithium battery for loader",
+    "e loader lithium battery",
+    "battery for loader e rickshaw"
+   ]
+  },
+  {
+   "keyword": "lithium battery business in india",
+   "language": "en",
+   "category": "Business",
+   "cover": "/uploads/products/cat-emob.webp",
+   "slug": "lithium-battery-business-in-india",
+   "title": "Starting a lithium battery business in India: options and first steps",
+   "seo_title": "Lithium Battery Business in India: How to Start | Litpax",
+   "seo_desc": "Ways to start a lithium battery business in India: dealership, service centre, fleet supply, solar installation or assembly. What each needs and first steps.",
+   "excerpt": "Five ways into the lithium battery business in India, what each needs, and how to start small.",
+   "body_html": "<p>Lithium batteries are replacing lead-acid in e-rickshaws, scooters, inverters and solar. There are several ways to build a business around them, with very different investment and skills.</p>\n<h2>Five business models</h2>\n<table><thead><tr><th>Model</th><th>What you do</th><th>Investment</th><th>Skills</th></tr></thead><tbody><tr><td>Dealership</td><td>sell and fit branded batteries</td><td>low to medium</td><td>sales, fitting</td></tr><tr><td>Service centre</td><td>test, repair and replace</td><td>low to medium</td><td>electrical diagnosis</td></tr><tr><td>Fleet supply</td><td>supply e-rickshaw or delivery fleets</td><td>medium</td><td>sales, credit management</td></tr><tr><td>Solar installer</td><td>design and fit solar with batteries</td><td>medium</td><td>electrical, solar design</td></tr><tr><td>Pack assembly</td><td>build packs from cells</td><td>high</td><td>engineering, testing, quality systems</td></tr></tbody></table>\n<h2>Start small: dealership first</h2>\n<p>Most people start as a dealer: lower risk, a known brand and factory support. You learn customer needs in your area before investing more. See <a href=\"/blog/lithium-battery-dealership-cost-how-to-apply\">lithium battery dealership: cost and how to apply</a>.</p>\n<h2>What sells in most towns</h2>\n<ul><li>51.2V and 60V e-rickshaw batteries</li><li>48V and 60V scooter batteries</li><li>12.8V and 25.6V inverter batteries</li><li>Lithium chargers and accessories</li></ul>\n<h2>What to plan for</h2>\n<ul><li>Safe storage away from heat and water.</li><li>Clear warranty process with the manufacturer.</li><li>Basic testing tools.</li><li>GST registration and invoicing.</li></ul>\n<h2>Assembly: a bigger step</h2>\n<p>Building your own packs needs cell sourcing, spot-welding, BMS integration, testing and quality control. Many businesses instead buy packs from a manufacturer that builds to their specification: see <a href=\"/products/custom\">custom packs</a>.</p>\n<h2>FAQ</h2><h3>Is lithium battery business profitable in India?</h3><p>Demand is growing across EVs, inverters and solar; profit depends on location, product mix, service and credit control.</p><h3>How do I start a lithium battery business?</h3><p>Start as a dealer of an established brand, learn local demand, then expand into service or fleet supply.</p><h3>Do I need a factory to sell lithium batteries?</h3><p>No. Dealers sell packs made by manufacturers like Litpax.</p>\n<p>Want to sell Litpax batteries? <a href=\"/dealers\">Apply to become a dealer</a>.</p>",
+   "keywords_extra": [
+    "lithium battery business in india",
+    "lithium battery business plan",
+    "lithium battery business in hindi",
+    "lithium battery business ideas",
+    "lithium battery assembly plant cost in india"
+   ]
+  },
+  {
+   "keyword": "lithium battery for spray pump",
+   "language": "en",
+   "category": "Guides",
+   "cover": "/uploads/products/portable-inverter-1000w.webp",
+   "slug": "lithium-battery-for-agriculture-spray-pump",
+   "title": "Lithium battery for agriculture spray pumps: what to choose",
+   "seo_title": "Lithium Battery for Agriculture Spray Pump | Litpax",
+   "seo_desc": "Lithium battery for battery-operated spray pumps: 12V capacity, run time per charge, lithium vs lead-acid for sprayers, and charging tips for farmers.",
+   "excerpt": "Battery sprayers are lighter and last longer with lithium. Here is how to choose the right battery for a farm sprayer.",
+   "body_html": "<p>Battery-operated knapsack sprayers usually run on a <strong>12V battery</strong>. Replacing the heavy lead-acid battery with lithium makes the sprayer lighter on the back and lets it work longer per charge.</p>\n<h2>Why lithium for sprayers</h2>\n<ul><li>Much lighter: easier to carry for hours.</li><li>Uses more of its capacity per charge.</li><li>Charges faster between rounds.</li><li>Lasts more cycles through the season.</li></ul>\n<h2>How long it runs</h2>\n<p>Most sprayer pumps draw about 2–5 A at 12V (24–60 W).</p>\n<table><thead><tr><th>Battery</th><th>Energy</th><th>Run time at about 40 W</th></tr></thead><tbody><tr><td>12V 8Ah lithium</td><td>about 100 Wh</td><td>about 2 hours</td></tr><tr><td>12V 12Ah lithium</td><td>about 150 Wh</td><td>about 3 hours</td></tr><tr><td>12V 20Ah lithium</td><td>about 250 Wh</td><td>about 5 hours</td></tr></tbody></table>\n<h2>What to check</h2>\n<ul><li>Voltage 12V (12.8V LiFePO₄ or 11.1–12.6V lithium-ion pack).</li><li>Size that fits the sprayer's battery slot.</li><li>Connector type.</li><li>A lithium charger.</li><li>Water resistance: keep the battery area dry and away from chemicals.</li></ul>\n<h2>Litpax and farm equipment</h2>\n<p>For sprayer makers and dealers needing a specific size, Litpax builds <a href=\"/products/custom\">custom lithium packs</a>. For solar farm power, see the <a href=\"/products/portable-inverter-1000w\">Portable Inverter 1000W</a>.</p>\n<h2>FAQ</h2><h3>Which battery is best for a spray pump?</h3><p>A 12V lithium battery sized for your spraying hours, with a lithium charger.</p><h3>How long does a 12V 12Ah lithium sprayer battery run?</h3><p>About 3 hours at a typical 40 W pump draw.</p><h3>Can I use a lithium battery in my old sprayer?</h3><p>Usually yes, at 12V, if it fits and you use a lithium charger.</p>\n<p><a href=\"/contact\">Ask for a sprayer battery quote</a>.</p>",
+   "keywords_extra": [
+    "lithium battery for spray pump",
+    "lithium battery for agriculture spray pump",
+    "lithium battery for sprayer",
+    "lithium battery for sprayer price in india",
+    "lithium battery for double motor spray pump",
+    "lithium battery spray pump",
+    "lithium battery for knapsack sprayer"
+   ]
+  }
+ ]
+}

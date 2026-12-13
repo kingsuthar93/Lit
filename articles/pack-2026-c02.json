@@ -1,0 +1,215 @@
+{
+ "pack": "2026-c02",
+ "created": "2026-12-14",
+ "articles": [
+  {
+   "keyword": "60v lithium battery voltage chart",
+   "language": "en",
+   "category": "Guides",
+   "cover": "/uploads/products/60v-electric-bike-battery.webp",
+   "slug": "60v-lithium-battery-voltage-chart",
+   "title": "60V scooter lithium battery voltage chart: full charge, nominal and cut-off",
+   "seo_title": "60V Lithium Battery Voltage Chart & Cut-off | Litpax",
+   "seo_desc": "60V lithium battery voltage chart for electric scooters: full charge 67.2V, nominal, cut-off and approximate percentage for 16S NMC packs, plus LiFePO4 notes.",
+   "excerpt": "Full charge, nominal and cut-off voltage for a 60V electric scooter lithium battery, with a percentage table and charger tips.",
+   "body_html": "<p>60V scooter batteries are usually 16 NMC cells in series (16S). Their voltage changes from about 67V when full to about 48V when empty.</p>\n<h2>60V NMC scooter battery (16S)</h2>\n<table><thead><tr><th>State</th><th>Per cell</th><th>60V pack (16S)</th></tr></thead><tbody><tr><td>Full charge</td><td>4.20V</td><td>67.2V</td></tr><tr><td>Nominal</td><td>3.70V</td><td>about 59.2V</td></tr><tr><td>Low</td><td>3.40V</td><td>about 54.4V</td></tr><tr><td>BMS cut-off (typical)</td><td>3.00V</td><td>about 48V</td></tr></tbody></table>\n<p>The Litpax <a href=\"/products/electric-bike-battery-60v\">60V Electric Bike Battery</a> is a 16S NMC 18650 pack.</p>\n<h2>Approximate charge percentage (at rest)</h2>\n<table><thead><tr><th>Charge</th><th>60V pack voltage (approx.)</th></tr></thead><tbody><tr><td>100%</td><td>67.2V</td></tr><tr><td>80%</td><td>about 64.0V</td></tr><tr><td>60%</td><td>about 61.6V</td></tr><tr><td>40%</td><td>about 59.6V</td></tr><tr><td>20%</td><td>about 57.6V</td></tr><tr><td>0%</td><td>about 52V and below</td></tr></tbody></table>\n<h2>LiFePO₄ \"60V\" packs are different</h2>\n<p>A 60V LiFePO₄ pack is usually 19 or 20 cells. For example, the Litpax 60V <em>e-rickshaw</em> battery (19S LiFePO₄) charges to 69.35V. Do not use a NMC scooter chart for it.</p>\n<h2>Low voltage problems</h2>\n<ul>\n<li>If the scooter cuts out with plenty of \"%\" left, a cell group may be weak.</li>\n<li>If a full charge reads below about 65V, check the charger.</li>\n<li>Write down the readings and call <a href=\"/service\">Litpax service</a>.</li>\n</ul>\n<h2>FAQ</h2><h3>What is the full charge voltage of a 60V lithium battery?</h3><p>67.2V for a 16S NMC scooter pack.</p><h3>What is the minimum voltage of a 60V lithium battery?</h3><p>The BMS usually cuts off around 48V for a 16S NMC pack.</p><h3>What charger does a 60V lithium battery need?</h3><p>A 60V lithium charger with 67.2V output for a 16S NMC pack.</p>\n<p>Replacing a scooter battery? See the <a href=\"/products/e-mobility\">Litpax 48V, 60V and 74V packs</a> or <a href=\"/contact\">ask for a quote</a>.</p>",
+   "keywords_extra": [
+    "60v lithium battery cut off voltage",
+    "60v lithium battery full charge voltage",
+    "60v lithium battery charging voltage",
+    "60v lithium battery low voltage",
+    "60v lithium battery max voltage",
+    "60v lithium battery minimum voltage",
+    "60v lithium battery percentage",
+    "60v lithium ion battery voltage chart"
+   ]
+  },
+  {
+   "keyword": "60v 30ah lithium battery price",
+   "language": "en",
+   "category": "Buying guides",
+   "cover": "/uploads/products/60v-electric-bike-battery.webp",
+   "slug": "60v-30ah-lithium-battery-price-range-km",
+   "title": "60V 30Ah lithium battery: price, range in km and charging time",
+   "seo_title": "60V 30Ah Lithium Battery: Price, Range & Charging | Litpax",
+   "seo_desc": "60V 30Ah lithium battery for electric scooters: typical price in India, how many km it runs, energy in kWh, charging time and weight. Plus 40Ah and 45Ah.",
+   "excerpt": "The 60V 30Ah pack is the most common scooter battery in India. Here is what it costs, how far it goes and how long it takes to charge.",
+   "body_html": "<p>60V 30Ah is one of the most searched scooter batteries in India. Here are the numbers owners ask about most.</p>\n<h2>Key numbers</h2>\n<table><thead><tr><th>Item</th><th>60V 30Ah</th><th>60V 40Ah</th><th>60V 45Ah</th></tr></thead><tbody><tr><td>Energy</td><td>about 1.8 kWh</td><td>about 2.4 kWh</td><td>about 2.7 kWh</td></tr><tr><td>Rough range</td><td>50 – 70 km</td><td>65 – 90 km</td><td>75 – 100 km</td></tr><tr><td>Charge time, 5A charger</td><td>about 6 – 7 hours</td><td>about 8 – 9 hours</td><td>about 9 – 10 hours</td></tr><tr><td>Charge time, 8A charger</td><td>about 4 hours</td><td>about 5 – 5.5 hours</td><td>about 6 hours</td></tr></tbody></table>\n<p>Range assumes about 25–35 Wh per km. Heavier riders, high speed and slopes reduce it.</p>\n<h2>Price</h2>\n<p>60V 30Ah lithium packs typically list between about <strong>₹15,000 and ₹35,000</strong> in India (December 2026). The spread comes from cell quality, BMS, build and warranty.</p>\n<p><em>Price ranges are typical listings seen in India in December 2026, including different brands, cells and warranties. They are a guide, not a quote, and change with cell prices. For today's Litpax price, <a href=\"/contact\">send an enquiry</a> or call the number at the top of this page.</em></p>\n<h2>NMC or LiFePO₄ at 60V?</h2>\n<ul>\n<li><strong>NMC (16S):</strong> compact and light; Litpax's 60V scooter pack is NMC 18650, 16S, rated 800–1,200 cycles.</li>\n<li><strong>LiFePO₄ (about 19S–20S):</strong> heavier and bigger for the same energy, more cycles.</li>\n</ul>\n<p>Most scooter battery boxes are designed around compact NMC packs.</p>\n<h2>Voltage chart</h2>\n<p>A 16S NMC 60V pack reads about 67.2V full and about 48V at cut-off. See the <a href=\"/blog/60v-lithium-battery-voltage-chart\">60V voltage chart</a>.</p>\n<h2>FAQ</h2><h3>How many km does a 60V 30Ah battery run?</h3><p>Typically about 50–70 km per charge on a city scooter.</p><h3>What is the price of a 60V 30Ah lithium battery?</h3><p>About ₹15,000–₹35,000 in India as of December 2026, depending on quality and warranty.</p><h3>How long does a 60V 30Ah battery take to charge?</h3><p>About 6–7 hours from empty with a 5A charger, or about 4 hours with an 8A charger.</p>\n<p>Replacing a scooter battery? See the <a href=\"/products/e-mobility\">Litpax 48V, 60V and 74V packs</a> or <a href=\"/contact\">ask for a quote</a>.</p>",
+   "keywords_extra": [
+    "60v 30ah lithium battery kitna km chalta hai",
+    "60v 30ah lithium battery range",
+    "60v 30ah lithium battery mileage",
+    "60v 40ah lithium battery km range",
+    "60v 45ah lithium battery range",
+    "60v 30ah lithium battery charging time",
+    "60v 30ah lithium battery in kwh",
+    "60v 20ah lithium battery price"
+   ]
+  },
+  {
+   "keyword": "lithium battery price for scooty",
+   "language": "en",
+   "category": "Buying guides",
+   "cover": "/uploads/products/60v-electric-bike-battery.webp",
+   "slug": "electric-scooter-lithium-battery-price-india",
+   "title": "Electric scooter lithium battery price in India: 48V, 60V and 72V",
+   "seo_title": "Electric Scooter Battery Price: 48V, 60V, 72V | Litpax",
+   "seo_desc": "What does an electric scooter lithium battery cost in India? Typical prices for 48V, 60V and 72V packs, what changes the price and how to compare quotes.",
+   "excerpt": "Typical market prices for 48V, 60V and 72V scooter batteries in India, and the cells, BMS and warranty differences behind them.",
+   "body_html": "<p>Replacing an electric scooter battery is often the biggest repair bill an owner faces. Prices vary a lot, because \"60V 30Ah\" can mean very different cells, BMS and warranty.</p>\n<h2>Typical market prices</h2>\n<table><thead><tr><th>Pack</th><th>Typical price range (Dec 2026)</th></tr></thead><tbody><tr><td>48V 24–30Ah lithium</td><td>about ₹18,000 – ₹27,000</td></tr><tr><td>60V 30Ah lithium</td><td>about ₹15,000 – ₹35,000</td></tr><tr><td>60V 40Ah lithium</td><td>higher than 30Ah, roughly in proportion to Ah</td></tr><tr><td>72V 40–45Ah lithium</td><td>around ₹55,000 – ₹60,000</td></tr></tbody></table>\n<p><em>Price ranges are typical listings seen in India in December 2026, including different brands, cells and warranties. They are a guide, not a quote, and change with cell prices. For today's Litpax price, <a href=\"/contact\">send an enquiry</a> or call the number at the top of this page.</em></p>\n<h2>Why two \"60V 30Ah\" packs cost differently</h2>\n<ul>\n<li><strong>Cells:</strong> new branded cells cost more than unbranded or reused ones.</li>\n<li><strong>Chemistry:</strong> NMC is lighter; LiFePO₄ packs are heavier but rated for more cycles.</li>\n<li><strong>BMS quality:</strong> current rating, balancing and temperature protection.</li>\n<li><strong>Build:</strong> welding, case, insulation and connector.</li>\n<li><strong>Warranty:</strong> 12 months versus 36 months is a big difference in risk.</li>\n<li><strong>Charger:</strong> included or not.</li>\n</ul>\n<h2>How to compare quotes</h2>\n<ol>\n<li>Convert to energy: volts × Ah (60V 30Ah = 1.8 kWh).</li>\n<li>Divide price by kWh to compare value.</li>\n<li>Ask cell type, cycle rating and warranty in writing.</li>\n<li>Check the pack fits your battery box and connector.</li>\n</ol>\n<p>For help choosing, read <a href=\"/blog/lithium-battery-for-scooty-guide\">lithium battery for scooty</a>. For 60V specifically, see <a href=\"/blog/60v-30ah-lithium-battery-price-range-km\">60V 30Ah battery price and range</a>.</p>\n<h2>FAQ</h2><h3>What is the price of a 60V lithium battery for electric scooter?</h3><p>A 60V 30Ah pack typically lists between about ₹15,000 and ₹35,000 in India (December 2026), depending on cells, BMS and warranty.</p><h3>Why are some scooter batteries very cheap?</h3><p>Usually because of lower-grade or reused cells, a basic BMS or a short warranty.</p><h3>Does Litpax sell scooter batteries directly?</h3><p>Yes, through dealers and directly. Send an enquiry with your scooter model and voltage.</p>\n<p>Replacing a scooter battery? See the <a href=\"/products/e-mobility\">Litpax 48V, 60V and 74V packs</a> or <a href=\"/contact\">ask for a quote</a>.</p>",
+   "keywords_extra": [
+    "lithium battery price scooty ke liye",
+    "lithium battery scooty price",
+    "electric scooter battery price",
+    "electric scooter battery price india",
+    "lithium battery price for electric scooter",
+    "60v lithium battery price",
+    "lithium battery price ev scooty",
+    "scooty battery lithium price",
+    "lithium battery for scooty price"
+   ]
+  },
+  {
+   "keyword": "लिथियम और लेड एसिड बैटरी में अंतर",
+   "language": "hi",
+   "category": "हिंदी गाइड",
+   "cover": "/uploads/products/cat-inv.webp",
+   "slug": "lithium-aur-lead-acid-battery-mein-antar",
+   "title": "लिथियम और लेड-एसिड बैटरी में अंतर: कौन सी बेहतर है?",
+   "seo_title": "लिथियम और लेड एसिड बैटरी में अंतर | Litpax",
+   "seo_desc": "लिथियम और लेड-एसिड बैटरी में क्या अंतर है? वज़न, लाइफ, चार्जिंग, रखरखाव, दाम और इन्वर्टर, ई-रिक्शा, स्कूटी के लिए कौन सी बेहतर, आसान भाषा में।",
+   "excerpt": "लिथियम और लेड-एसिड बैटरी की आसान तुलना, और इन्वर्टर, ई-रिक्शा व स्कूटी के लिए कौन सी सही है।",
+   "body_html": "<p>लेड-एसिड बैटरी पुरानी और सस्ती तकनीक है। लिथियम बैटरी नई है, महंगी है, पर लंबी चलती है। दोनों में मुख्य अंतर नीचे हैं।</p>\n<h2>तुलना</h2>\n<table><thead><tr><th></th><th>लेड-एसिड</th><th>लिथियम (LiFePO₄)</th></tr></thead><tbody><tr><td>इस्तेमाल लायक ऊर्जा</td><td>लगभग 50%</td><td>80 – 95%</td></tr><tr><td>वज़न</td><td>बहुत भारी</td><td>बहुत हल्की</td></tr><tr><td>लाइफ</td><td>कुछ सौ साइकिल</td><td>हज़ारों साइकिल</td></tr><tr><td>चार्जिंग</td><td>धीमी</td><td>तेज़</td></tr><tr><td>रखरखाव</td><td>पानी डालना, टर्मिनल साफ करना</td><td>कोई नहीं</td></tr><tr><td>खरीद का दाम</td><td>कम</td><td>ज़्यादा</td></tr><tr><td>साल भर का खर्च</td><td>अक्सर ज़्यादा</td><td>अक्सर कम</td></tr></tbody></table>\n<h2>कहां कौन सी बेहतर</h2>\n<ul>\n<li><strong>इन्वर्टर:</strong> बार-बार बिजली जाती हो या सोलर हो तो लिथियम।</li>\n<li><strong>ई-रिक्शा:</strong> रोज़ चलाने के लिए लिथियम, हल्की और लंबी चलने वाली।</li>\n<li><strong>स्कूटी:</strong> लिथियम से रेंज और पिकअप बेहतर।</li>\n<li>कम इस्तेमाल और कम बजट हो तो लेड-एसिड।</li>\n</ul>\n<h2>लेड-एसिड से लिथियम पर कैसे बदलें</h2>\n<ol><li>उसी वोल्टेज की लिथियम बैटरी लें।</li><li>लिथियम चार्जर लगाएं।</li><li>इन्वर्टर की सेटिंग लिथियम के लिए ठीक करवाएं।</li></ol>\n<p>अंग्रेज़ी में विस्तार से: <a href=\"/blog/difference-between-lithium-ion-and-lead-acid-battery\">difference between lithium-ion and lead-acid</a>।</p>\n<h2>FAQ</h2><h3>लिथियम और लेड-एसिड में कौन सी बेहतर है?</h3><p>रोज़ इस्तेमाल के लिए लिथियम; कभी-कभार इस्तेमाल और कम बजट में लेड-एसिड।</p><h3>क्या लिथियम बैटरी में एसिड होता है?</h3><p>नहीं, लिथियम बैटरी में लेड-एसिड जैसा एसिड नहीं होता।</p><h3>क्या लेड-एसिड की जगह लिथियम लग सकती है?</h3><p>हां, उसी वोल्टेज और लिथियम चार्जर के साथ।</p>\n<p>Browse the <a href=\"/catalogue\">full Litpax catalogue</a> or <a href=\"/contact\">tell us what you need to power</a>.</p>",
+   "keywords_extra": [
+    "lithium battery or lead acid battery mein antar",
+    "lithium battery aur lead acid battery mein kya antar hai",
+    "lithium battery aur normal battery mein kya antar hai",
+    "lithium battery aur lead battery mein kya antar hai",
+    "lithium battery vs lead acid battery in hindi",
+    "lithium battery vs lead acid battery which is better in hindi",
+    "does lithium battery have acid",
+    "lithium acid battery"
+   ]
+  },
+  {
+   "keyword": "e rickshaw battery shop near me",
+   "language": "en",
+   "category": "Buying guides",
+   "cover": "/uploads/products/cat-3w.webp",
+   "slug": "e-rickshaw-lithium-battery-dealers-near-me",
+   "title": "Finding an e-rickshaw lithium battery dealer near you: what to ask",
+   "seo_title": "E-Rickshaw Lithium Battery Dealers Near Me | Litpax",
+   "seo_desc": "Looking for an e-rickshaw lithium battery shop near you? How to check a dealer, what to ask before buying, and how to reach Litpax dealers across India.",
+   "excerpt": "A good local dealer fits the battery properly and helps with service. Here is how to find one and what to check before you buy.",
+   "body_html": "<p>Searching \"e-rickshaw battery shop near me\" gives many results. A good dealer does more than sell: they check your controller, fit the pack safely, set up the charger and help when you need service.</p>\n<h2>What a good dealer does</h2>\n<ul>\n<li>Asks your vehicle model, controller voltage and daily kilometres.</li>\n<li>Shows the battery's chemistry, cycle rating and warranty in writing.</li>\n<li>Supplies a matched lithium charger and explains charging.</li>\n<li>Secures the pack and checks the meter after fitting.</li>\n<li>Knows how to raise a warranty claim with the maker.</li>\n</ul>\n<h2>Questions to ask</h2>\n<table><thead><tr><th>Question</th><th>Why</th></tr></thead><tbody><tr><td>Is this LiFePO₄?</td><td>Best for daily commercial use</td></tr><tr><td>51.2V or 60V for my rickshaw?</td><td>Must match the controller</td></tr><tr><td>Is the charger included?</td><td>Lead-acid chargers are not suitable</td></tr><tr><td>Who handles warranty?</td><td>You want a clear, quick process</td></tr><tr><td>Do you keep spares?</td><td>Less downtime if something fails</td></tr></tbody></table>\n<h2>Buying a Litpax battery near you</h2>\n<p>Litpax supplies e-rickshaw batteries through dealers and brand partners across 28 states. Check the <a href=\"/dealers\">dealers page</a>, or <a href=\"/contact\">send an enquiry</a> with your city and we will connect you to the nearest dealer or supply directly.</p>\n<h2>Are you a shop owner?</h2>\n<p>If you sell e-rickshaw parts or batteries, you can <a href=\"/dealers\">apply to become a Litpax dealer</a> for dealer pricing and factory warranty support.</p>\n<h2>FAQ</h2><h3>Where can I buy an e-rickshaw lithium battery near me?</h3><p>Ask local e-rickshaw dealers for LiFePO₄ packs, or contact Litpax with your city to find the nearest dealer.</p><h3>Should I buy from a dealer or directly?</h3><p>A local dealer makes fitting and service easier. Litpax supports both.</p><h3>What documents should I get?</h3><p>An invoice, a warranty card and a note of the serial number.</p>\n<p>Want to sell Litpax batteries? <a href=\"/dealers\">Apply to become a dealer</a>.</p>",
+   "keywords_extra": [
+    "e rickshaw lithium battery dealers near me",
+    "e rickshaw battery dealer haryana",
+    "lithium battery shop near me",
+    "e rickshaw battery shop near me"
+   ]
+  },
+  {
+   "keyword": "tubular vs lithium inverter battery",
+   "language": "en",
+   "category": "Comparisons",
+   "cover": "/uploads/products/12-8v-12v-inverter-battery.webp",
+   "slug": "tubular-vs-lithium-inverter-battery",
+   "title": "Tubular vs lithium inverter battery: which should you buy?",
+   "seo_title": "Tubular vs Lithium Inverter Battery: Which to Buy? | Litpax",
+   "seo_desc": "Tubular or lithium battery for your home inverter? Compare price, backup, life, maintenance, weight and cost per year to decide which suits your home.",
+   "excerpt": "Tubular lead-acid is cheaper to buy; lithium is cheaper to own. Here is a clear comparison for home inverters.",
+   "body_html": "<p>Most Indian homes have used tubular lead-acid inverter batteries for years. Lithium (LiFePO₄) is now a common upgrade. The right choice depends on how often you lose power and how long you plan to keep the battery.</p>\n<h2>Comparison (12V, 150Ah class)</h2>\n<table><thead><tr><th></th><th>Tubular lead-acid</th><th>Lithium LiFePO₄</th></tr></thead><tbody><tr><td>Typical price (Dec 2026)</td><td>₹14,000 – ₹20,000</td><td>₹25,000 – ₹45,000</td></tr><tr><td>Usable energy</td><td>about 50% of rating</td><td>80 – 95%</td></tr><tr><td>Maintenance</td><td>distilled water top-ups</td><td>none</td></tr><tr><td>Weight</td><td>about 50 – 60 kg</td><td>about 15 – 20 kg</td></tr><tr><td>Charging after a cut</td><td>slow</td><td>fast</td></tr><tr><td>Life</td><td>a few years</td><td>3,000 cycles (Litpax 12.8V)</td></tr><tr><td>Space and fumes</td><td>needs ventilation</td><td>compact, sealed</td></tr></tbody></table>\n<p><em>Price ranges are typical listings seen in India in December 2026, including different brands, cells and warranties. They are a guide, not a quote, and change with cell prices. For today's Litpax price, <a href=\"/contact\">send an enquiry</a> or call the number at the top of this page.</em></p>\n<h2>When lithium is the better buy</h2>\n<ul>\n<li>Frequent or long power cuts.</li>\n<li>Solar systems that cycle the battery every day.</li>\n<li>Flats where weight, space and maintenance matter.</li>\n<li>You plan to keep the battery for many years.</li>\n</ul>\n<h2>When tubular can still make sense</h2>\n<ul><li>Rare, short power cuts.</li><li>A tight upfront budget.</li><li>An old inverter that cannot be set for lithium.</li></ul>\n<h2>Switching over</h2>\n<p>Check your inverter's voltage and whether it has a lithium setting. See <a href=\"/blog/lithium-battery-with-normal-inverter\">using lithium with a normal inverter</a> and the <a href=\"/blog/lithium-battery-for-inverter-buying-guide\">buying guide</a>.</p>\n<h2>FAQ</h2><h3>Which is better for inverter, tubular or lithium?</h3><p>Lithium for frequent cuts, solar and long-term value; tubular for rare cuts and the lowest upfront cost.</p><h3>How long does a lithium inverter battery last?</h3><p>Litpax 12.8V LiFePO₄ is rated for 3,000 cycles, many years of normal home use.</p><h3>Is lithium inverter battery safe at home?</h3><p>Yes, LiFePO₄ with a proper BMS is a stable chemistry and is sealed, with no acid or fumes.</p>\n<p>Looking for a home or solar battery? See the <a href=\"/catalogue#cat-inv\">Litpax 12.8V, 25.6V and 51.2V LiFePO₄ batteries</a> or <a href=\"/contact\">ask for a quote</a>.</p>",
+   "keywords_extra": [
+    "lithium inverter battery vs tubular battery",
+    "lithium battery vs tubular battery",
+    "lithium battery for inverter vs normal battery",
+    "lithium battery inverter vs lead acid battery inverter",
+    "lead acid battery vs lithium ion battery for home inverter",
+    "lithium ion vs lead acid battery for inverter",
+    "lithium battery vs lead acid battery which is better for inverter"
+   ]
+  },
+  {
+   "keyword": "lithium battery 200ah price",
+   "language": "en",
+   "category": "Buying guides",
+   "cover": "/uploads/products/25-6v-24v-inverter-battery.webp",
+   "slug": "lithium-battery-200ah-price-india",
+   "title": "Lithium battery 200Ah price in India: 12.8V vs 25.6V and what you get",
+   "seo_title": "Lithium Battery 200Ah Price in India (12.8V, 25.6V) | Litpax",
+   "seo_desc": "What does a 200Ah lithium battery cost in India? Typical prices for 12.8V and 25.6V 200Ah LiFePO4, energy in kWh, backup time and how it compares with tubular.",
+   "excerpt": "200Ah lithium batteries cost very different amounts depending on voltage. Here is what each holds, what it runs and typical prices.",
+   "body_html": "<p>\"200Ah\" alone does not tell you how much energy a battery holds. A <strong>12.8V 200Ah</strong> battery stores about 2.56 kWh; a <strong>25.6V 200Ah</strong> battery stores about 5.12 kWh, twice as much. That is why their prices differ so much.</p>\n<h2>Typical prices</h2>\n<table><thead><tr><th>Battery</th><th>Energy</th><th>Typical price range (Dec 2026)</th><th>Fits</th></tr></thead><tbody><tr><td>12.8V 200Ah LiFePO₄</td><td>2.56 kWh</td><td>₹35,000 – ₹85,000</td><td>12V inverters (one battery)</td></tr><tr><td>25.6V 200Ah LiFePO₄</td><td>5.12 kWh</td><td>₹45,000 – ₹62,000 and up</td><td>24V inverters (replaces two 12V batteries)</td></tr><tr><td>12V 200Ah tubular (for comparison)</td><td>2.4 kWh, about half usable</td><td>₹18,000 – ₹26,000</td><td>12V inverters</td></tr></tbody></table>\n<p><em>Price ranges are typical listings seen in India in December 2026, including different brands, cells and warranties. They are a guide, not a quote, and change with cell prices. For today's Litpax price, <a href=\"/contact\">send an enquiry</a> or call the number at the top of this page.</em></p>\n<h2>What a 200Ah lithium battery runs</h2>\n<p>Backup hours ≈ battery Wh × 0.8 ÷ load in watts (allowing for usable depth and inverter losses).</p>\n<table><thead><tr><th>Load</th><th>12.8V 200Ah</th><th>25.6V 200Ah</th></tr></thead><tbody><tr><td>300 W (fans, lights, TV)</td><td>about 6.8 h</td><td>about 13.6 h</td></tr><tr><td>500 W</td><td>about 4.1 h</td><td>about 8.2 h</td></tr><tr><td>800 W</td><td>about 2.6 h</td><td>about 5.1 h</td></tr></tbody></table>\n<h2>12.8V or 25.6V?</h2>\n<ul>\n<li>Choose <a href=\"/products/inverter-battery-12-8v\">12.8V</a> if your inverter uses one 12V battery.</li>\n<li>Choose <a href=\"/products/inverter-battery-25-6v\">25.6V</a> if your inverter uses two 12V batteries (a 24V system). Litpax 25.6V comes in 100, 150, 200 and 300Ah, with 95% usable depth.</li>\n</ul>\n<h2>Is lithium worth it over tubular?</h2>\n<p>A tubular battery costs less upfront but should only be used to about half its capacity and needs water top-ups. A LiFePO₄ battery uses far more of its capacity, needs no maintenance, charges faster and is rated for thousands of cycles (3,000 for Litpax 12.8V). See <a href=\"/blog/tubular-vs-lithium-inverter-battery\">tubular vs lithium</a>.</p>\n<h2>FAQ</h2><h3>What is the price of a 200Ah lithium battery?</h3><p>A 12.8V 200Ah LiFePO₄ battery typically lists around ₹35,000–₹85,000, and a 25.6V 200Ah around ₹45,000–₹62,000 and up (December 2026).</p><h3>How long will a 200Ah lithium battery last on a 500W load?</h3><p>About 4 hours at 12.8V and about 8 hours at 25.6V.</p><h3>Can a 200Ah lithium battery replace two 150Ah tubular batteries?</h3><p>A 25.6V lithium battery replaces two 12V batteries in a 24V inverter; size it by the backup you need.</p>\n<p>Looking for a home or solar battery? See the <a href=\"/catalogue#cat-inv\">Litpax 12.8V, 25.6V and 51.2V LiFePO₄ batteries</a> or <a href=\"/contact\">ask for a quote</a>.</p>",
+   "keywords_extra": [
+    "lithium battery price 200ah",
+    "lithium battery 200ah",
+    "lithium battery for inverter 200ah price",
+    "lithium ion battery for inverter 200ah",
+    "200ah lithium battery",
+    "lithium battery for home inverter 200ah",
+    "lithium battery for home 200ah",
+    "12v lithium battery 200ah",
+    "lifepo4 battery 12v 200ah"
+   ]
+  },
+  {
+   "keyword": "lithium battery price",
+   "language": "en",
+   "category": "Buying guides",
+   "cover": "/uploads/products/cat-3w.webp",
+   "slug": "lithium-battery-price-in-india",
+   "title": "Lithium battery price in India (December 2026): every common type in one table",
+   "seo_title": "Lithium Battery Price in India 2026: All Types | Litpax",
+   "seo_desc": "Lithium battery price in India by type: inverter, solar, e-rickshaw, electric scooter and portable power. Typical ranges, price per kWh and what changes the cost.",
+   "excerpt": "Typical market prices for every common lithium battery in India, from 12.8V inverter batteries to e-rickshaw and scooter packs.",
+   "body_html": "<p>\"Lithium battery price\" depends completely on the type and size. The fairest way to compare is <strong>price per kWh</strong> of stored energy (kWh = volts × Ah ÷ 1000).</p>\n<h2>Typical prices by type</h2>\n<table><thead><tr><th>Battery</th><th>Energy</th><th>Typical price range (Dec 2026)</th></tr></thead><tbody><tr><td>12.8V 100Ah inverter (LiFePO₄)</td><td>1.28 kWh</td><td>₹15,000 – ₹28,000</td></tr><tr><td>12.8V 150Ah inverter</td><td>1.92 kWh</td><td>₹25,000 – ₹45,000</td></tr><tr><td>12.8V 200Ah inverter</td><td>2.56 kWh</td><td>₹35,000 – ₹85,000</td></tr><tr><td>25.6V 100Ah inverter</td><td>2.56 kWh</td><td>₹28,000 – ₹55,000</td></tr><tr><td>25.6V 200Ah inverter</td><td>5.12 kWh</td><td>₹45,000 – ₹62,000 and up</td></tr><tr><td>51.2V 100Ah solar</td><td>5.12 kWh</td><td>₹40,000 – ₹1,10,000</td></tr><tr><td>51.2V 105Ah e-rickshaw</td><td>5.37 kWh</td><td>₹50,000 – ₹70,000</td></tr><tr><td>51.2V 150Ah e-rickshaw</td><td>7.68 kWh</td><td>₹65,000 – ₹1,00,000</td></tr><tr><td>48V 24–30Ah scooter</td><td>1.2 – 1.4 kWh</td><td>₹18,000 – ₹27,000</td></tr><tr><td>60V 30Ah scooter</td><td>1.8 kWh</td><td>₹15,000 – ₹35,000</td></tr><tr><td>72V 40–45Ah scooter</td><td>about 3 kWh</td><td>₹55,000 – ₹60,000</td></tr></tbody></table>\n<p><em>Price ranges are typical listings seen in India in December 2026, including different brands, cells and warranties. They are a guide, not a quote, and change with cell prices. For today's Litpax price, <a href=\"/contact\">send an enquiry</a> or call the number at the top of this page.</em></p>\n<h2>What makes one battery cost more</h2>\n<ul><li>New, graded cells versus mixed or reused cells.</li><li>Chemistry: LiFePO₄ or NMC.</li><li>BMS features: smart monitoring, current rating, balancing.</li><li>Case: IP rating, metal or plastic, display.</li><li>Warranty length and service network.</li><li>Charger included or not.</li></ul>\n<h2>Price vs cost</h2>\n<p>A cheaper battery that lasts half as long costs more per year. Compare cycle life and warranty along with price.</p>\n<h2>Detailed guides</h2>\n<ul>\n<li><a href=\"/blog/e-rickshaw-battery-price-105ah-150ah-200ah\">E-rickshaw battery price by Ah</a></li>\n<li><a href=\"/blog/electric-scooter-lithium-battery-price-india\">Electric scooter battery price</a></li>\n<li><a href=\"/blog/lithium-battery-200ah-price-india\">200Ah lithium battery price</a></li>\n<li><a href=\"/blog/12v-100ah-lithium-battery-price-guide\">12V 100Ah lithium battery price</a></li>\n</ul>\n<h2>FAQ</h2><h3>What is the price of a lithium battery in India?</h3><p>It ranges from about ₹15,000 for a 12.8V 100Ah inverter battery to over ₹1,00,000 for large solar or e-rickshaw batteries (December 2026).</p><h3>Why are lithium batteries expensive?</h3><p>They use more costly cells and electronics, but last many more cycles than lead-acid, so cost per year is often lower.</p><h3>How do I compare two lithium batteries?</h3><p>Compare price per kWh, cycle life, BMS features and warranty.</p>\n<p>Browse the <a href=\"/catalogue\">full Litpax catalogue</a> or <a href=\"/contact\">tell us what you need to power</a>.</p>",
+   "keywords_extra": [
+    "lithium battery price",
+    "lithium battery price in india",
+    "lithium ion battery price",
+    "lithium battery rate",
+    "lithium battery price in india 2026",
+    "lifepo4 battery price",
+    "lifepo4 battery price in india",
+    "lithium battery price list"
+   ]
+  },
+  {
+   "keyword": "लिथियम बैटरी कितने की आती है",
+   "language": "hi",
+   "category": "हिंदी गाइड",
+   "cover": "/uploads/products/cat-3w.webp",
+   "slug": "lithium-battery-kitne-ki-aati-hai",
+   "title": "लिथियम बैटरी कितने की आती है? इन्वर्टर, ई-रिक्शा और स्कूटी के दाम",
+   "seo_title": "लिथियम बैटरी कितने की आती है? 2026 दाम | Litpax",
+   "seo_desc": "लिथियम बैटरी कितने की आती है: इन्वर्टर, सोलर, ई-रिक्शा और स्कूटी बैटरी के दिसंबर 2026 के आम दाम, एक टेबल में, और दाम क्यों बदलते हैं।",
+   "excerpt": "इन्वर्टर, सोलर, ई-रिक्शा और स्कूटी की लिथियम बैटरी के आम दाम एक जगह।",
+   "body_html": "<p>लिथियम बैटरी का दाम उसके प्रकार और साइज पर निर्भर करता है। नीचे भारत में दिसंबर 2026 के आम बाज़ार दाम हैं।</p>\n<h2>आम दाम</h2>\n<table><thead><tr><th>बैटरी</th><th>आम दाम</th></tr></thead><tbody><tr><td>इन्वर्टर 12.8V 100Ah</td><td>₹15,000 – ₹28,000</td></tr><tr><td>इन्वर्टर 12.8V 200Ah</td><td>₹35,000 – ₹85,000</td></tr><tr><td>इन्वर्टर 25.6V 100Ah</td><td>₹28,000 – ₹55,000</td></tr><tr><td>सोलर 51.2V 100Ah</td><td>₹40,000 – ₹1,10,000</td></tr><tr><td>ई-रिक्शा 51.2V 105Ah</td><td>₹50,000 – ₹70,000</td></tr><tr><td>ई-रिक्शा 51.2V 150Ah</td><td>₹65,000 – ₹1,00,000</td></tr><tr><td>स्कूटी 48V 24–30Ah</td><td>₹18,000 – ₹27,000</td></tr><tr><td>स्कूटी 60V 30Ah</td><td>₹15,000 – ₹35,000</td></tr></tbody></table>\n<p><em>ये बाज़ार के आम दाम हैं, Litpax का रेट नहीं। आज का दाम जानने के लिए <a href=\"/contact\">पूछताछ भेजें</a>।</em></p>\n<h2>दाम अलग क्यों होते हैं?</h2>\n<ul><li>सेल की क्वालिटी (नए या पुराने सेल)</li><li>केमिस्ट्री: LiFePO₄ या NMC</li><li>BMS और ऐप</li><li>वारंटी</li><li>चार्जर शामिल है या नहीं</li></ul>\n<h2>सस्ती बैटरी से बचें</h2>\n<p>बाज़ार से बहुत कम दाम वाली बैटरी में अक्सर कमज़ोर सेल और छोटी वारंटी होती है। साल भर का खर्च देखें, सिर्फ खरीद का दाम नहीं।</p>\n<h2>FAQ</h2><h3>लिथियम बैटरी कितने की आती है?</h3><p>इन्वर्टर की 12.8V 100Ah बैटरी लगभग ₹15,000–₹28,000 और ई-रिक्शा की 51.2V 105Ah लगभग ₹50,000–₹70,000 (दिसंबर 2026)।</p><h3>सबसे सस्ती लिथियम बैटरी कौन सी है?</h3><p>छोटी 12.8V बैटरी सबसे कम दाम की होती है, पर अपने काम के हिसाब से साइज चुनें।</p><h3>क्या लिथियम बैटरी पैसे वसूल है?</h3><p>ज़्यादा साइकिल और कम रखरखाव के कारण लंबे समय में अक्सर सस्ती पड़ती है।</p>\n<p>Litpax का <a href=\"/catalogue\">पूरा कैटलॉग</a> देखें।</p>",
+   "keywords_extra": [
+    "lithium battery kitne ki aati hai",
+    "लिथियम बैटरी कितने की आती है",
+    "lithium battery kitne ka aata hai",
+    "lithium battery kitne mein aati hai",
+    "लिथियम बैटरी प्राइस",
+    "लिथियम बैटरी"
+   ]
+  },
+  {
+   "keyword": "e rickshaw battery in summer heat",
+   "language": "en",
+   "category": "Guides",
+   "cover": "/uploads/products/51-2v-e-rickshaw-battery.webp",
+   "slug": "e-rickshaw-battery-summer-monsoon-care",
+   "title": "E-rickshaw battery care in summer and monsoon",
+   "seo_title": "E-Rickshaw Battery Care in Summer & Monsoon | Litpax",
+   "seo_desc": "How to protect an e-rickshaw lithium battery in Indian summer heat and monsoon rain: parking, charging, water, cables and the signs that need a service check.",
+   "excerpt": "Heat and rain are the two biggest stresses for e-rickshaw batteries in India. Simple habits keep a lithium battery healthy through both.",
+   "body_html": "<p>Indian summers and monsoons are hard on batteries. Lithium iron phosphate handles heat better than many chemistries, but a few habits make a real difference to how long it lasts.</p>\n<h2>Summer: keep it cool</h2>\n<ul>\n<li>Park in shade whenever you can, especially at midday.</li>\n<li>After a long hot run, let the battery cool before charging.</li>\n<li>Charge in a ventilated place, not a closed tin shed in the sun.</li>\n<li>Do not cover the battery box with plastic or sacks that trap heat.</li>\n<li>If the BMS cuts power on a very hot day, stop, let it cool and call service if it repeats.</li>\n</ul>\n<h2>Monsoon: keep water out</h2>\n<ul>\n<li>Litpax e-rickshaw packs have an <strong>IP65</strong> case against dust and water jets, but do not drive through deep standing water.</li>\n<li>Check the battery box drain holes so water does not collect.</li>\n<li>Keep the charger and its socket dry; never charge in the rain.</li>\n<li>Look for corrosion on terminals and connectors after heavy rain.</li>\n</ul>\n<h2>Every week, all year</h2>\n<table><thead><tr><th>Check</th><th>What to look for</th></tr></thead><tbody><tr><td>Cables and connectors</td><td>Loose, burnt or green-corroded terminals</td></tr><tr><td>Battery case</td><td>Cracks, swelling or a new smell</td></tr><tr><td>Mounting</td><td>Pack should not slide or rattle</td></tr><tr><td>Range</td><td>A sudden drop is worth a call to service</td></tr></tbody></table>\n<h2>When to call service</h2>\n<p>Call the <a href=\"/service\">Litpax helpline</a> straight away if the battery is swollen, very hot, smells of burning or leaks. Stop using it and keep people away.</p>\n<h2>FAQ</h2><h3>Does heat damage e-rickshaw batteries?</h3><p>High heat speeds up ageing. Parking in shade and cooling before charging help a lot.</p><h3>Can I wash my e-rickshaw with the lithium battery inside?</h3><p>An IP65 pack resists water jets, but avoid pointing a pressure washer at the connectors and never submerge it.</p><h3>What should I do if the battery gets very hot?</h3><p>Stop, switch off, let it cool, and call service if it happens again.</p>\n<p>Already own a Litpax battery? Our <a href=\"/service\">service team</a> handles warranty claims and checks on the phone, 24×7.</p>",
+   "keywords_extra": [
+    "e rickshaw battery in summer",
+    "how to increase e rickshaw battery life"
+   ]
+  }
+ ]
+}

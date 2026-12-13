@@ -1,0 +1,206 @@
+{
+ "pack": "2026-c05",
+ "created": "2026-12-14",
+ "articles": [
+  {
+   "keyword": "lithium battery solar charger",
+   "language": "en",
+   "category": "Guides",
+   "cover": "/uploads/products/cat-inv.webp",
+   "slug": "charging-lithium-battery-from-solar-panel",
+   "title": "Charging a lithium battery from solar panels: controller and settings",
+   "seo_title": "Charging Lithium Battery from Solar Panel | Litpax",
+   "seo_desc": "How to charge a LiFePO4 battery from solar panels: PWM vs MPPT controllers, lithium settings, panel size for 12V, 24V and 48V batteries and common mistakes.",
+   "excerpt": "Solar can charge a lithium battery well if the controller and settings are right. Here is what to set and how big the panels should be.",
+   "body_html": "<p>A solar panel cannot be connected straight to a battery. It needs a <strong>charge controller</strong> (or a hybrid inverter with one built in) set for lithium.</p>\n<h2>PWM or MPPT?</h2>\n<table><thead><tr><th></th><th>PWM</th><th>MPPT</th></tr></thead><tbody><tr><td>Cost</td><td>lower</td><td>higher</td></tr><tr><td>Efficiency</td><td>lower; panel voltage must be close to battery</td><td>higher, especially in heat and with higher-voltage panels</td></tr><tr><td>Best for</td><td>very small 12V systems</td><td>most home systems</td></tr></tbody></table>\n<h2>Lithium settings</h2>\n<table><thead><tr><th>Battery</th><th>Absorption</th><th>Float</th><th>Equalise</th></tr></thead><tbody><tr><td>12.8V LiFePO₄</td><td>14.2 – 14.6V</td><td>13.4 – 13.6V</td><td>off</td></tr><tr><td>25.6V LiFePO₄</td><td>28.4 – 29.2V</td><td>26.8 – 27.2V</td><td>off</td></tr><tr><td>51.2V LiFePO₄</td><td>56.8 – 57.6V</td><td>53.6 – 54.4V</td><td>off</td></tr></tbody></table>\n<p>Choose the controller's \"LiFePO₄\" or \"User\" profile. Temperature compensation, used for lead-acid, should be off unless the battery maker says otherwise.</p>\n<h2>Panel size</h2>\n<p>Rough guide: panel watts ≈ battery Wh ÷ 4 to fill it in a sunny day from about empty. A 12.8V 100Ah battery (1,280 Wh) pairs with around 300–400 W of panels; a 51.2V 100Ah (5.1 kWh) with about 1.3–1.6 kW.</p>\n<h2>Common mistakes</h2>\n<ul><li>Leaving a lead-acid profile on.</li><li>Undersized cables from controller to battery.</li><li>No fuse between controller and battery.</li><li>Panels shaded part of the day.</li></ul>\n<h2>FAQ</h2><h3>Can I charge a lithium battery with a solar panel?</h3><p>Yes, through a charge controller or hybrid inverter set for LiFePO₄.</p><h3>Is MPPT necessary for lithium?</h3><p>Not strictly, but MPPT is more efficient and suits most home systems.</p><h3>How many panels for a 100Ah lithium battery?</h3><p>About 300–400 W of panels for a 12.8V 100Ah battery.</p>\n<p>Looking for a home or solar battery? See the <a href=\"/catalogue#cat-inv\">Litpax 12.8V, 25.6V and 51.2V LiFePO₄ batteries</a> or <a href=\"/contact\">ask for a quote</a>.</p>",
+   "keywords_extra": [
+    "lithium battery for solar panel",
+    "48v lithium battery solar charger",
+    "lifepo4 battery charger",
+    "solar battery charger controller",
+    "solar battery charger",
+    "lithium battery solar charger"
+   ]
+  },
+  {
+   "keyword": "lithium battery dealership cost",
+   "language": "en",
+   "category": "Business",
+   "cover": "/uploads/products/cat-3w.webp",
+   "slug": "lithium-battery-dealership-cost-how-to-apply",
+   "title": "Lithium battery dealership: cost, margins and how to apply",
+   "seo_title": "Lithium Battery Dealership: Cost & How to Apply | Litpax",
+   "seo_desc": "What does a lithium battery dealership cost in India? Investment areas, space, stock, skills, how dealers earn, and how to apply to become a Litpax dealer.",
+   "excerpt": "Thinking of a lithium battery dealership? What you need to invest in, how dealers earn, and how to apply.",
+   "body_html": "<p>Demand for lithium batteries is growing in e-rickshaws, electric scooters, home inverters and solar. A dealership lets an existing battery, auto-parts or electrical shop add a fast-growing product line.</p>\n<h2>What you need</h2>\n<table><thead><tr><th>Item</th><th>What it involves</th></tr></thead><tbody><tr><td>Shop or counter space</td><td>enough to display and store packs safely</td></tr><tr><td>Opening stock</td><td>a few fast-moving models for your area</td></tr><tr><td>Basic tools</td><td>multimeter, battery tester, insulated tools</td></tr><tr><td>Skills</td><td>fitting, charger set-up, simple diagnosis (training helps)</td></tr><tr><td>Working capital</td><td>for stock and customer credit</td></tr></tbody></table>\n<p>The actual investment depends on the brand, your city and the stock you choose. Litpax shares dealer pricing and stock suggestions when you apply.</p>\n<h2>How dealers earn</h2>\n<ul><li>Margin on battery sales.</li><li>Fitting and charger sales.</li><li>Service visits and replacements.</li><li>Fleet customers: e-rickshaw owners and delivery companies who buy repeatedly.</li></ul>\n<h2>What Litpax offers dealers</h2>\n<ul>\n<li>Dealer pricing with clear price lists.</li>\n<li>Factory warranty support from our Sirsa plant.</li>\n<li>Shop boards, brochures and an online catalogue you can share.</li>\n<li>Fast dispatch of common e-rickshaw and inverter packs.</li>\n<li>A range across <a href=\"/products/3-wheeler\">e-rickshaw</a>, <a href=\"/products/e-mobility\">scooter</a>, <a href=\"/catalogue#cat-inv\">inverter and solar</a> batteries.</li>\n</ul>\n<h2>How to apply</h2>\n<ol><li>Fill in the form on the <a href=\"/dealers\">dealers page</a>: firm, city, state and the categories you want.</li><li>Our sales team calls you to discuss your area and stock.</li><li>Start with a starter stock and training.</li></ol>\n<h2>FAQ</h2><h3>How much does a lithium battery dealership cost?</h3><p>It depends on brand, city and opening stock. Apply and Litpax will share dealer pricing and a suggested starter stock.</p><h3>Do I need technical knowledge?</h3><p>Basic electrical knowledge helps; product and fitting training is part of onboarding.</p><h3>How do I become a Litpax dealer?</h3><p>Apply on the dealers page; our sales team will call you.</p>\n<p>Want to sell Litpax batteries? <a href=\"/dealers\">Apply to become a dealer</a>.</p>",
+   "keywords_extra": [
+    "lithium battery dealership cost",
+    "lithium battery dealership kaise le",
+    "lithium battery dealership",
+    "lithium e rickshaw battery dealership",
+    "lithium battery dealers",
+    "lithium battery distributor"
+   ]
+  },
+  {
+   "keyword": "48v lithium battery full charge voltage",
+   "language": "en",
+   "category": "Guides",
+   "cover": "/uploads/products/48v-electric-bike-battery.webp",
+   "slug": "48v-lithium-battery-voltage-chart",
+   "title": "48V scooter lithium battery voltage chart: full charge, nominal and cut-off",
+   "seo_title": "48V Lithium Battery Voltage Chart (Scooter) | Litpax",
+   "seo_desc": "48V electric scooter lithium battery voltage chart: full charge 54.6V, nominal, cut-off and approximate percentage. For 13S NMC packs, with charging tips.",
+   "excerpt": "Full charge, nominal and cut-off voltage for a 48V electric scooter lithium battery, with an approximate charge-percentage table.",
+   "body_html": "<p>A 48V electric scooter battery is not exactly 48V all the time. Its voltage rises when charged and falls as you ride. Knowing the numbers helps you read your meter and spot a problem.</p>\n<h2>48V NMC scooter battery (13S)</h2>\n<p>The Litpax <a href=\"/products/electric-bike-battery-48v\">48V Electric Bike Battery</a> uses 13 NMC cells in series (13S). Each cell is about 4.2V full, 3.7V nominal and 3.0V empty.</p>\n<table><thead><tr><th>State</th><th>Per cell</th><th>48V pack (13S)</th></tr></thead><tbody><tr><td>Full charge</td><td>4.20V</td><td>54.6V</td></tr><tr><td>Nominal</td><td>3.70V</td><td>about 48.1V</td></tr><tr><td>Low</td><td>3.40V</td><td>about 44.2V</td></tr><tr><td>BMS cut-off (typical)</td><td>3.00V</td><td>about 39V</td></tr></tbody></table>\n<h2>Approximate charge percentage (at rest)</h2>\n<table><thead><tr><th>Charge</th><th>48V pack voltage (approx.)</th></tr></thead><tbody><tr><td>100%</td><td>54.6V</td></tr><tr><td>80%</td><td>about 52.0V</td></tr><tr><td>60%</td><td>about 50.0V</td></tr><tr><td>40%</td><td>about 48.4V</td></tr><tr><td>20%</td><td>about 46.8V</td></tr><tr><td>0%</td><td>about 42V and below</td></tr></tbody></table>\n<p>Read voltage after the scooter has rested for 30 minutes. While riding, voltage dips under load.</p>\n<h2>Charging voltage and charger</h2>\n<ul>\n<li>Use a 48V lithium charger rated 54.6V for a 13S NMC pack.</li>\n<li>A LiFePO₄ \"48V\" pack (15S or 16S) needs a different charger; check the label.</li>\n<li>Never use a lead-acid charger on a lithium pack.</li>\n</ul>\n<h2>When the numbers look wrong</h2>\n<ul>\n<li>Full charge below about 53V may mean a weak cell group or a charger problem.</li>\n<li>Voltage dropping fast under light load can mean ageing cells.</li>\n<li>Call <a href=\"/service\">Litpax service</a> with the readings for help.</li>\n</ul>\n<h2>FAQ</h2><h3>What is the full charge voltage of a 48V lithium battery?</h3><p>For a 13S NMC scooter pack it is 54.6V.</p><h3>What is the cut-off voltage of a 48V lithium battery?</h3><p>Typically around 39V for a 13S NMC pack, set by the BMS.</p><h3>Is 52V okay for a 48V battery?</h3><p>At rest, about 52V is roughly 80% charged for a 13S NMC pack.</p>\n<p>Replacing a scooter battery? See the <a href=\"/products/e-mobility\">Litpax 48V, 60V and 74V packs</a> or <a href=\"/contact\">ask for a quote</a>.</p>",
+   "keywords_extra": [
+    "48v lithium battery cut off voltage",
+    "48v lithium battery voltage chart",
+    "48v lithium battery charging voltage",
+    "48v lithium battery voltage range",
+    "48v lithium battery voltage to percentage",
+    "48v lithium ion battery voltage chart",
+    "48v lithium battery soc chart"
+   ]
+  },
+  {
+   "keyword": "lithium battery for ups",
+   "language": "en",
+   "category": "Guides",
+   "cover": "/uploads/products/12-8v-12v-inverter-battery.webp",
+   "slug": "lithium-battery-for-ups-computer",
+   "title": "Lithium battery for UPS: computers, routers, CCTV and small offices",
+   "seo_title": "Lithium Battery for UPS, Computer & CCTV | Litpax",
+   "seo_desc": "Using a lithium battery for a UPS: which voltage, how long it runs a computer, router or CCTV, and the benefits over sealed lead-acid UPS batteries.",
+   "excerpt": "Small UPS systems for computers, routers and CCTV can use lithium too. Here is what to check and how long it runs.",
+   "body_html": "<p>Offices, shops and home workers use UPS systems to keep computers, Wi-Fi and CCTV running. Lithium batteries can replace sealed lead-acid (SMF) batteries in many UPS setups.</p>\n<h2>Typical UPS loads</h2>\n<table><thead><tr><th>Device</th><th>Typical draw</th></tr></thead><tbody><tr><td>Wi-Fi router + ONT</td><td>10 – 25 W</td></tr><tr><td>Desktop PC + monitor</td><td>100 – 250 W</td></tr><tr><td>Laptop</td><td>45 – 90 W</td></tr><tr><td>4-camera CCTV with DVR</td><td>30 – 60 W</td></tr><tr><td>Billing PC + printer (idle)</td><td>80 – 150 W</td></tr></tbody></table>\n<h2>How long a 12.8V lithium battery runs them</h2>\n<table><thead><tr><th>Load</th><th>12.8V 50Ah</th><th>12.8V 100Ah</th></tr></thead><tbody><tr><td>25 W (router)</td><td>about 20 h</td><td>about 40 h</td></tr><tr><td>60 W (CCTV)</td><td>about 8.5 h</td><td>about 17 h</td></tr><tr><td>200 W (PC)</td><td>about 2.5 h</td><td>about 5 h</td></tr></tbody></table>\n<h2>Benefits over SMF batteries</h2>\n<ul><li>Many more cycles, so fewer replacements.</li><li>Lighter and smaller.</li><li>Holds charge well in storage (about 1% per month self-discharge on Litpax LiFePO₄).</li></ul>\n<h2>What to check</h2>\n<ul>\n<li>Your UPS's battery voltage (12V, 24V or more).</li>\n<li>Whether the UPS charger suits LiFePO₄.</li>\n<li>Small UPS units with built-in batteries usually need a matched replacement; larger external-battery UPS units are easier.</li>\n</ul>\n<p>For bigger office backup, see the <a href=\"/catalogue#cat-inv\">Litpax inverter batteries</a> or ask about a <a href=\"/products/custom\">custom pack</a>.</p>\n<h2>FAQ</h2><h3>Can I use a lithium battery in a UPS?</h3><p>Often yes, for UPS systems with external batteries and suitable charging. Small built-in UPS batteries need a matched replacement.</p><h3>How long will a 100Ah lithium battery run a router?</h3><p>A 12.8V 100Ah battery can run a 25 W router and ONT for around 40 hours.</p><h3>Is lithium better than SMF for UPS?</h3><p>It lasts more cycles and weighs less, but costs more upfront.</p>\n<p>Looking for a home or solar battery? See the <a href=\"/catalogue#cat-inv\">Litpax 12.8V, 25.6V and 51.2V LiFePO₄ batteries</a> or <a href=\"/contact\">ask for a quote</a>.</p>",
+   "keywords_extra": [
+    "lithium battery for ups",
+    "lithium battery for ups price",
+    "lithium battery for computer ups",
+    "lithium battery for pc ups",
+    "lithium battery for cctv camera",
+    "lithium battery for wifi router",
+    "12v lithium battery for ups",
+    "lithium battery for home ups"
+   ]
+  },
+  {
+   "keyword": "स्कूटी की लिथियम बैटरी",
+   "language": "hi",
+   "category": "हिंदी गाइड",
+   "cover": "/uploads/products/60v-electric-bike-battery.webp",
+   "slug": "scooty-lithium-battery-kitne-ki-aati-hai",
+   "title": "स्कूटी की लिथियम बैटरी कितने की आती है? 48V, 60V और 72V के दाम",
+   "seo_title": "स्कूटी लिथियम बैटरी कीमत: 48V, 60V, 72V | Litpax",
+   "seo_desc": "इलेक्ट्रिक स्कूटी की लिथियम बैटरी कितने की आती है? 48V, 60V और 72V के आम दाम, कितने किलोमीटर चलती है और खरीदने से पहले क्या देखें।",
+   "excerpt": "इलेक्ट्रिक स्कूटी की लिथियम बैटरी के आम दाम, रेंज और सही बैटरी चुनने के आसान तरीके।",
+   "body_html": "<p>इलेक्ट्रिक स्कूटी की बैटरी बदलनी हो तो सबसे पहला सवाल: <strong>कितने की आएगी?</strong> नीचे दिसंबर 2026 के आम बाज़ार दाम हैं।</p>\n<h2>आम दाम</h2>\n<table><thead><tr><th>बैटरी</th><th>आम दाम (दिसंबर 2026)</th><th>अंदाज़न रेंज</th></tr></thead><tbody><tr><td>48V 24–30Ah लिथियम</td><td>लगभग ₹18,000 – ₹27,000</td><td>35 – 55 किमी</td></tr><tr><td>60V 30Ah लिथियम</td><td>लगभग ₹15,000 – ₹35,000</td><td>50 – 70 किमी</td></tr><tr><td>72V 40–45Ah लिथियम</td><td>लगभग ₹55,000 – ₹60,000</td><td>80 – 110 किमी</td></tr></tbody></table>\n<p><em>ये बाज़ार के आम दाम हैं, Litpax का रेट नहीं। आज का दाम जानने के लिए <a href=\"/contact\">पूछताछ भेजें</a>।</em></p>\n<h2>सही बैटरी कैसे चुनें</h2>\n<ul>\n<li><strong>वोल्टेज मिलाएं:</strong> पुरानी बैटरी या कंट्रोलर पर लिखा वोल्टेज (48V, 60V या 72V) ही लें।</li>\n<li><strong>Ah चुनें:</strong> ज़्यादा Ah = ज़्यादा किलोमीटर।</li>\n<li><strong>साइज़:</strong> बैटरी बॉक्स में फिट होनी चाहिए।</li>\n<li><strong>चार्जर:</strong> लिथियम चार्जर ही इस्तेमाल करें।</li>\n<li><strong>वारंटी:</strong> Litpax स्कूटर बैटरी पर मॉडल के हिसाब से 12–36 महीने।</li>\n</ul>\n<h2>दाम अलग-अलग क्यों?</h2>\n<p>सेल की क्वालिटी, BMS, बनावट और वारंटी से दाम बदलता है। बहुत सस्ती बैटरी में अक्सर पुराने या कमज़ोर सेल होते हैं।</p>\n<h2>FAQ</h2><h3>60 वोल्ट लिथियम बैटरी कितने की आती है?</h3><p>60V 30Ah स्कूटर बैटरी आमतौर पर ₹15,000 से ₹35,000 के बीच मिलती है (दिसंबर 2026)।</p><h3>48 वोल्ट लिथियम बैटरी की कीमत क्या है?</h3><p>48V 24–30Ah बैटरी आमतौर पर ₹18,000 से ₹27,000 के बीच होती है।</p><h3>क्या लेड-एसिड स्कूटी में लिथियम लग सकती है?</h3><p>हां, उसी वोल्टेज की लिथियम बैटरी और लिथियम चार्जर के साथ।</p>\n<p>Litpax की <a href=\"/products/e-mobility\">48V, 60V और 74V स्कूटर बैटरी</a> देखें।</p>",
+   "keywords_extra": [
+    "लिथियम बैटरी 72 वोल्ट की कीमत",
+    "लिथियम बैटरी 48 वोल्ट की कीमत",
+    "लिथियम बैटरी 60 वोल्ट की कीमत",
+    "60 v lithium battery ki kimat",
+    "60 v lithium battery ka price",
+    "60 volt lithium battery scooty price",
+    "इलेक्ट्रिक बाइक बैटरी प्राइस",
+    "इलेक्ट्रिक बाइक बैटरी की कीमत"
+   ]
+  },
+  {
+   "keyword": "e rickshaw battery warranty",
+   "language": "en",
+   "category": "Guides",
+   "cover": "/uploads/products/51-2v-e-rickshaw-battery.webp",
+   "slug": "e-rickshaw-battery-warranty-what-is-covered",
+   "title": "E-rickshaw battery warranty: what is covered and how to claim",
+   "seo_title": "E-Rickshaw Battery Warranty: Cover & Claims | Litpax",
+   "seo_desc": "What an e-rickshaw battery warranty covers, what voids it, how lithium and lead-acid warranties compare, and the documents you need to claim quickly.",
+   "excerpt": "A battery warranty is only useful if you know what it covers and how to claim. Here is what to check before buying and what to keep ready.",
+   "body_html": "<p>An e-rickshaw battery is a big purchase, so the warranty matters as much as the price. Lithium batteries usually carry longer warranties than lead-acid, but the details differ between sellers.</p>\n<h2>What to check before you buy</h2>\n<table><thead><tr><th>Check</th><th>Why it matters</th></tr></thead><tbody><tr><td>Length in months</td><td>Litpax 51.2V e-rickshaw batteries: 36 months</td></tr><tr><td>What is covered</td><td>Defects and loss of capacity beyond a stated level</td></tr><tr><td>Replacement or repair</td><td>Whether a faulty pack is repaired, replaced or pro-rated</td></tr><tr><td>Where you claim</td><td>Dealer, factory helpline or both</td></tr><tr><td>What voids it</td><td>Opening the pack, wrong charger, water damage, overloading</td></tr></tbody></table>\n<h2>Common reasons claims are refused</h2>\n<ul>\n<li>The pack was opened or the BMS was bypassed.</li>\n<li>A lead-acid or wrong-voltage charger was used.</li>\n<li>Physical damage, accident or water entry beyond the pack's rating.</li>\n<li>The serial number label is missing or damaged.</li>\n</ul>\n<h2>How to claim with Litpax</h2>\n<ol>\n<li>Call the 24×7 helpline or WhatsApp the service number shown on the <a href=\"/service\">service page</a>.</li>\n<li>Share the serial number, invoice or purchase date, dealer name and a photo or video of the problem.</li>\n<li>Our technician checks the problem with you on the phone, using app readings on compatible packs.</li>\n<li>If covered, we arrange repair or replacement through your dealer or our Sirsa service centre.</li>\n</ol>\n<h2>Keep these safe</h2>\n<ul><li>The invoice and warranty card</li><li>A photo of the serial number label</li><li>The charger that came with the battery</li></ul>\n<h2>FAQ</h2><h3>How many years warranty does an e-rickshaw lithium battery have?</h3><p>It varies by brand. Litpax 51.2V e-rickshaw batteries carry a 36-month warranty.</p><h3>Does using a different charger void the warranty?</h3><p>Using the wrong type or voltage of charger is a common reason claims are refused. Use the matched lithium charger.</p><h3>Can I claim directly with the company?</h3><p>With Litpax, yes: call the helpline even if you bought from a dealer.</p>\n<p>Already own a Litpax battery? Our <a href=\"/service\">service team</a> handles warranty claims and checks on the phone, 24×7.</p>",
+   "keywords_extra": [
+    "e rickshaw lithium battery warranty",
+    "electric scooter battery warranty",
+    "lithium battery warranty",
+    "48v lithium battery warranty"
+   ]
+  },
+  {
+   "keyword": "portable power station price in india",
+   "language": "en",
+   "category": "Buying guides",
+   "cover": "/uploads/products/portable-inverter-1000w.webp",
+   "slug": "portable-power-station-price-india",
+   "title": "Portable power station price in India: what you get at each budget",
+   "seo_title": "Portable Power Station Price in India by Budget | Litpax",
+   "seo_desc": "Portable power station price in India: what small, mid and large units can run, how to compare Wh and output watts, and the questions to ask before buying.",
+   "excerpt": "Portable power stations range from small power banks to 2 kWh units. Here is what each size runs and how to compare value.",
+   "body_html": "<p>A portable power station is a battery, inverter and sockets in one box. Prices follow two numbers: <strong>battery size (Wh)</strong> and <strong>output (W)</strong>.</p>\n<h2>What each size runs</h2>\n<table><thead><tr><th>Size</th><th>Typical output</th><th>Runs</th></tr></thead><tbody><tr><td>about 300 Wh</td><td>100 – 300 W</td><td>laptop, phones, router, small fan, CPAP</td></tr><tr><td>about 500 – 1,000 Wh</td><td>300 – 800 W</td><td>add a TV, more lights, small appliances</td></tr><tr><td>about 2,000 Wh</td><td>1,000 W</td><td>fans, lights, TV, Wi-Fi for hours; short use of bigger appliances</td></tr></tbody></table>\n<h2>Compare value</h2>\n<ul><li><strong>Price per Wh:</strong> divide price by battery Wh.</li><li><strong>Output:</strong> must exceed the total of what you switch on together.</li><li><strong>Chemistry:</strong> LiFePO₄ units usually last more cycles.</li><li><strong>Charging:</strong> wall, solar or both.</li><li><strong>Warranty and service.</strong></li></ul>\n<h2>Litpax portable options</h2>\n<ul>\n<li><a href=\"/products/portable-inverter-1000w\">Portable Inverter 1000W</a>: 2 kWh built-in battery, AC and USB outputs, solar and wall charging, metal case.</li>\n<li><a href=\"/products/portable\">311Wh Portable Power Bank</a>: 150 W AC output, 60-month warranty, for laptops, cameras, CPAP and travel.</li>\n</ul>\n<p>For runtime examples, read <a href=\"/blog/portable-power-station-india-size-guide\">portable power station size guide</a>. For today's price, <a href=\"/contact\">send an enquiry</a>.</p>\n<h2>FAQ</h2><h3>What is the price of a portable power station in India?</h3><p>It depends mainly on battery Wh and output watts; compare price per Wh and check output covers your devices.</p><h3>Can a portable power station run a fridge?</h3><p>A 1,000 W unit with a large battery can run a typical fridge for some hours; check the fridge’s starting power.</p><h3>Can I charge it with solar?</h3><p>Many can, including the Litpax Portable Inverter 1000W.</p>\n<p>See the <a href=\"/products/portable\">Litpax portable power range</a> or <a href=\"/contact\">ask us what size you need</a>.</p>",
+   "keywords_extra": [
+    "portable power station price in india",
+    "portable power station under 10 000",
+    "portable power station 1000w",
+    "portable power station for home",
+    "portable power station with solar panel",
+    "portable lithium battery",
+    "portable inverter 1000w",
+    "1000w portable inverter"
+   ]
+  },
+  {
+   "keyword": "lithium battery not charging",
+   "language": "en",
+   "category": "Guides",
+   "cover": "/uploads/products/12-8v-12v-inverter-battery.webp",
+   "slug": "lithium-battery-not-charging-causes-fixes",
+   "title": "Lithium battery not charging? Causes and safe fixes (inverter, e-rickshaw)",
+   "seo_title": "Lithium Battery Not Charging? Causes & Fixes | Litpax",
+   "seo_desc": "Inverter or e-rickshaw lithium battery not charging? Common causes like charger faults, wrong settings, BMS protection and heat, safe checks and when to call service.",
+   "excerpt": "When a lithium battery will not charge, the cause is usually outside the cells. Here are the safe checks to try first.",
+   "body_html": "<p>A lithium battery that will not charge is usually being protected by its BMS, or the charger or settings are wrong. Here is how to narrow it down safely. Never open the battery.</p>\n<h2>Common causes</h2>\n<table><thead><tr><th>Cause</th><th>Signs</th><th>What to do</th></tr></thead><tbody><tr><td>Charger fault</td><td>no charger light, or it stays in one state</td><td>try another socket; check fuse and cable</td></tr><tr><td>Wrong charge settings (inverter)</td><td>charges to a low level, or stops early</td><td>set lithium mode or correct voltages</td></tr><tr><td>BMS protection after deep discharge</td><td>battery shows 0V or no response</td><td>leave charger connected; call service if no change</td></tr><tr><td>Too hot or too cold</td><td>charges after cooling or warming</td><td>charge between about 5°C and 45°C</td></tr><tr><td>Loose or corroded connection</td><td>sparks, heat at terminals</td><td>tighten or clean with power off</td></tr><tr><td>Fuse or breaker tripped</td><td>no current at all</td><td>check and replace with the right rating</td></tr></tbody></table>\n<h2>Inverter-specific checks</h2>\n<ul><li>Is the inverter set to lithium, or are its voltages suitable? See <a href=\"/blog/lithium-battery-with-normal-inverter\">lithium with a normal inverter</a>.</li><li>Is equalisation off?</li><li>Is mains power reaching the inverter?</li></ul>\n<h2>E-rickshaw and scooter checks</h2>\n<ul><li>Is it the lithium charger for this pack's voltage?</li><li>Check the charge port pins.</li><li>Let a hot battery cool after a run.</li></ul>\n<h2>Stop and call service if</h2>\n<p>The battery is swollen, very hot, smells, makes noise or was submerged. Litpax owners can call the 24×7 <a href=\"/service\">service helpline</a>.</p>\n<h2>FAQ</h2><h3>Why is my lithium battery not charging?</h3><p>Most often the BMS has gone into protection, the charger or settings are wrong, or a connection or fuse has failed.</p><h3>How do I wake a lithium battery from BMS protection?</h3><p>Connect the correct charger and leave it for some time; if it does not respond, call service.</p><h3>Can a dead lithium battery be revived?</h3><p>Sometimes, if only the BMS has locked out; a deeply over-discharged pack may need professional checks.</p>\n<p>Already own a Litpax battery? Our <a href=\"/service\">service team</a> handles warranty claims and checks on the phone, 24×7.</p>",
+   "keywords_extra": [
+    "lithium battery not charging",
+    "lithium battery kaise theek karen",
+    "48v lithium battery won’t charge",
+    "60v lithium battery repair",
+    "lithium battery repair",
+    "lithium battery repair centre near me",
+    "battery charging",
+    "charge time"
+   ]
+  },
+  {
+   "keyword": "ई रिक्शा बैटरी कितने किलोमीटर चलती है",
+   "language": "hi",
+   "category": "हिंदी गाइड",
+   "cover": "/uploads/products/51-2v-e-rickshaw-battery.webp",
+   "slug": "e-rickshaw-battery-kitne-km-chalti-hai",
+   "title": "ई-रिक्शा बैटरी एक चार्ज में कितने किलोमीटर चलती है?",
+   "seo_title": "ई-रिक्शा बैटरी कितने km चलती है? 105Ah, 150Ah | Litpax",
+   "seo_desc": "ई-रिक्शा की लिथियम बैटरी एक चार्ज में कितने किलोमीटर चलती है? 105Ah और 150Ah का अंदाज़ा, रेंज कम होने के कारण और बैटरी की उम्र कैसे बढ़ाएं।",
+   "excerpt": "105Ah और 150Ah लिथियम ई-रिक्शा बैटरी एक चार्ज में लगभग कितना चलती है और रेंज किन बातों से घटती है।",
+   "body_html": "<p>ई-रिक्शा चालकों का सबसे आम सवाल: <strong>एक बार चार्ज करने पर बैटरी कितने किलोमीटर चलेगी?</strong> जवाब बैटरी की ऊर्जा (kWh), सवारी, सड़क और चलाने के तरीके पर निर्भर करता है।</p>\n<h2>अंदाज़न रेंज</h2>\n<table><thead><tr><th>बैटरी</th><th>ऊर्जा</th><th>एक चार्ज में अंदाज़न</th></tr></thead><tbody><tr><td>51.2V 105Ah लिथियम</td><td>5.37 kWh</td><td>लगभग 80 – 105 किमी</td></tr><tr><td>51.2V 150Ah लिथियम</td><td>7.68 kWh</td><td>लगभग 115 – 150 किमी</td></tr><tr><td>60V 105Ah लिथियम</td><td>लगभग 6.4 kWh</td><td>लगभग 95 – 125 किमी</td></tr></tbody></table>\n<p>यह अंदाज़ा लगभग 45–60 Wh प्रति किमी खर्च मानकर है। असली रेंज अलग हो सकती है।</p>\n<h2>रेंज कम क्यों होती है?</h2>\n<ul>\n<li>चार सवारी या भारी सामान</li>\n<li>चढ़ाई और खराब सड़क</li>\n<li>टायरों में कम हवा</li>\n<li>बार-बार तेज़ झटके से चलाना</li>\n<li>पुराना या ठीक से मैच न हुआ कंट्रोलर</li>\n<li>बहुत ज़्यादा गर्मी</li>\n</ul>\n<h2>बैटरी कितने साल चलती है?</h2>\n<p>Litpax ई-रिक्शा बैटरी 80% डिस्चार्ज पर 4,000 से ज़्यादा साइकिल के लिए रेटेड है। रोज़ एक बार चार्ज करने पर यह कई साल चल सकती है, अगर सही चार्जर और देखभाल हो। ज़्यादा जानकारी: <a href=\"/blog/e-rickshaw-lithium-battery-life\">ई-रिक्शा बैटरी लाइफ</a>।</p>\n<h2>रेंज बढ़ाने के आसान तरीके</h2>\n<ul><li>टायर प्रेशर हर हफ्ते जांचें</li><li>धीरे-धीरे स्पीड बढ़ाएं</li><li>छांव में खड़ा करें</li><li>सिर्फ लिथियम चार्जर इस्तेमाल करें</li></ul>\n<h2>FAQ</h2><h3>105Ah बैटरी कितने किलोमीटर चलती है?</h3><p>51.2V 105Ah लिथियम बैटरी आमतौर पर एक चार्ज में लगभग 80–105 किमी चलती है।</p><h3>150Ah बैटरी कितने किलोमीटर चलती है?</h3><p>51.2V 150Ah लिथियम बैटरी लगभग 115–150 किमी चल सकती है।</p><h3>रेंज अचानक कम हो जाए तो क्या करें?</h3><p>टायर और कनेक्शन जांचें, फिर Litpax सर्विस हेल्पलाइन पर कॉल करें।</p>\n<p>Litpax की <a href=\"/products/3-wheeler\">ई-रिक्शा बैटरी</a> देखें या <a href=\"/service\">सर्विस टीम</a> से बात करें।</p>",
+   "keywords_extra": [
+    "e rickshaw battery kitni hoti hai",
+    "ई रिक्शा बैटरी कितने दिन चलती है",
+    "lithium battery kitne kilometre chalti hai"
+   ]
+  },
+  {
+   "keyword": "e rickshaw battery weight",
+   "language": "en",
+   "category": "Guides",
+   "cover": "/uploads/products/51-2v-e-rickshaw-battery.webp",
+   "slug": "e-rickshaw-battery-weight-lithium-vs-lead-acid",
+   "title": "E-rickshaw battery weight: lithium vs lead-acid and why it matters",
+   "seo_title": "E-Rickshaw Battery Weight in kg: Lithium vs Lead | Litpax",
+   "seo_desc": "How much does an e-rickshaw battery weigh? Compare lithium and lead-acid weight in kg, and see how a lighter battery helps range, tyres and payload.",
+   "excerpt": "A lithium e-rickshaw battery weighs far less than a lead-acid set. Here is roughly how much each weighs and what that changes on the road.",
+   "body_html": "<p>Weight is one of the biggest differences between lithium and lead-acid e-rickshaw batteries. A lighter battery means the motor moves less dead weight every kilometre, which helps range, tyres and suspension.</p>\n<h2>Typical weights</h2>\n<table><thead><tr><th>Battery</th><th>Typical weight</th><th>Notes</th></tr></thead><tbody><tr><td>Lead-acid set, 4 × 12V (120–150Ah)</td><td>about 120 – 160 kg in total</td><td>Four separate batteries, heavy to lift</td></tr><tr><td>51.2V 105Ah LiFePO₄ pack</td><td>roughly 40 – 50 kg</td><td>One pack, often listed around 45 kg</td></tr><tr><td>51.2V 150Ah LiFePO₄ pack</td><td>roughly 55 – 70 kg</td><td>More cells, still far lighter than lead-acid</td></tr></tbody></table>\n<p>Exact weight depends on the case, cell type and BMS. Ask for the weight of the exact model you are buying.</p>\n<h2>Why lighter is better</h2>\n<ul>\n<li><strong>More range:</strong> carrying 80–100 kg less means less energy per km.</li>\n<li><strong>More payload:</strong> the weight you save can be passengers or goods, within the vehicle's legal limit.</li>\n<li><strong>Less wear:</strong> tyres, brakes, bearings and suspension last longer.</li>\n<li><strong>Easier service:</strong> one compact pack is easier to remove and check than four heavy batteries.</li>\n</ul>\n<h2>Weight per kWh</h2>\n<p>The fairest comparison is kg per kWh of <em>usable</em> energy. Lead-acid should only be discharged to about half, so its usable energy is low for its weight. LiFePO₄ can use 80–90% daily, so it gives several times more usable energy per kilogram.</p>\n<h2>Fitting a lithium pack in an old e-rickshaw</h2>\n<p>Most e-rickshaws can take a lithium pack in the same battery box. Check the space, secure the pack so it cannot slide, and use a lithium charger. A 51.2V lithium pack replaces a 48V lead-acid set in most vehicles; a 60V pack needs a 60V controller. See <a href=\"/blog/51-2v-or-60v-which-e-rickshaw-battery\">51.2V or 60V: which to choose</a>.</p>\n<h2>FAQ</h2><h3>How heavy is an e-rickshaw lithium battery?</h3><p>A 51.2V 105Ah LiFePO₄ pack usually weighs roughly 40–50 kg, compared with about 120–160 kg for a set of four lead-acid batteries.</p><h3>Does battery weight affect e-rickshaw mileage?</h3><p>Yes. Less weight means less energy per kilometre, so a lighter lithium pack helps range.</p><h3>Can I put a lithium battery in the same box?</h3><p>Usually yes, if it fits and is secured firmly. Always use a charger made for lithium batteries.</p>\n<p>Need a 51.2V or 60V e-rickshaw battery? See the <a href=\"/products/3-wheeler\">Litpax e-rickshaw range</a> or <a href=\"/contact\">ask for a quote</a>.</p>",
+   "keywords_extra": [
+    "e rickshaw battery weight in kg",
+    "48v lithium battery weight"
+   ]
+  }
+ ]
+}

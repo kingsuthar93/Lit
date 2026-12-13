@@ -30,25 +30,30 @@ function ai_clean_links(string $html, array $allowed): string
     }, $html);
 }
 
-/** The next free publish time: one article a day on writing days, at most N a week. */
+/** The next free publish time: up to N a day on writing days (spread through the day), at most M a week. */
 function pack_next_slot(): string
 {
     $days = array_filter(array_map('intval', explode(',', setting('ai_days', '1,2,3,4,5,6')))) ?: [1, 2, 3, 4, 5, 6];
     $hour = max(0, min(23, (int) setting('ai_hour', '10')));
     $per = max(1, (int) setting('ai_per_week', '6'));
-    $taken = [];
+    $perDay = max(1, min(6, (int) setting('ai_per_day', '1')));
+    $count = [];
     foreach (rows("SELECT published_at FROM posts WHERE source = 'pack' AND published_at IS NOT NULL AND published_at >= ?", [date('Y-m-d 00:00:00', strtotime('monday this week'))]) as $r) {
-        $taken[substr((string) $r['published_at'], 0, 10)] = true;
+        $d = substr((string) $r['published_at'], 0, 10);
+        $count[$d] = ($count[$d] ?? 0) + 1;
     }
     $t = strtotime(date('Y-m-d') . sprintf(' %02d:00:00', $hour));
     if ($t <= time()) $t = strtotime('+1 day', $t);
     for ($i = 0; $i < 400; $i++, $t = strtotime('+1 day', $t)) {
         $d = date('Y-m-d', $t);
-        if (!in_array((int) date('N', $t), $days, true) || isset($taken[$d])) continue;
+        $n = $count[$d] ?? 0;
+        if (!in_array((int) date('N', $t), $days, true) || $n >= $perDay) continue;
         $monday = date('Y-m-d', strtotime('monday this week', $t));
-        $inWeek = count(array_filter(array_keys($taken), fn($x) => $x >= $monday && $x <= date('Y-m-d', strtotime($monday . ' +6 days'))));
+        $sunday = date('Y-m-d', strtotime($monday . ' +6 days'));
+        $inWeek = 0;
+        foreach ($count as $x => $c) if ($x >= $monday && $x <= $sunday) $inWeek += $c;
         if ($inWeek >= $per) continue;
-        return date('Y-m-d H:i:s', $t);
+        return date('Y-m-d H:i:s', $t + $n * 4 * 3600);
     }
     return date('Y-m-d H:i:s', strtotime('+1 day'));
 }

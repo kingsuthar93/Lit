@@ -1,0 +1,201 @@
+{
+ "pack": "2026-c07",
+ "created": "2026-12-14",
+ "articles": [
+  {
+   "keyword": "lithium battery life cycle",
+   "language": "en",
+   "category": "Guides",
+   "cover": "/uploads/products/cat-inv.webp",
+   "slug": "lithium-battery-cycle-life-explained",
+   "title": "Lithium battery cycle life explained: cycles, DOD and real years",
+   "seo_title": "Lithium Battery Cycle Life & DOD Explained | Litpax",
+   "seo_desc": "What do 3,000 or 4,000 cycles mean? Lithium battery cycle life and depth of discharge explained, with examples for inverters, e-rickshaws and scooters.",
+   "excerpt": "Cycle ratings decide how long a lithium battery lasts. Here is how to read them and what affects them.",
+   "body_html": "<p>Battery makers rate life in <strong>cycles</strong>. One cycle is using and recharging 100% of the capacity, whether in one go or in parts (two 50% uses = one cycle).</p>\n<h2>Depth of discharge (DOD)</h2>\n<p>DOD is how much of the battery you use before recharging. A rating like \"more than 4,000 cycles at 80% DOD\" (Litpax e-rickshaw batteries) means the battery can be used to 80% and recharged over 4,000 times before falling to its end-of-life capacity.</p>\n<h2>Typical ratings</h2>\n<table><thead><tr><th>Battery</th><th>Rated cycles</th></tr></thead><tbody><tr><td>Litpax 51.2V / 60V e-rickshaw (LiFePO₄)</td><td>more than 4,000 at 80% DOD</td></tr><tr><td>Litpax 12.8V inverter (LiFePO₄)</td><td>3,000</td></tr><tr><td>Litpax scooter packs (NMC)</td><td>800 – 1,200</td></tr><tr><td>Typical tubular lead-acid</td><td>far fewer when deeply cycled</td></tr></tbody></table>\n<h2>Cycles to years</h2>\n<p>Years ≈ rated cycles ÷ cycles you use per year. A 4,000-cycle e-rickshaw battery charged once a day: about 4,000 ÷ 330 ≈ 12 years of cycling, though calendar ageing and heat mean you should plan on fewer.</p>\n<h2>What \"end of life\" means</h2>\n<p>At end of rated life the battery still works but holds less, usually about 70–80% of its original capacity.</p>\n<h2>What lowers cycle life</h2>\n<ul><li>High heat.</li><li>Regular 100% DOD.</li><li>Charging or discharging faster than rated.</li><li>Wrong charger.</li></ul>\n<h2>FAQ</h2><h3>What is the cycle life of a lithium battery?</h3><p>It depends on chemistry: LiFePO₄ is often rated 3,000–4,000+ cycles, NMC packs often 800–1,200.</p><h3>What does DOD mean?</h3><p>Depth of discharge: the share of capacity used before recharging.</p><h3>Does a half charge count as a cycle?</h3><p>Two half uses add up to one full cycle.</p>\n<p>Browse the <a href=\"/catalogue\">full Litpax catalogue</a> or <a href=\"/contact\">tell us what you need to power</a>.</p>",
+   "keywords_extra": [
+    "lithium battery cycle",
+    "lithium battery life cycle",
+    "lifepo4 battery cycle life",
+    "lithium battery life cycle meaning",
+    "3000 cycles battery",
+    "lifepo4 battery dod",
+    "100 dod lithium battery",
+    "lithium battery dod"
+   ]
+  },
+  {
+   "keyword": "off grid solar system with lithium battery",
+   "language": "en",
+   "category": "Guides",
+   "cover": "/uploads/products/51-2v-48v-inverter-battery.webp",
+   "slug": "off-grid-solar-system-lithium-battery",
+   "title": "Off-grid solar with a lithium battery: how to size it for homes and farms",
+   "seo_title": "Off-Grid Solar Lithium Battery: Sizing Guide | Litpax",
+   "seo_desc": "Planning off-grid solar with a lithium battery? Work out daily kWh, days of autonomy and battery size for homes, farms and remote sites, with examples.",
+   "excerpt": "Off-grid solar depends entirely on the battery after sunset. Here is how to size a LiFePO₄ battery for homes, farms and remote sites.",
+   "body_html": "<p>An off-grid system has no grid to fall back on, so the battery must cover every night and cloudy spells. LiFePO₄ suits this because it handles daily deep cycling.</p>\n<h2>Step-by-step sizing</h2>\n<ol>\n<li><strong>Daily energy:</strong> add W × hours for everything you run in 24 hours.</li>\n<li><strong>Night share:</strong> estimate how much of that is used after sunset.</li>\n<li><strong>Autonomy:</strong> decide how many cloudy days to cover (often 1–2).</li>\n<li><strong>Battery Wh</strong> ≈ night use × days of autonomy ÷ 0.8.</li>\n</ol>\n<h2>Examples</h2>\n<table><thead><tr><th>Site</th><th>Night use</th><th>Autonomy</th><th>Battery</th></tr></thead><tbody><tr><td>Small farm hut: lights, fan, phone, small pump in day</td><td>about 1 kWh</td><td>2 days</td><td>12.8V 200Ah or 25.6V 100Ah</td></tr><tr><td>Rural home: lights, fans, TV, fridge</td><td>about 3 kWh</td><td>1.5 days</td><td>51.2V 150Ah</td></tr><tr><td>Remote shop or clinic</td><td>about 4 kWh</td><td>2 days</td><td>51.2V 200Ah</td></tr></tbody></table>\n<h2>Panels and charge controller</h2>\n<p>The panels must refill the battery and power daytime loads. A good rule is panel kW ≈ daily kWh ÷ 4 to 5 sun-hours. Use a charge controller or inverter set for LiFePO₄. See <a href=\"/blog/charging-lithium-battery-from-solar-panel\">charging lithium from solar panels</a>.</p>\n<h2>Choosing the battery</h2>\n<ul>\n<li>12V for very small systems, 24V for medium, 48V for whole homes.</li>\n<li>Litpax <a href=\"/products/inverter-battery-25-6v\">25.6V</a> and <a href=\"/products/inverter-battery-51-2v\">51.2V</a> batteries come in 100–300Ah.</li>\n</ul>\n<p>For portable off-grid use, the <a href=\"/products/portable-inverter-1000w\">Portable Inverter 1000W</a> charges from solar too.</p>\n<h2>FAQ</h2><h3>What size lithium battery do I need for off-grid?</h3><p>Night-time energy × days of autonomy ÷ 0.8, then choose the nearest battery size at your system voltage.</p><h3>Is lithium good for off-grid solar?</h3><p>Yes. LiFePO₄ handles daily deep cycling and lasts far longer than lead-acid in off-grid use.</p><h3>Can I add more batteries later?</h3><p>Often, if the battery and inverter support parallel connection. Ask before buying.</p>\n<p>Looking for a home or solar battery? See the <a href=\"/catalogue#cat-inv\">Litpax 12.8V, 25.6V and 51.2V LiFePO₄ batteries</a> or <a href=\"/contact\">ask for a quote</a>.</p>",
+   "keywords_extra": [
+    "lithium battery for off grid solar",
+    "lithium battery for off grid",
+    "off grid solar system with lithium battery",
+    "lifepo4 battery for solar home system"
+   ]
+  },
+  {
+   "keyword": "solar battery kwh",
+   "language": "en",
+   "category": "Guides",
+   "cover": "/uploads/products/51-2v-48v-inverter-battery.webp",
+   "slug": "how-many-kwh-battery-for-home-solar",
+   "title": "How many kWh of battery does your home need? A simple calculator",
+   "seo_title": "How Many kWh Battery Does My Home Need? | Litpax",
+   "seo_desc": "Work out how many kWh of lithium battery your home needs for power cuts or solar. A simple appliance-by-appliance method with examples and battery sizes.",
+   "excerpt": "A plain-language way to work out battery kWh for power cuts or solar, with appliance wattages and worked examples.",
+   "body_html": "<p>Battery size in <strong>kWh</strong> is the clearest way to compare options. 1 kWh = 1,000 Wh = running a 100 W load for 10 hours.</p>\n<h2>Typical appliance power</h2>\n<table><thead><tr><th>Appliance</th><th>Typical watts</th></tr></thead><tbody><tr><td>LED bulb</td><td>9 – 12 W</td></tr><tr><td>Ceiling fan</td><td>50 – 75 W (BLDC about 30 W)</td></tr><tr><td>LED TV 32–43\"</td><td>60 – 100 W</td></tr><tr><td>Wi-Fi router</td><td>10 – 20 W</td></tr><tr><td>Refrigerator (average)</td><td>100 – 200 W</td></tr><tr><td>Laptop</td><td>45 – 90 W</td></tr><tr><td>Inverter AC 1.5 ton (average)</td><td>1,000 – 1,500 W</td></tr><tr><td>Water pump 0.5 HP</td><td>about 375 W</td></tr></tbody></table>\n<h2>The method</h2>\n<ol><li>Write each appliance's watts × hours you want it during a cut or at night.</li><li>Add them: that is Wh per day or per cut.</li><li>Divide by 0.8 for usable depth and inverter losses.</li><li>Pick the battery with at least that many Wh.</li></ol>\n<h2>Worked examples</h2>\n<table><thead><tr><th>Home</th><th>Daily backup need</th><th>Battery kWh</th><th>Example battery</th></tr></thead><tbody><tr><td>3 fans + 4 lights + Wi-Fi, 4 h</td><td>about 1.0 kWh</td><td>1.25 kWh</td><td>12.8V 100Ah (1.28 kWh)</td></tr><tr><td>Add TV + fridge, 4 h</td><td>about 1.8 kWh</td><td>2.25 kWh</td><td>25.6V 100Ah (2.56 kWh)</td></tr><tr><td>Solar home, evening + night without AC</td><td>about 4 kWh</td><td>5 kWh</td><td>51.2V 100Ah (5.12 kWh)</td></tr><tr><td>Solar home with AC 4 h</td><td>about 9 kWh</td><td>11 kWh</td><td>51.2V 200Ah + more</td></tr></tbody></table>\n<h2>Converting Ah to kWh</h2>\n<p>kWh = volts × Ah ÷ 1000. A 25.6V 150Ah battery = 3.84 kWh. Always compare in kWh, not Ah.</p>\n<h2>FAQ</h2><h3>How many kWh battery do I need for my house?</h3><p>Add watts × hours for what you want to run, divide by 0.8, and convert to kWh.</p><h3>Is a 5 kWh battery enough for a home?</h3><p>For lights, fans, TV, Wi-Fi and a fridge through an evening and night, often yes, without AC.</p><h3>How do I convert Ah to kWh?</h3><p>Multiply volts by Ah and divide by 1000.</p>\n<p>Looking for a home or solar battery? See the <a href=\"/catalogue#cat-inv\">Litpax 12.8V, 25.6V and 51.2V LiFePO₄ batteries</a> or <a href=\"/contact\">ask for a quote</a>.</p>",
+   "keywords_extra": [
+    "e rickshaw battery capacity in kwh",
+    "25 kwh battery price in india",
+    "5kwh lithium battery",
+    "lithium battery wh calculator",
+    "1280 wh lithium battery backup time"
+   ]
+  },
+  {
+   "keyword": "सोलर के लिए लिथियम बैटरी",
+   "language": "hi",
+   "category": "हिंदी गाइड",
+   "cover": "/uploads/products/51-2v-48v-inverter-battery.webp",
+   "slug": "solar-ke-liye-lithium-battery-hindi",
+   "title": "सोलर के लिए लिथियम बैटरी: कौन सी, कितनी बड़ी और कितने की",
+   "seo_title": "सोलर के लिए लिथियम बैटरी: साइज और कीमत | Litpax",
+   "seo_desc": "घर के सोलर सिस्टम के लिए लिथियम बैटरी कैसे चुनें: 12.8V, 25.6V या 51.2V, कितने kWh चाहिए, आम दाम और ट्यूबलर बैटरी से तुलना।",
+   "excerpt": "घर के सोलर सिस्टम के लिए सही लिथियम बैटरी चुनने की आसान जानकारी।",
+   "body_html": "<p>सोलर बैटरी रोज़ चार्ज और डिस्चार्ज होती है। इसलिए ऐसी बैटरी चाहिए जो हज़ारों साइकिल चले। <strong>LiFePO₄ लिथियम बैटरी</strong> इसके लिए सबसे अच्छी मानी जाती है।</p>\n<h2>कौन सा वोल्टेज</h2>\n<table><thead><tr><th>सोलर सिस्टम</th><th>बैटरी</th></tr></thead><tbody><tr><td>छोटा सिस्टम (12V)</td><td>12.8V लिथियम</td></tr><tr><td>मीडियम (24V)</td><td>25.6V लिथियम</td></tr><tr><td>घर का पूरा सिस्टम, 3–5 kW (48V)</td><td>51.2V लिथियम</td></tr></tbody></table>\n<h2>कितनी बड़ी बैटरी</h2>\n<p>रात में जो चलाना है उसके वॉट × घंटे जोड़ें, 0.8 से भाग दें। उदाहरण: 3 पंखे, 6 लाइट, टीवी, फ्रिज रात में ≈ 3 kWh → 3 ÷ 0.8 ≈ 3.75 kWh → 51.2V 100Ah (5.12 kWh) बैटरी।</p>\n<h2>आम दाम (दिसंबर 2026)</h2>\n<table><thead><tr><th>बैटरी</th><th>ऊर्जा</th><th>आम दाम</th></tr></thead><tbody><tr><td>12.8V 100Ah</td><td>1.28 kWh</td><td>₹15,000 – ₹28,000</td></tr><tr><td>25.6V 200Ah</td><td>5.12 kWh</td><td>₹45,000 – ₹62,000 और ऊपर</td></tr><tr><td>51.2V 100Ah</td><td>5.12 kWh</td><td>₹40,000 – ₹1,10,000</td></tr></tbody></table>\n<p><em>ये बाज़ार के आम दाम हैं, Litpax का रेट नहीं। <a href=\"/contact\">दाम पूछें</a>।</em></p>\n<h2>ट्यूबलर से बेहतर क्यों</h2>\n<ul><li>रोज़ लगभग दोगुनी इस्तेमाल लायक ऊर्जा</li><li>कई गुना ज़्यादा साइकिल</li><li>पानी डालना नहीं पड़ता</li><li>जल्दी चार्ज होती है</li></ul>\n<h2>FAQ</h2><h3>सोलर के लिए कौन सी बैटरी सबसे अच्छी है?</h3><p>रोज़ इस्तेमाल के लिए LiFePO₄ लिथियम बैटरी, आपके इन्वर्टर के वोल्टेज की।</p><h3>5 kW सोलर के लिए कितनी बैटरी चाहिए?</h3><p>आमतौर पर एक 51.2V 100–200Ah लिथियम बैटरी, रात के इस्तेमाल के हिसाब से।</p><h3>क्या सोलर बैटरी में पानी डालना पड़ता है?</h3><p>लिथियम में नहीं; ट्यूबलर में पड़ता है।</p>\n<p>Litpax की <a href=\"/catalogue#cat-inv\">सोलर और इन्वर्टर बैटरी</a> देखें।</p>",
+   "keywords_extra": [
+    "lifepo4 solar battery",
+    "solar battery",
+    "लिथियम बैटरी इन्वर्टर प्राइस"
+   ]
+  },
+  {
+   "keyword": "lithium battery kaise charge kare",
+   "language": "hi",
+   "category": "हिंदी गाइड",
+   "cover": "/uploads/products/60v-electric-bike-battery.webp",
+   "slug": "lithium-battery-kaise-charge-kare",
+   "title": "Lithium battery kaise charge karein: sahi charger aur charging time",
+   "seo_title": "Lithium Battery Kaise Charge Karein? Sahi Tarika | Litpax",
+   "seo_desc": "Lithium battery kaise charge karein: sahi charger, voltage, charging time, kab charge karein aur kin galtiyon se battery jaldi kharab hoti hai.",
+   "excerpt": "Inverter, e-rickshaw aur scooty ki lithium battery ko sahi tarike se charge karne ke aasaan niyam.",
+   "body_html": "<p>Lithium battery charge karna aasaan hai, bas sahi charger aur kuch aadatein zaroori hain.</p>\n<h2>1. Sahi charger</h2>\n<table><thead><tr><th>Battery</th><th>Charger full voltage</th></tr></thead><tbody><tr><td>12.8V inverter</td><td>14.2 – 14.6V</td></tr><tr><td>51.2V e-rickshaw</td><td>lagbhag 58.4V</td></tr><tr><td>60V e-rickshaw (LiFePO₄)</td><td>69.35V (Litpax)</td></tr><tr><td>48V scooty (NMC)</td><td>54.6V</td></tr><tr><td>60V scooty (NMC)</td><td>67.2V</td></tr></tbody></table>\n<p>Lead-acid charger kabhi use na karein.</p>\n<h2>2. Kab charge karein</h2>\n<p>Battery ko 20–30% par charge karein. Poori khaali karne ki zaroorat nahi; lithium mein \"memory\" nahi hoti.</p>\n<h2>3. Charging time</h2>\n<p>Ghante ≈ Ah ÷ charger amps. Jaise 105Ah e-rickshaw battery 20A charger se lagbhag 5–6 ghante, 60V 30Ah scooty battery 5A charger se lagbhag 6–7 ghante.</p>\n<h2>4. Garmi se bachayein</h2>\n<ul><li>Lambi ride ke baad battery thandi hone dein.</li><li>Hawa daar, chhaanv wali jagah charge karein.</li></ul>\n<h2>Galtiyan jo battery kharab karti hain</h2>\n<ul><li>Galat voltage ka charger</li><li>Baarish mein charging</li><li>Phooli ya garam battery ko charge karna</li><li>Sasta, bina brand ka charger</li></ul>\n<p>Battery garam ho, phoole ya smell aaye to charging band karein aur <a href=\"/service\">Litpax service</a> ko call karein.</p>\n<h2>FAQ</h2><h3>Lithium battery ko kitne percent par charge karna chahiye?</h3><p>20–30% par charge karna accha hai.</p><h3>Kya lithium battery raat bhar charge kar sakte hain?</h3><p>Sahi charger aur BMS ke saath charging full hone par ruk jaati hai, phir bhi full hone par unplug karna accha hai.</p><h3>Kya lead-acid charger se lithium charge ho sakti hai?</h3><p>Nahi, sirf lithium charger use karein.</p>\n<p>Browse the <a href=\"/catalogue\">full Litpax catalogue</a> or <a href=\"/contact\">tell us what you need to power</a>.</p>",
+   "keywords_extra": [
+    "lithium battery kaise charge kare",
+    "lithium battery kaise charge hoti hai",
+    "lithium battery kitne ghante mein charge hoti hai",
+    "lithium battery charging time"
+   ]
+  },
+  {
+   "keyword": "लिथियम बैटरी 12 वोल्ट",
+   "language": "hi",
+   "category": "हिंदी गाइड",
+   "cover": "/uploads/products/12-8v-12v-inverter-battery.webp",
+   "slug": "lithium-battery-12-volt-price-hindi",
+   "title": "लिथियम बैटरी 12 वोल्ट: कीमत, बैकअप और इन्वर्टर में इस्तेमाल",
+   "seo_title": "लिथियम बैटरी 12 वोल्ट की कीमत और बैकअप | Litpax",
+   "seo_desc": "12 वोल्ट लिथियम बैटरी (12.8V) की कीमत, 100Ah और 200Ah का बैकअप, इन्वर्टर में कैसे लगाएं और ट्यूबलर बैटरी से फर्क, आसान भाषा में।",
+   "excerpt": "12 वोल्ट (12.8V) लिथियम बैटरी के आम दाम, बैकअप समय और इन्वर्टर में इस्तेमाल की आसान जानकारी।",
+   "body_html": "<p>घर के इन्वर्टर के लिए 12 वोल्ट लिथियम बैटरी असल में <strong>12.8V LiFePO₄</strong> होती है। यह ट्यूबलर बैटरी की जगह लगती है, पानी नहीं डालना पड़ता और बहुत हल्की होती है।</p>\n<h2>आम दाम (दिसंबर 2026)</h2>\n<table><thead><tr><th>बैटरी</th><th>ऊर्जा</th><th>आम दाम</th></tr></thead><tbody><tr><td>12.8V 100Ah</td><td>1.28 kWh</td><td>₹15,000 – ₹28,000</td></tr><tr><td>12.8V 150Ah</td><td>1.92 kWh</td><td>₹25,000 – ₹45,000</td></tr><tr><td>12.8V 200Ah</td><td>2.56 kWh</td><td>₹35,000 – ₹85,000</td></tr></tbody></table>\n<p><em>ये बाज़ार के आम दाम हैं, Litpax का रेट नहीं। आज का दाम जानने के लिए <a href=\"/contact\">पूछताछ भेजें</a>।</em></p>\n<h2>कितना बैकअप देगी?</h2>\n<table><thead><tr><th>लोड</th><th>100Ah</th><th>200Ah</th></tr></thead><tbody><tr><td>200 W (3 पंखे, लाइट, वाई-फाई)</td><td>लगभग 5 घंटे</td><td>लगभग 10 घंटे</td></tr><tr><td>400 W</td><td>लगभग 2.5 घंटे</td><td>लगभग 5 घंटे</td></tr></tbody></table>\n<h2>ट्यूबलर से फर्क</h2>\n<ul>\n<li><strong>वज़न:</strong> Litpax 12.8V 100Ah सिर्फ 12 किलो।</li>\n<li><strong>लाइफ:</strong> 3,000 साइकिल।</li>\n<li><strong>रखरखाव:</strong> पानी डालने की ज़रूरत नहीं।</li>\n<li><strong>चार्जिंग:</strong> जल्दी चार्ज होती है।</li>\n</ul>\n<h2>पुराने इन्वर्टर में लग सकती है?</h2>\n<p>अक्सर हां, अगर इन्वर्टर 12V का है और उसकी चार्जिंग सेटिंग लिथियम के लिए ठीक है। टेक्नीशियन से जांच करवाएं।</p>\n<h2>FAQ</h2><h3>12 वोल्ट लिथियम बैटरी कितने की आती है?</h3><p>12.8V 100Ah लिथियम बैटरी आमतौर पर ₹15,000 से ₹28,000 के बीच मिलती है (दिसंबर 2026)।</p><h3>12V 100Ah लिथियम बैटरी कितना बैकअप देती है?</h3><p>200 वॉट लोड पर लगभग 5 घंटे।</p><h3>क्या लिथियम बैटरी में पानी डालना पड़ता है?</h3><p>नहीं, यह सील्ड होती है और रखरखाव नहीं चाहिए।</p>\n<p>Litpax की <a href=\"/products/inverter-battery-12-8v\">12.8V इन्वर्टर बैटरी</a> देखें।</p>",
+   "keywords_extra": [
+    "लिथियम बैटरी 12 वोल्ट",
+    "लिथियम बैटरी 12 वोल्ट प्राइस 100ah",
+    "लिथियम बैटरी 12 वोल्ट प्राइस 200ah",
+    "लिथियम बैटरी 12 वोल्ट प्राइस",
+    "लिथियम बैटरी इन्वर्टर प्राइस",
+    "लिथियम बैटरी 200ah"
+   ]
+  },
+  {
+   "keyword": "इन्वर्टर के लिए लिथियम बैटरी",
+   "language": "hi",
+   "category": "हिंदी गाइड",
+   "cover": "/uploads/products/cat-inv.webp",
+   "slug": "inverter-ke-liye-lithium-battery-kaun-si-achhi",
+   "title": "इन्वर्टर के लिए कौन सी लिथियम बैटरी अच्छी है?",
+   "seo_title": "इन्वर्टर के लिए कौन सी लिथियम बैटरी अच्छी है? | Litpax",
+   "seo_desc": "घर के इन्वर्टर के लिए सही लिथियम बैटरी कैसे चुनें: 12.8V या 25.6V, कितने Ah, इन्वर्टर से मेल, बैकअप समय और खरीदने से पहले की ज़रूरी बातें।",
+   "excerpt": "घर के इन्वर्टर के लिए सही लिथियम बैटरी चुनने के पांच आसान कदम।",
+   "body_html": "<p>इन्वर्टर के लिए सबसे अच्छी लिथियम बैटरी वह है जो आपके इन्वर्टर के वोल्टेज से मेल खाए, आपके लोड के हिसाब से सही साइज की हो और अच्छे सेल व BMS के साथ आए।</p>\n<h2>1. इन्वर्टर का वोल्टेज देखें</h2>\n<table><thead><tr><th>इन्वर्टर</th><th>बैटरी</th></tr></thead><tbody><tr><td>12V (एक बैटरी)</td><td>12.8V लिथियम</td></tr><tr><td>24V (दो बैटरी)</td><td>25.6V लिथियम</td></tr><tr><td>48V सोलर/हाइब्रिड</td><td>51.2V लिथियम</td></tr></tbody></table>\n<h2>2. लोड और घंटे से Ah निकालें</h2>\n<p>Ah ≈ लोड (वॉट) × घंटे ÷ (बैटरी वोल्ट × 0.8)। उदाहरण: 300 W, 4 घंटे, 24V सिस्टम → 300 × 4 ÷ 20.5 ≈ 59Ah → 25.6V 100Ah लें।</p>\n<h2>3. केमिस्ट्री</h2>\n<p>घर के लिए LiFePO₄ सबसे अच्छा है: लंबी लाइफ, गर्मी में स्थिर और सुरक्षित।</p>\n<h2>4. BMS और सुरक्षा</h2>\n<p>ओवर-चार्ज, ज़्यादा डिस्चार्ज और तापमान से सुरक्षा वाला BMS ज़रूरी है।</p>\n<h2>5. वारंटी और सर्विस</h2>\n<p>लिखित वारंटी और ऐसा नंबर जिस पर ज़रूरत पड़ने पर बात हो सके। Litpax की 24×7 <a href=\"/service\">सर्विस हेल्पलाइन</a> है।</p>\n<h2>सामान्य घरों के लिए</h2>\n<ul><li><strong>1 BHK:</strong> 12.8V 100Ah</li><li><strong>2 BHK:</strong> 25.6V 100Ah</li><li><strong>3 BHK:</strong> 25.6V 150–200Ah</li></ul>\n<h2>FAQ</h2><h3>इन्वर्टर के लिए कौन सी बैटरी सबसे अच्छी है?</h3><p>इन्वर्टर के वोल्टेज से मेल खाने वाली LiFePO₄ लिथियम बैटरी, सही Ah और अच्छे BMS के साथ।</p><h3>लिथियम बैटरी या ट्यूबलर, कौन बेहतर?</h3><p>बार-बार बिजली जाती हो या सोलर हो तो लिथियम; कभी-कभार कटौती हो तो ट्यूबलर सस्ता पड़ता है।</p><h3>2 BHK के लिए कितनी बैटरी चाहिए?</h3><p>लगभग 4 घंटे बैकअप के लिए 25.6V 100Ah लिथियम बैटरी।</p>\n<p>Litpax की <a href=\"/catalogue#cat-inv\">इन्वर्टर और सोलर बैटरी</a> देखें।</p>",
+   "keywords_extra": [
+    "इन्वर्टर के लिए लिथियम बैटरी",
+    "lithium battery for inverter in hindi",
+    "lithium inverter battery hindi",
+    "लिथियम बैटरी इन्वर्टर प्राइस"
+   ]
+  },
+  {
+   "keyword": "51.2v lithium battery voltage chart",
+   "language": "en",
+   "category": "Guides",
+   "cover": "/uploads/products/51-2v-48v-inverter-battery.webp",
+   "slug": "51-2v-lithium-battery-voltage-soc-chart",
+   "title": "51.2V LiFePO₄ battery voltage and SOC chart (solar and inverter)",
+   "seo_title": "51.2V LiFePO4 Voltage & SOC Chart | Litpax",
+   "seo_desc": "51.2V LiFePO4 solar battery voltage chart: SOC percentage, full charge, float, cut-off and recommended hybrid inverter settings for 16-cell lithium batteries.",
+   "excerpt": "State-of-charge, full charge, float and cut-off voltages for a 51.2V LiFePO₄ solar or inverter battery.",
+   "body_html": "<p>A 51.2V LiFePO₄ battery has 16 cells in series (16S). It is used with 48V solar and hybrid inverters. Below are the voltages installers and owners need.</p>\n<h2>SOC chart (at rest)</h2>\n<table><thead><tr><th>State of charge</th><th>Pack voltage (approx.)</th><th>Per cell</th></tr></thead><tbody><tr><td>100%</td><td>about 53.6V</td><td>3.35V</td></tr><tr><td>90%</td><td>about 53.2V</td><td>3.33V</td></tr><tr><td>70%</td><td>about 52.8V</td><td>3.30V</td></tr><tr><td>50%</td><td>about 52.3V</td><td>3.27V</td></tr><tr><td>30%</td><td>about 52.0V</td><td>3.25V</td></tr><tr><td>20%</td><td>about 51.2V</td><td>3.20V</td></tr><tr><td>10%</td><td>about 48.0V</td><td>3.00V</td></tr><tr><td>0% (BMS cut-off)</td><td>about 40 – 44V</td><td>2.5 – 2.75V</td></tr></tbody></table>\n<h2>Inverter settings</h2>\n<table><thead><tr><th>Setting</th><th>Typical for 51.2V LiFePO₄</th></tr></thead><tbody><tr><td>Bulk/absorption</td><td>56.8 – 57.6V</td></tr><tr><td>Float</td><td>53.6 – 54.4V</td></tr><tr><td>Low-voltage cut-off</td><td>about 46 – 48V</td></tr><tr><td>Re-start voltage</td><td>about 50 – 51V</td></tr><tr><td>Equalisation</td><td>off</td></tr></tbody></table>\n<p>Where your inverter talks to the battery's BMS, use the battery communication mode instead of voltage settings. Litpax <a href=\"/products/inverter-battery-51-2v\">51.2V batteries</a> work with popular 48V hybrid inverters.</p>\n<h2>Why voltage alone is a poor guide</h2>\n<p>Between about 20% and 90%, the voltage changes by only about 2V. A BMS that counts energy in and out gives a far better percentage.</p>\n<h2>FAQ</h2><h3>What is the full charge voltage of a 51.2V LiFePO4 battery?</h3><p>About 57.6V maximum while charging; it settles to about 53.6V at rest.</p><h3>What is the cut-off voltage of a 51.2V lithium battery?</h3><p>Inverter low-voltage cut-off is usually set around 46–48V; the BMS protects the cells below that.</p><h3>What float voltage should I use?</h3><p>About 53.6–54.4V, or follow the battery maker’s figures.</p>\n<p>Looking for a home or solar battery? See the <a href=\"/catalogue#cat-inv\">Litpax 12.8V, 25.6V and 51.2V LiFePO₄ batteries</a> or <a href=\"/contact\">ask for a quote</a>.</p>",
+   "keywords_extra": [
+    "51.2v lithium battery cut off voltage",
+    "51.2v lithium battery voltage chart",
+    "51.2 v lithium battery soc chart",
+    "51.2 v lithium battery float voltage",
+    "51.2 v lithium battery full charge voltage",
+    "51.2 v lithium battery settings",
+    "48v lithium battery soc chart"
+   ]
+  },
+  {
+   "keyword": "12.8v lithium battery voltage chart",
+   "language": "en",
+   "category": "Guides",
+   "cover": "/uploads/products/12-8v-12v-inverter-battery.webp",
+   "slug": "12v-lifepo4-battery-voltage-chart",
+   "title": "12V (12.8V) LiFePO₄ battery voltage chart and charge settings",
+   "seo_title": "12V LiFePO4 Battery Voltage Chart & Settings | Litpax",
+   "seo_desc": "12.8V LiFePO4 battery voltage chart: full charge, float, nominal, percentage at rest and cut-off, plus the right inverter charge settings for lithium.",
+   "excerpt": "Voltage, percentage and charge settings for a 12.8V LiFePO₄ inverter battery, in one table.",
+   "body_html": "<p>A 12.8V LiFePO₄ battery has four cells in series (4S). Its voltage stays flat for most of its charge, so small voltage changes mean large changes in percentage.</p>\n<h2>Voltage chart (at rest)</h2>\n<table><thead><tr><th>Charge</th><th>12.8V LiFePO₄</th></tr></thead><tbody><tr><td>100% (just charged)</td><td>13.6 – 14.4V, settles to about 13.4V</td></tr><tr><td>90%</td><td>about 13.3V</td></tr><tr><td>70%</td><td>about 13.2V</td></tr><tr><td>50%</td><td>about 13.1V</td></tr><tr><td>30%</td><td>about 13.0V</td></tr><tr><td>20%</td><td>about 12.9V</td></tr><tr><td>10%</td><td>about 12.0V</td></tr><tr><td>0% (cut-off)</td><td>about 10.0 – 11.2V</td></tr></tbody></table>\n<p>Read after the battery has rested an hour with no load. Values vary by cell and temperature.</p>\n<h2>Charge settings for inverters</h2>\n<table><thead><tr><th>Setting</th><th>Typical for 12.8V LiFePO₄</th></tr></thead><tbody><tr><td>Bulk/absorption</td><td>14.2 – 14.6V</td></tr><tr><td>Float</td><td>13.4 – 13.6V (or off)</td></tr><tr><td>Low-voltage cut-off</td><td>about 11.0 – 11.5V</td></tr><tr><td>Equalisation</td><td>off (not used for lithium)</td></tr></tbody></table>\n<p>Use your battery maker's figures where they differ. Litpax's <a href=\"/products/inverter-battery-12-8v\">12.8V battery</a> is LiFePO₄ with a built-in BMS.</p>\n<h2>Why lithium reads \"higher\" than lead-acid</h2>\n<p>A resting 12V lead-acid battery is full at about 12.7V. A 12.8V LiFePO₄ battery is around 13.3V even at 90%. A lead-acid meter can therefore misread lithium.</p>\n<h2>24V and 48V systems</h2>\n<p>Multiply by 2 for a <a href=\"/blog/25-6v-100ah-lithium-battery-price-backup\">25.6V battery</a> and by 4 for a <a href=\"/blog/51-2v-lithium-battery-voltage-soc-chart\">51.2V battery</a>.</p>\n<h2>FAQ</h2><h3>What is the full charge voltage of a 12.8V lithium battery?</h3><p>About 14.2–14.6V while charging; it settles to about 13.4V at rest.</p><h3>What voltage is a dead 12V LiFePO4 battery?</h3><p>The BMS usually cuts off around 10–11V.</p><h3>Should I use equalise mode with lithium?</h3><p>No. Turn equalisation off for LiFePO₄ batteries.</p>\n<p>Looking for a home or solar battery? See the <a href=\"/catalogue#cat-inv\">Litpax 12.8V, 25.6V and 51.2V LiFePO₄ batteries</a> or <a href=\"/contact\">ask for a quote</a>.</p>",
+   "keywords_extra": [
+    "12v lithium battery full charge voltage",
+    "12.8 volt lithium battery",
+    "12.8v lithium battery",
+    "12v lithium battery",
+    "lifepo4 battery 12v",
+    "12.8v battery",
+    "12.8 battery",
+    "lifepo4 battery charge and discharge voltage"
+   ]
+  },
+  {
+   "keyword": "power station vs inverter",
+   "language": "en",
+   "category": "Comparisons",
+   "cover": "/uploads/products/portable-inverter-1000w.webp",
+   "slug": "portable-power-station-vs-home-inverter",
+   "title": "Portable power station vs home inverter: which backup suits you?",
+   "seo_title": "Portable Power Station vs Home Inverter | Litpax",
+   "seo_desc": "Portable power station or fixed home inverter with battery? Compare cost, installation, backup, portability and best uses for rented homes, shops and farms.",
+   "excerpt": "A fixed inverter and a portable power station both give backup. Here is which one fits your home, shop or farm.",
+   "body_html": "<p>Both keep lights and fans on during a power cut. The difference is <strong>installation and portability</strong>.</p>\n<h2>Comparison</h2>\n<table><thead><tr><th></th><th>Home inverter + battery</th><th>Portable power station</th></tr></thead><tbody><tr><td>Installation</td><td>wired into the house</td><td>plug and use, no wiring</td></tr><tr><td>Backup</td><td>whole circuits switch over automatically</td><td>devices plugged into it</td></tr><tr><td>Size choice</td><td>pick inverter and battery separately</td><td>fixed per unit</td></tr><tr><td>Move it?</td><td>no</td><td>yes: shop, farm, travel</td></tr><tr><td>Solar</td><td>with a solar inverter or controller</td><td>many have a solar input</td></tr></tbody></table>\n<h2>Choose a home inverter if</h2>\n<ul><li>You own the home and want automatic backup on house wiring.</li><li>You need bigger or longer backup (25.6V or 51.2V batteries).</li></ul>\n<h2>Choose a portable power station if</h2>\n<ul><li>You rent and may move.</li><li>You need power at a shop, stall, farm or event.</li><li>You want backup in one or two rooms without wiring.</li></ul>\n<h2>Litpax options</h2>\n<p><a href=\"/catalogue#cat-inv\">12.8V, 25.6V and 51.2V inverter batteries</a> for fixed systems; the <a href=\"/products/portable-inverter-1000w\">Portable Inverter 1000W</a> with 2 kWh for portable use.</p>\n<h2>FAQ</h2><h3>Is a power station better than an inverter?</h3><p>Not better, different: a power station is portable and needs no wiring; an inverter backs up house circuits automatically.</p><h3>Can a power station replace a home inverter?</h3><p>For small homes and renters, a large unit can cover essentials; fixed systems suit larger loads.</p><h3>Does a portable power station switch on automatically?</h3><p>Only if it has a UPS/pass-through feature and devices are plugged into it.</p>\n<p>See the <a href=\"/products/portable\">Litpax portable power range</a> or <a href=\"/contact\">ask us what size you need</a>.</p>",
+   "keywords_extra": [
+    "portable battery and inverter",
+    "portable power station india",
+    "solar generator for home india",
+    "portable battery",
+    "lithium portable battery",
+    "portable lithium"
+   ]
+  }
+ ]
+}

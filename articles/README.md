@@ -27,10 +27,19 @@ any pack it has not seen. Each article is given the next free publish slot
 - Naming: "48V" always means the Litpax 48V electric scooter battery. Never call a solar or inverter
   battery 48V: those are the 12.8V, 25.6V and 51.2V LiFePO₄ batteries.
 - Facts about Litpax products only from the product pages (`backend/public_html/site/*.html`)
-  and `backend/public_html/lpx/seed_products.json`. No rupee prices, no invented specs,
-  certifications, statistics, subsidies or laws. Never name or criticise competitor brands.
+  and `backend/public_html/lpx/seed_products.json`. No invented specs, certifications,
+  statistics, subsidies or laws. Never name or criticise competitor brands.
+- Prices: never state a Litpax price. Typical market price ranges are allowed only with a month
+  and year (e.g. "December 2026") and the note that they are a guide, not a quote, with a link to
+  `/contact` for today's Litpax price (see `PRICE_NOTE` in `src/cluster_common.py`).
 - Keywords come from `backend/public_html/lpx/seed_keywords.json` in week/priority order;
   skip any keyword already used in an earlier pack.
 - Links: only to site paths (e.g. `/products/3-wheeler`, `/catalogue#cat-inv`, `/blog/<slug>`).
   The website removes any other link.
-- 600–1,000 words, short paragraphs, H2 sections, one table or list, an FAQ (`<h2>FAQ</h2>` + 3 `<h3>` questions).
+- 250–1,000 words (answer the search first, no padding), short paragraphs, H2 sections, one table or list, an FAQ (`<h2>FAQ</h2>` + 3 `<h3>` questions).
+
+## Keyword cluster packs (`pack-2026-c01` … `c08`)
+79 articles built from the top-2000 search list, one article per group of related searches.
+Source: `src/c1_erickshaw.py` … `src/c5_business_other.py` (helpers in `src/cluster_common.py`).
+They are ordered so an article is published after the articles it links to.
+The site publishes them at the "Articles per week / Most per day" settings (10 / 2 from DB v6).

@@ -2,6 +2,14 @@
  "packs": [
   "pack-2026-w01.json",
   "pack-2026-w50.json",
-  "pack-2026-w51.json"
+  "pack-2026-w51.json",
+  "pack-2026-c01.json",
+  "pack-2026-c02.json",
+  "pack-2026-c03.json",
+  "pack-2026-c04.json",
+  "pack-2026-c05.json",
+  "pack-2026-c06.json",
+  "pack-2026-c07.json",
+  "pack-2026-c08.json"
  ]
 }

@@ -1,0 +1,215 @@
+{
+ "pack": "2026-c03",
+ "created": "2026-12-14",
+ "articles": [
+  {
+   "keyword": "e rickshaw battery capacity in km",
+   "language": "en",
+   "category": "Guides",
+   "cover": "/uploads/products/51-2v-e-rickshaw-battery.webp",
+   "slug": "e-rickshaw-battery-capacity-km-kwh",
+   "title": "E-rickshaw battery capacity: kWh, km per charge and what affects range",
+   "seo_title": "E-Rickshaw Battery Capacity in km and kWh | Litpax",
+   "seo_desc": "How many km does an e-rickshaw battery give per charge? Convert Ah to kWh, see typical range for 105Ah and 150Ah lithium batteries, and what cuts it.",
+   "excerpt": "Convert your e-rickshaw battery from Ah to kWh, see how many kilometres a 105Ah or 150Ah lithium battery gives, and what reduces range.",
+   "body_html": "<p>\"Capacity\" on an e-rickshaw battery is written in Ah, but range depends on <strong>energy in kWh</strong>. The formula is simple: <strong>kWh = volts × Ah ÷ 1000</strong>. A 51.2V 105Ah battery stores about 5.4 kWh; a 51.2V 150Ah battery stores about 7.7 kWh.</p>\n<h2>Range per charge, worked out</h2>\n<p>An e-rickshaw typically uses around 45–60 Wh per km, depending on load, road and driving. Using about 90% of a lithium battery's energy, the estimate is:</p>\n<table><thead><tr><th>Battery</th><th>Energy</th><th>Estimated range per charge</th></tr></thead><tbody><tr><td>51.2V 105Ah LiFePO₄</td><td>5.37 kWh</td><td>about 80 – 105 km</td></tr><tr><td>51.2V 150Ah LiFePO₄</td><td>7.68 kWh</td><td>about 115 – 150 km</td></tr><tr><td>60V 105Ah LiFePO₄</td><td>about 6.4 kWh</td><td>about 95 – 125 km</td></tr><tr><td>60V 150Ah LiFePO₄</td><td>about 9.1 kWh</td><td>about 135 – 180 km</td></tr></tbody></table>\n<p>These are estimates for planning. Your real range depends on the points below.</p>\n<h2>What reduces range</h2>\n<ul>\n<li><strong>Load:</strong> four passengers or goods use more energy than an empty run.</li>\n<li><strong>Slopes and bad roads:</strong> climbs and potholes take more power.</li>\n<li><strong>Tyre pressure:</strong> soft tyres can cut range noticeably.</li>\n<li><strong>Stop-start traffic:</strong> repeated hard starts drain the battery faster.</li>\n<li><strong>Motor and controller:</strong> an old or badly matched controller wastes energy.</li>\n<li><strong>Heat:</strong> very hot days and parking in the sun affect performance; see <a href=\"/blog/e-rickshaw-battery-summer-monsoon-care\">summer and monsoon care</a>.</li>\n</ul>\n<h2>Capacity in kWh vs lead-acid</h2>\n<p>A lead-acid set may show a similar kWh on paper, but you should only use about half of it if you want it to last. Lithium iron phosphate can be used to 80–90% every day. That is why a lithium pack with fewer Ah on the label often runs further than a lead-acid set.</p>\n<h2>Choosing the right capacity</h2>\n<p>Write down your longest normal day in km, add 20% for traffic and detours, then pick the battery whose range covers it. If you are between sizes, the larger one keeps daily depth of discharge lower, which helps battery life. Litpax builds <a href=\"/products/electric-rikshaw-battery-51-2v\">51.2V</a> and <a href=\"/products/electric-rikshaw-battery-60v\">60V</a> e-rickshaw batteries in 105Ah and 150Ah.</p>\n<h2>FAQ</h2><h3>How many km does a 105Ah e-rickshaw battery run?</h3><p>A 51.2V 105Ah lithium battery typically gives about 80–105 km per charge, depending on load, roads and driving.</p><h3>What is the capacity of an e-rickshaw battery in kWh?</h3><p>Multiply volts by Ah and divide by 1000. A 51.2V 105Ah battery is about 5.4 kWh and a 51.2V 150Ah battery about 7.7 kWh.</p><h3>Why is my range lower than the label?</h3><p>Heavy loads, slopes, soft tyres, stop-start traffic, heat and an ageing controller all reduce range.</p>\n<p>Need a 51.2V or 60V e-rickshaw battery? See the <a href=\"/products/3-wheeler\">Litpax e-rickshaw range</a> or <a href=\"/contact\">ask for a quote</a>.</p>",
+   "keywords_extra": [
+    "e rickshaw battery capacity",
+    "e rickshaw battery capacity in kwh",
+    "e rickshaw battery range",
+    "e rickshaw battery power",
+    "e rickshaw mileage per charge",
+    "e rickshaw battery watt"
+   ]
+  },
+  {
+   "keyword": "lithium battery manufacturer near me",
+   "language": "en",
+   "category": "Buying guides",
+   "cover": "/uploads/products/cat-3w.webp",
+   "slug": "lithium-battery-manufacturer-near-me-buy-direct",
+   "title": "Lithium battery manufacturer near you: when to buy direct from a factory",
+   "seo_title": "Lithium Battery Manufacturer Near Me: Buy Direct | Litpax",
+   "seo_desc": "Looking for a lithium battery manufacturer near you? When buying direct from a factory makes sense, what to check on a visit, and how Litpax supplies North India.",
+   "excerpt": "Buying straight from a lithium battery manufacturer can make sense for fleets, dealers and custom needs. Here is what to check.",
+   "body_html": "<p>Searching \"lithium battery manufacturer near me\" usually means you want factory pricing, a custom pack, or a supplier you can visit. Buying direct suits some buyers more than others.</p>\n<h2>When buying direct makes sense</h2>\n<ul><li><strong>Fleets:</strong> e-rickshaw or delivery operators buying several packs.</li><li><strong>Dealers and distributors:</strong> regular stock.</li><li><strong>OEMs:</strong> vehicle or equipment makers needing a pack built to specification.</li><li><strong>Custom sizes:</strong> voltage, capacity or case that standard packs do not cover.</li></ul>\n<p>For one battery for your home or rickshaw, a local dealer is usually easier for fitting and service.</p>\n<h2>What to check on a factory visit</h2>\n<table><thead><tr><th>Check</th><th>What to look for</th></tr></thead><tbody><tr><td>Design and testing</td><td>in-house pack design and testing equipment</td></tr><tr><td>Quality system</td><td>a certified system (Litpax is ISO 9001:2015)</td></tr><tr><td>Cells</td><td>new, graded cells and incoming checks</td></tr><tr><td>BMS</td><td>protection, balancing, monitoring</td></tr><tr><td>After-sales</td><td>warranty process and service team</td></tr></tbody></table>\n<h2>Litpax in Sirsa, Haryana</h2>\n<p>Litpax designs, assembles and tests battery packs at its plant at 72B HSIIDC Industrial Area, Hisar Road, Sirsa. We supply Haryana, Punjab, Rajasthan, Delhi NCR and beyond, across 28 states. Read more on <a href=\"/lithium-battery-manufacturer-india\">Litpax as a lithium battery manufacturer</a>.</p>\n<h2>FAQ</h2><h3>Can I buy lithium batteries directly from a manufacturer?</h3><p>Yes, especially for fleets, dealers, OEMs and custom packs. Contact Litpax with your requirement.</p><h3>Can I visit the Litpax factory?</h3><p>Contact us to arrange a visit to the Sirsa plant.</p><h3>Which areas does Litpax supply?</h3><p>Customers in 28 states through partners, dealers and direct supply.</p>\n<p>Browse the <a href=\"/catalogue\">full Litpax catalogue</a> or <a href=\"/contact\">tell us what you need to power</a>.</p>",
+   "keywords_extra": [
+    "lithium battery manufacturers near me",
+    "lithium battery manufacturer near me",
+    "lithium battery factory near me",
+    "lithium battery manufacturing near me",
+    "lithium battery factory",
+    "battery manufacturing factory",
+    "lithium battery manufacturers in delhi",
+    "lithium battery manufacturers in noida",
+    "lithium battery manufacturers in lucknow",
+    "lithium battery manufacturers in jaipur",
+    "lithium battery manufacturer in gorakhpur"
+   ]
+  },
+  {
+   "keyword": "lithium battery and inverter combo",
+   "language": "en",
+   "category": "Buying guides",
+   "cover": "/uploads/products/cat-inv.webp",
+   "slug": "lithium-battery-and-inverter-combo-price",
+   "title": "Lithium battery and inverter combo: separate units or all-in-one?",
+   "seo_title": "Lithium Battery & Inverter Combo: What to Choose | Litpax",
+   "seo_desc": "Buying a lithium battery with an inverter: typical combined cost, separate units vs all-in-one, sizing the pair correctly and mistakes to avoid.",
+   "excerpt": "Should you buy a lithium battery and inverter as a combo, separately, or as an all-in-one unit? Here is how to decide and what it typically costs.",
+   "body_html": "<p>A home backup system has two parts: the <strong>inverter</strong> (turns battery power into 230V AC) and the <strong>battery</strong>. You can buy them together, separately, or as one unit with a built-in battery.</p>\n<h2>Typical costs</h2>\n<table><thead><tr><th>Setup</th><th>Typical range (Dec 2026)</th></tr></thead><tbody><tr><td>1,100 VA sine-wave inverter + 12.8V 100Ah lithium</td><td>about ₹25,000 – ₹52,000 together</td></tr><tr><td>Inverter with built-in lithium battery</td><td>about ₹30,000 – ₹65,000</td></tr><tr><td>Battery only, 12.8V 100Ah lithium</td><td>about ₹15,000 – ₹28,000</td></tr></tbody></table>\n<p><em>Price ranges are typical listings seen in India in December 2026, including different brands, cells and warranties. They are a guide, not a quote, and change with cell prices. For today's Litpax price, <a href=\"/contact\">send an enquiry</a> or call the number at the top of this page.</em></p>\n<h2>Separate units: pros and cons</h2>\n<ul><li>Pick each part's size freely.</li><li>Replace one without the other.</li><li>Keep your existing inverter if it suits lithium.</li></ul>\n<h2>All-in-one: pros and cons</h2>\n<ul><li>Compact, neat, simple to install.</li><li>Fixed battery size; upgrading may mean replacing the whole unit.</li></ul>\n<h2>Sizing the pair</h2>\n<ul>\n<li>Battery voltage must match the inverter: 12V → 12.8V, 24V → 25.6V, 48V → 51.2V.</li>\n<li>Inverter VA covers the load you switch on together.</li>\n<li>Battery Ah covers load × hours ÷ (V × 0.8).</li>\n</ul>\n<p>Need portable rather than fixed backup? See the <a href=\"/products/portable-inverter-1000w\">Litpax Portable Inverter 1000W</a> with a 2 kWh built-in battery.</p>\n<h2>FAQ</h2><h3>What is the price of an inverter with lithium battery?</h3><p>A basic 1,100 VA inverter with a 12.8V 100Ah lithium battery typically costs about ₹25,000–₹52,000 together (December 2026).</p><h3>Is an all-in-one lithium inverter better?</h3><p>It is neater and simpler, but separate units are easier to upgrade and repair.</p><h3>Can I add a lithium battery to my existing inverter?</h3><p>Often yes. See our guide on using lithium with a normal inverter.</p>\n<p>Looking for a home or solar battery? See the <a href=\"/catalogue#cat-inv\">Litpax 12.8V, 25.6V and 51.2V LiFePO₄ batteries</a> or <a href=\"/contact\">ask for a quote</a>.</p>",
+   "keywords_extra": [
+    "lithium battery and inverter",
+    "lithium battery and inverter combo",
+    "lithium battery and inverter price",
+    "lithium battery inverter price",
+    "inverter lithium battery",
+    "lithium battery inverter for home price",
+    "lithium battery with inverter price"
+   ]
+  },
+  {
+   "keyword": "e rickshaw battery charger lithium",
+   "language": "en",
+   "category": "Guides",
+   "cover": "/uploads/products/51-2v-e-rickshaw-battery.webp",
+   "slug": "e-rickshaw-lithium-battery-charger-guide",
+   "title": "E-rickshaw lithium battery charger: voltage, current and charging time",
+   "seo_title": "E-Rickshaw Lithium Battery Charger Guide | Litpax",
+   "seo_desc": "Which charger does a lithium e-rickshaw battery need? Charge voltage for 51.2V and 60V packs, charger current, charging time and why a lead-acid charger is risky.",
+   "excerpt": "A lithium e-rickshaw battery needs a charger made for its chemistry and voltage. Here are the numbers to check and how long charging takes.",
+   "body_html": "<p>A lithium e-rickshaw battery is only as good as its charger. The wrong charger can stop short of a full charge, or push the voltage too high and trip the BMS every day.</p>\n<h2>Charge voltage by pack</h2>\n<table><thead><tr><th>Battery</th><th>Cells</th><th>Full charge voltage</th></tr></thead><tbody><tr><td>51.2V LiFePO₄</td><td>16 cells in series (16S)</td><td>about 58.4V (3.65V per cell)</td></tr><tr><td>60V LiFePO₄</td><td>19S</td><td>about 69.35V</td></tr><tr><td>48V lead-acid set (for comparison)</td><td>4 × 12V</td><td>different charge profile</td></tr></tbody></table>\n<p>Litpax lists 69.35V as the charge voltage for its 60V e-rickshaw battery. Always use the voltage given for your exact pack.</p>\n<h2>Charger current and charging time</h2>\n<p>Charging time is roughly <strong>Ah ÷ charger amps</strong>, plus a little at the end for balancing.</p>\n<table><thead><tr><th>Battery</th><th>15A charger</th><th>20A charger</th><th>30A charger</th></tr></thead><tbody><tr><td>105Ah</td><td>about 7 hours</td><td>about 5–6 hours</td><td>about 3.5–4 hours</td></tr><tr><td>150Ah</td><td>about 10 hours</td><td>about 7.5–8 hours</td><td>about 5–5.5 hours</td></tr></tbody></table>\n<p>Times are from empty; most days you start from partly charged. More in <a href=\"/blog/e-rickshaw-battery-charging-time\">e-rickshaw battery charging time</a>.</p>\n<h2>Why not use the old lead-acid charger?</h2>\n<ul>\n<li>Its voltage and charge stages are made for lead-acid, not lithium.</li>\n<li>It may never fully charge the lithium pack, or it may over-charge it and trigger the BMS.</li>\n<li>Repeated stress shortens battery life and can void the warranty.</li>\n</ul>\n<h2>Good charging habits</h2>\n<ul>\n<li>Charge in a dry, shaded, ventilated place.</li>\n<li>Let a hot battery cool for a while after a long run before charging.</li>\n<li>Check the charger cable and connector for damage or loose pins.</li>\n<li>Top up whenever convenient; lithium does not need a full discharge first.</li>\n</ul>\n<h2>FAQ</h2><h3>Can I use a lead-acid charger for a lithium e-rickshaw battery?</h3><p>No. Use a charger made for lithium at your pack's voltage. A lead-acid charger can under-charge or over-charge the battery.</p><h3>How long does a 105Ah e-rickshaw battery take to charge?</h3><p>About 5–6 hours from empty with a 20A charger, less with a higher-current charger or when partly charged.</p><h3>What is the charging voltage of a 51.2V lithium battery?</h3><p>About 58.4V for a 16-cell LiFePO₄ pack (3.65V per cell).</p>\n<p>Need a 51.2V or 60V e-rickshaw battery? See the <a href=\"/products/3-wheeler\">Litpax e-rickshaw range</a> or <a href=\"/contact\">ask for a quote</a>.</p>",
+   "keywords_extra": [
+    "e rickshaw battery charger",
+    "e rickshaw battery charger price",
+    "e rickshaw lithium battery charger price",
+    "lithium battery charger",
+    "60v lithium battery charger"
+   ]
+  },
+  {
+   "keyword": "e rickshaw lithium battery 48 volt price",
+   "language": "en",
+   "category": "Guides",
+   "cover": "/uploads/products/60v-e-rickshaw-battery.webp",
+   "slug": "e-rickshaw-battery-voltage-48v-51v-60v-64v",
+   "title": "E-rickshaw battery voltage explained: 48V, 51.2V, 60V and 64V",
+   "seo_title": "E-Rickshaw Battery Voltage: 48V vs 51.2V vs 60V | Litpax",
+   "seo_desc": "48V, 51.2V, 60V or 64V? What e-rickshaw battery voltages mean, which one your controller needs, and how voltage changes power, range and price.",
+   "excerpt": "E-rickshaw batteries are sold as 48V, 51.2V, 60V and 64V. Here is what the numbers mean and how to pick the one your rickshaw needs.",
+   "body_html": "<p>E-rickshaw battery listings show many voltages. They are not interchangeable: the battery must match what your <strong>controller</strong> is built for.</p>\n<h2>What each voltage means</h2>\n<table><thead><tr><th>Label</th><th>What it usually is</th><th>Used with</th></tr></thead><tbody><tr><td>48V</td><td>4 × 12V lead-acid, or an NMC/LFP pack rated 48V</td><td>48V controllers</td></tr><tr><td>51.2V</td><td>16-cell LiFePO₄ pack (16 × 3.2V)</td><td>48V controllers, the lithium replacement for 48V lead-acid</td></tr><tr><td>60V</td><td>5 × 12V lead-acid, or a 19-cell LiFePO₄ pack</td><td>60V controllers, high-power rickshaws and loaders</td></tr><tr><td>64V</td><td>a 20-cell LiFePO₄ pack (20 × 3.2V)</td><td>controllers rated for it</td></tr></tbody></table>\n<p>A LiFePO₄ cell is 3.2V nominal, so lithium packs show \"odd\" numbers like 51.2V. A 51.2V lithium pack works with most 48V systems because their voltage ranges overlap.</p>\n<h2>Higher voltage: what changes</h2>\n<ul>\n<li><strong>More power</strong> for slopes and loads, at the same current.</li>\n<li><strong>More energy</strong> at the same Ah, so more range.</li>\n<li><strong>Higher price</strong>, because there are more cells.</li>\n<li><strong>Needs a matching controller</strong>, otherwise it can damage it.</li>\n</ul>\n<h2>How to check your rickshaw</h2>\n<ol><li>Read the controller label (48V or 60V).</li><li>Count the 12V batteries in the old set: four = 48V, five = 60V.</li><li>Ask your dealer before switching voltage.</li></ol>\n<p>Litpax builds <a href=\"/products/electric-rikshaw-battery-51-2v\">51.2V</a> and <a href=\"/products/electric-rikshaw-battery-60v\">60V</a> e-rickshaw batteries. Compare them in <a href=\"/blog/51-2v-or-60v-which-e-rickshaw-battery\">51.2V or 60V: which to choose</a>.</p>\n<h2>FAQ</h2><h3>Can I use a 51.2V battery in a 48V e-rickshaw?</h3><p>In most cases yes. A 51.2V LiFePO₄ pack is the usual lithium replacement for a 48V lead-acid set. Check with your dealer.</p><h3>Can I fit a 60V battery in a 48V rickshaw?</h3><p>Not without a 60V controller and a check of the motor. Never change voltage without professional advice.</p><h3>Why do lithium e-rickshaw batteries say 51.2V?</h3><p>Each LiFePO₄ cell is 3.2V, and 16 cells in series make 51.2V.</p>\n<p>Need a 51.2V or 60V e-rickshaw battery? See the <a href=\"/products/3-wheeler\">Litpax e-rickshaw range</a> or <a href=\"/contact\">ask for a quote</a>.</p>",
+   "keywords_extra": [
+    "e rickshaw lithium battery 48 v",
+    "e rickshaw lithium battery 60 v",
+    "e rickshaw lithium battery 51 v",
+    "e rickshaw lithium battery 64 volt price",
+    "e rickshaw lithium battery 60 volt price",
+    "60v lithium battery e rickshaw"
+   ]
+  },
+  {
+   "keyword": "which battery is used in e rickshaw",
+   "language": "en",
+   "category": "Guides",
+   "cover": "/uploads/products/cat-3w.webp",
+   "slug": "which-battery-is-used-in-e-rickshaw",
+   "title": "Which battery is used in an e-rickshaw? Lead-acid, LiFePO₄ and NMC explained",
+   "seo_title": "Which Battery Is Used in E-Rickshaw? Types Explained | Litpax",
+   "seo_desc": "Which battery is used in an e-rickshaw: lead-acid, LiFePO4 or NMC? See voltages, how each type performs, cost per km and which one most owners choose now.",
+   "excerpt": "E-rickshaws use lead-acid or lithium batteries, mostly at 48V/51.2V or 60V. Here is how the types differ and which suits daily commercial use.",
+   "body_html": "<p>An e-rickshaw runs on a <strong>battery pack of about 48–60 volts</strong>. Older vehicles use four 12V lead-acid batteries connected together. Newer ones, and most owners replacing old batteries, now use a single lithium pack.</p>\n<h2>The three types</h2>\n<table><thead><tr><th>Type</th><th>Common voltages</th><th>Daily usable energy</th><th>Life</th><th>Weight</th></tr></thead><tbody><tr><td>Lead-acid (4 × 12V)</td><td>48V</td><td>about 50%</td><td>often 1–1.5 years in daily use</td><td>heaviest</td></tr><tr><td>LiFePO₄ (lithium iron phosphate)</td><td>51.2V, 60V</td><td>80–90%</td><td>thousands of cycles</td><td>light</td></tr><tr><td>NMC lithium-ion</td><td>48V, 60V</td><td>80–90%</td><td>fewer cycles than LiFePO₄</td><td>lightest</td></tr></tbody></table>\n<h2>Why LiFePO₄ is the usual choice now</h2>\n<ul>\n<li><strong>Long cycle life:</strong> Litpax e-rickshaw packs are rated above 4,000 cycles at 80% depth of discharge.</li>\n<li><strong>Stable chemistry:</strong> LiFePO₄ handles heat and heavy daily use well.</li>\n<li><strong>Flat voltage:</strong> the rickshaw keeps its pickup until the battery is nearly empty.</li>\n<li><strong>Fast charging:</strong> it accepts charge faster than lead-acid. See <a href=\"/blog/e-rickshaw-battery-charging-time\">e-rickshaw battery charging time</a>.</li>\n</ul>\n<p>NMC is lighter and more compact, which is why it suits two-wheelers. For a commercial three-wheeler charged every day, LiFePO₄ usually gives the lowest cost per km.</p>\n<h2>Which voltage does your e-rickshaw need?</h2>\n<p>Check the controller label or the old battery set. Four 12V batteries mean a 48V system, which a <a href=\"/products/electric-rikshaw-battery-51-2v\">51.2V LiFePO₄ pack</a> replaces. Five 12V batteries mean a 60V system, which needs a <a href=\"/products/electric-rikshaw-battery-60v\">60V pack</a>. More on this in <a href=\"/blog/e-rickshaw-battery-voltage-48v-51v-60v-64v\">e-rickshaw battery voltage explained</a>.</p>\n<h2>Is lead-acid still worth it?</h2>\n<p>Lead-acid costs less to buy, so it can make sense for a vehicle that runs only a few hours a day. For full-day commercial use, the lithium battery's longer life and lower weight usually win over a few years.</p>\n<h2>FAQ</h2><h3>Which battery is best for an e-rickshaw?</h3><p>For daily commercial use, a LiFePO₄ lithium battery is usually the best choice because of its long cycle life, stable chemistry and light weight.</p><h3>Is an e-rickshaw battery 48V or 60V?</h3><p>Most e-rickshaws run on 48V (replaced by a 51.2V lithium pack); some high-power models and loaders use 60V.</p><h3>Can I change lead-acid to lithium in my e-rickshaw?</h3><p>Yes, in most cases. Match the voltage to your controller and use a lithium charger.</p>\n<p>Need a 51.2V or 60V e-rickshaw battery? See the <a href=\"/products/3-wheeler\">Litpax e-rickshaw range</a> or <a href=\"/contact\">ask for a quote</a>.</p>",
+   "keywords_extra": [
+    "e rickshaw lithium battery kitne volt ki hoti hai",
+    "battery in e rickshaw",
+    "e rickshaw battery lithium",
+    "lithium ion battery for e rickshaw",
+    "lithium battery for e rickshaw",
+    "lithium battery e rickshaw"
+   ]
+  },
+  {
+   "keyword": "ई रिक्शा बैटरी की कीमत",
+   "language": "hi",
+   "category": "हिंदी गाइड",
+   "cover": "/uploads/products/51-2v-e-rickshaw-battery.webp",
+   "slug": "e-rickshaw-battery-ki-kimat-hindi",
+   "title": "ई-रिक्शा बैटरी की कीमत: 105Ah, 150Ah लिथियम बैटरी कितने की आती है",
+   "seo_title": "ई-रिक्शा बैटरी की कीमत 2026: लिथियम 105Ah, 150Ah | Litpax",
+   "seo_desc": "ई-रिक्शा लिथियम बैटरी की कीमत क्या है? 105Ah और 150Ah बैटरी के आम दाम, कितना चलती है, और खरीदने से पहले क्या देखें, आसान भाषा में।",
+   "excerpt": "ई-रिक्शा की लिथियम बैटरी के आम दाम, कौन सा साइज आपके लिए सही है और खरीदने से पहले किन बातों को जांचें।",
+   "body_html": "<p>ई-रिक्शा की बैटरी खरीदने से पहले सबसे पहला सवाल होता है: <strong>कितने की आती है?</strong> नीचे भारत में दिसंबर 2026 के आम बाज़ार दाम दिए हैं। ये अंदाज़े हैं, असली दाम ब्रांड, सेल और वारंटी पर निर्भर करता है।</p>\n<h2>लिथियम ई-रिक्शा बैटरी के आम दाम</h2>\n<table><thead><tr><th>बैटरी</th><th>ऊर्जा</th><th>आम दाम (दिसंबर 2026)</th></tr></thead><tbody><tr><td>51.2V 105Ah LiFePO₄</td><td>लगभग 5.4 kWh</td><td>₹50,000 – ₹70,000</td></tr><tr><td>51.2V 150Ah LiFePO₄</td><td>लगभग 7.7 kWh</td><td>₹65,000 – ₹1,00,000</td></tr><tr><td>60V 105Ah LiFePO₄</td><td>लगभग 6.4 kWh</td><td>लगभग ₹75,000 – ₹80,000</td></tr></tbody></table>\n<p><em>ये दाम बाज़ार की आम लिस्टिंग हैं, Litpax का रेट नहीं। आज का Litpax दाम जानने के लिए <a href=\"/contact\">पूछताछ भेजें</a> या ऊपर दिए नंबर पर कॉल करें।</em></p>\n<h2>कौन सा साइज लें?</h2>\n<ul>\n<li><strong>105Ah:</strong> शहर में रोज़ लगभग 80–100 किमी चलाने वालों के लिए।</li>\n<li><strong>150Ah:</strong> लंबी शिफ्ट, चढ़ाई या भारी सवारी/सामान के लिए।</li>\n</ul>\n<h2>दाम में क्या-क्या देखें</h2>\n<ul>\n<li><strong>केमिस्ट्री:</strong> LiFePO₄ हो, यह लिखित में लें।</li>\n<li><strong>चार्जर:</strong> लिथियम चार्जर साथ है या नहीं। पुराना लेड-एसिड चार्जर न चलाएं।</li>\n<li><strong>BMS:</strong> ओवर-चार्ज, गहरे डिस्चार्ज और गर्मी से सुरक्षा।</li>\n<li><strong>वारंटी:</strong> कितने महीने और क्लेम कहां करें। Litpax 51.2V ई-रिक्शा बैटरी पर 36 महीने की वारंटी है।</li>\n</ul>\n<h2>लेड-एसिड से सस्ता कैसे पड़ता है?</h2>\n<p>लिथियम बैटरी पहले महंगी लगती है, पर यह हज़ारों बार चार्ज होती है, वज़न कम है और रोज़ ज़्यादा ऊर्जा देती है। कुछ सालों में प्रति किलोमीटर खर्च अक्सर लेड-एसिड से कम आता है।</p>\n<h2>FAQ</h2><h3>ई-रिक्शा की लिथियम बैटरी कितने की आती है?</h3><p>51.2V 105Ah लिथियम बैटरी आमतौर पर ₹50,000 से ₹70,000 के बीच मिलती है (दिसंबर 2026)।</p><h3>150Ah ई-रिक्शा बैटरी की कीमत क्या है?</h3><p>51.2V 150Ah LiFePO₄ बैटरी आमतौर पर ₹65,000 से ₹1,00,000 के बीच होती है।</p><h3>क्या चार्जर दाम में शामिल होता है?</h3><p>यह विक्रेता पर निर्भर है। खरीदने से पहले ज़रूर पूछें।</p>\n<p>Litpax की <a href=\"/products/3-wheeler\">ई-रिक्शा बैटरी रेंज</a> देखें या <a href=\"/contact\">दाम पूछें</a>।</p>",
+   "keywords_extra": [
+    "e rickshaw battery ki kimat kya hai",
+    "e rickshaw lithium battery ka price",
+    "e rickshaw lithium battery kitne ki hai",
+    "लिथियम बैटरी ई रिक्शा कीमत",
+    "ई रिक्शा बैटरी"
+   ]
+  },
+  {
+   "keyword": "e rickshaw battery meter",
+   "language": "en",
+   "category": "Guides",
+   "cover": "/uploads/products/51-2v-e-rickshaw-battery.webp",
+   "slug": "e-rickshaw-battery-meter-soc-and-check-app",
+   "title": "E-rickshaw battery meter and check app: how to read battery charge correctly",
+   "seo_title": "E-Rickshaw Battery Meter & Check App Explained | Litpax",
+   "seo_desc": "How to read an e-rickshaw battery meter: voltage vs percentage, why lithium meters differ from lead-acid, and how a battery app and smart BMS help.",
+   "excerpt": "Your e-rickshaw meter shows how much charge is left, but lithium and lead-acid read differently. Here is how to read it and when an app helps.",
+   "body_html": "<p>An e-rickshaw battery meter tells you how much charge is left so you do not get stuck mid-route. With a lithium battery, the meter needs to be set up for lithium, or it can mislead you.</p>\n<h2>Voltage meter vs percentage (SOC) meter</h2>\n<ul>\n<li><strong>Voltage meter:</strong> shows pack volts. Fine for lead-acid, whose voltage falls steadily.</li>\n<li><strong>SOC meter:</strong> shows state of charge in % using the BMS. Better for lithium.</li>\n</ul>\n<p>LiFePO₄ holds an almost flat voltage for most of its charge, then drops near the end. A simple voltage meter can show \"full\" for a long time and then fall quickly. That is normal for the chemistry.</p>\n<h2>Approximate resting voltage of a 51.2V LiFePO₄ pack</h2>\n<table><thead><tr><th>Charge left</th><th>Pack voltage at rest (approx.)</th></tr></thead><tbody><tr><td>100%</td><td>about 54.4V</td></tr><tr><td>70%</td><td>about 52.8V</td></tr><tr><td>40%</td><td>about 52.2V</td></tr><tr><td>20%</td><td>about 51.2V</td></tr><tr><td>10%</td><td>about 48V</td></tr><tr><td>Empty (BMS cut-off)</td><td>about 40–44V</td></tr></tbody></table>\n<p>Values vary by cell and temperature, and voltage reads lower while driving. Use them only as a rough guide.</p>\n<h2>Battery check apps</h2>\n<p>A smart BMS can send the battery's state to an app: charge %, voltage, temperature and alarms. On compatible packs, the <strong>Litpax Connect app</strong> shows this, and our service team can use the same readings to help you over the phone.</p>\n<h2>When the meter seems wrong</h2>\n<ul>\n<li>After fitting lithium, ask the dealer to set or replace the meter for lithium.</li>\n<li>Fully charge once so the BMS can re-calibrate its percentage.</li>\n<li>If range drops suddenly, call <a href=\"/service\">Litpax service</a> before driving further.</li>\n</ul>\n<h2>FAQ</h2><h3>Why does my lithium e-rickshaw meter stay full then drop fast?</h3><p>LiFePO₄ voltage is flat for most of its charge. A voltage meter cannot show the change until near the end. An SOC meter or app is more accurate.</p><h3>Is there an app to check e-rickshaw battery health?</h3><p>Some smart lithium packs have one. Compatible Litpax packs work with the Litpax Connect app.</p><h3>What voltage is a full 51.2V lithium battery?</h3><p>About 58.4V on charge and around 54V at rest after charging.</p>\n<p>Need a 51.2V or 60V e-rickshaw battery? See the <a href=\"/products/3-wheeler\">Litpax e-rickshaw range</a> or <a href=\"/contact\">ask for a quote</a>.</p>",
+   "keywords_extra": [
+    "e rickshaw lithium battery meter",
+    "e rickshaw battery check app",
+    "e rickshaw battery off app",
+    "e rickshaw lithium battery meter price",
+    "e rickshaw battery meter price"
+   ]
+  },
+  {
+   "keyword": "lithium cell",
+   "language": "en",
+   "category": "Guides",
+   "cover": "/uploads/products/48v-electric-bike-battery.webp",
+   "slug": "lithium-battery-cells-18650-32140-prismatic",
+   "title": "Lithium battery cells explained: 18650, 21700, 32140 and prismatic",
+   "seo_title": "Lithium Cells: 18650, 21700, 32140, Prismatic | Litpax",
+   "seo_desc": "What do 18650, 21700, 32140 and prismatic mean? Lithium cell types explained, where each is used, and why cell quality decides how long a battery pack lasts.",
+   "excerpt": "Battery packs are built from cells. Here is what the common cell names mean and why cell quality matters.",
+   "body_html": "<p>A battery pack is made of many <strong>cells</strong>. The cell type affects size, weight, cost and how long the pack lasts.</p>\n<h2>Common cell types</h2>\n<table><thead><tr><th>Cell</th><th>Shape and size</th><th>Typical chemistry</th><th>Typical use</th></tr></thead><tbody><tr><td>18650</td><td>cylindrical, 18 mm × 65 mm</td><td>NMC</td><td>scooters, power tools, laptops</td></tr><tr><td>21700</td><td>cylindrical, 21 mm × 70 mm</td><td>NMC</td><td>EVs, newer scooter packs</td></tr><tr><td>32140 / 32650</td><td>cylindrical, 32 mm wide</td><td>LiFePO₄</td><td>scooter and small storage packs</td></tr><tr><td>Prismatic</td><td>rectangular, large</td><td>LiFePO₄</td><td>inverters, solar, e-rickshaws</td></tr><tr><td>Pouch</td><td>flat, soft case</td><td>NMC / polymer</td><td>phones, some EVs</td></tr></tbody></table>\n<p>The name usually gives the size: 18650 = 18 mm diameter, 65 mm long.</p>\n<h2>What Litpax uses</h2>\n<ul><li>Scooter packs: NMC 18650 cells, 9P to 20P groups.</li><li>25.6V inverter batteries: LiFePO₄ prismatic cells.</li><li>E-rickshaw batteries: LiFePO₄, 16S (51.2V) or 19S (60V).</li></ul>\n<h2>Why cell quality matters</h2>\n<ul><li>New, graded cells match each other, so the pack ages evenly.</li><li>Reused or ungraded cells cause early capacity loss and BMS cut-offs.</li><li>Ask what cells a pack uses and whether they are new.</li></ul>\n<h2>Cells for DIY?</h2>\n<p>Building packs needs spot-welding, balancing, a matched BMS and safety testing. For custom needs, ask a manufacturer to build a <a href=\"/products/custom\">custom pack</a>.</p>\n<h2>FAQ</h2><h3>What is an 18650 cell?</h3><p>A cylindrical lithium cell 18 mm across and 65 mm long, widely used in scooter and laptop packs.</p><h3>Which is better, cylindrical or prismatic?</h3><p>Prismatic suits large stationary and e-rickshaw packs; cylindrical suits compact packs like scooters.</p><h3>Does cell brand matter?</h3><p>Yes. Quality, matched cells decide how long and how safely a pack performs.</p>\n<p>Browse the <a href=\"/catalogue\">full Litpax catalogue</a> or <a href=\"/contact\">tell us what you need to power</a>.</p>",
+   "keywords_extra": [
+    "lithium cell",
+    "lithium cell battery",
+    "lithium-ion cell",
+    "li ion cell manufacturers",
+    "lithium ion cell manufacturers",
+    "32140 battery low price",
+    "lithium battery ke cell",
+    "लिथियम सेल",
+    "lifepo4 battery cell",
+    "lithium battery cell"
+   ]
+  },
+  {
+   "keyword": "lithium battery types",
+   "language": "en",
+   "category": "Guides",
+   "cover": "/uploads/products/cat-inv.webp",
+   "slug": "types-of-lithium-batteries",
+   "title": "Types of lithium batteries: chemistries, cell shapes and where each is used",
+   "seo_title": "Types of Lithium Batteries Explained | Litpax",
+   "seo_desc": "Types of lithium batteries in simple words: LiFePO4, NMC, LCO, LTO and lithium polymer, cylindrical, prismatic and pouch cells, and where each type is used.",
+   "excerpt": "Lithium batteries differ by chemistry and by cell shape. Here is a simple map of the types you will see in India.",
+   "body_html": "<p>\"Lithium battery\" covers many types. They differ in two ways: the <strong>chemistry</strong> inside, and the <strong>shape</strong> of the cells.</p>\n<h2>By chemistry</h2>\n<table><thead><tr><th>Type</th><th>Cell voltage</th><th>Known for</th><th>Common uses</th></tr></thead><tbody><tr><td>LiFePO₄ (LFP)</td><td>3.2V</td><td>long life, stability</td><td>inverters, solar, e-rickshaws</td></tr><tr><td>NMC</td><td>3.6 – 3.7V</td><td>high energy per kg</td><td>scooters, EVs, power tools</td></tr><tr><td>LCO</td><td>3.7V</td><td>compact</td><td>phones, small electronics</td></tr><tr><td>LTO</td><td>2.4V</td><td>very fast charging, very long life, low energy</td><td>special uses</td></tr><tr><td>Lithium polymer (Li-Po)</td><td>3.7V</td><td>thin, flexible shapes</td><td>phones, drones, gadgets</td></tr></tbody></table>\n<h2>By cell shape</h2>\n<ul>\n<li><strong>Cylindrical</strong> (18650, 21700, 32140): small round cells joined in large numbers. Litpax scooter packs use 18650 cells. See <a href=\"/blog/lithium-battery-cells-18650-32140-prismatic\">cell types</a>.</li>\n<li><strong>Prismatic:</strong> large rectangular cells, fewer per pack. Litpax 25.6V inverter batteries use LiFePO₄ prismatic cells.</li>\n<li><strong>Pouch:</strong> flat, light cells in a soft case.</li>\n</ul>\n<h2>Which type for which job</h2>\n<ul><li>Home and solar backup: LiFePO₄, usually prismatic.</li><li>Electric scooter: NMC cylindrical.</li><li>E-rickshaw: LiFePO₄ prismatic.</li><li>Medical and portable: depends on size; Litpax makes 3.2V to 14.8V packs on request.</li></ul>\n<h2>FAQ</h2><h3>How many types of lithium batteries are there?</h3><p>The main chemistries are LiFePO₄, NMC, LCO, LTO and lithium polymer, built in cylindrical, prismatic or pouch cells.</p><h3>Which lithium battery type is safest?</h3><p>LiFePO₄ is generally considered the most thermally stable common chemistry.</p><h3>Which lithium battery is used in inverters?</h3><p>Mostly LiFePO₄.</p>\n<p>Browse the <a href=\"/catalogue\">full Litpax catalogue</a> or <a href=\"/contact\">tell us what you need to power</a>.</p>",
+   "keywords_extra": [
+    "lithium battery types",
+    "lithium battery kitne prakar ki hoti hai",
+    "लिथियम बैटरी कितने प्रकार की होती है",
+    "lipo battery",
+    "lithium ion",
+    "li ion battery",
+    "lithium-ion battery",
+    "lithium ion battery"
+   ]
+  }
+ ]
+}

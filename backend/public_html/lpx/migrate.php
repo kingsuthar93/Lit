@@ -2,7 +2,7 @@
 /** Database upgrades after the first install. Safe to call on every admin load. */
 declare(strict_types=1);
 
-const LPX_DB_VERSION = 5;
+const LPX_DB_VERSION = 6;
 
 function lpx_exec_sql(string $sql): void
 {
@@ -117,6 +117,25 @@ ALTER TABLE posts ADD COLUMN source VARCHAR(20) NOT NULL DEFAULT 'manual'
         }
         set_setting('db_version', '5');
     }
+
+    if ($v < 6) {
+        // 10 articles a week, up to 2 a day; re-space anything already scheduled
+        set_setting('ai_per_week', '10');
+        set_setting('ai_per_day', '2');
+        if (function_exists('pack_next_slot')) lpx_reslot_pack_posts();
+        set_setting('db_version', '6');
+    }
+}
+
+/** Re-space scheduled (future) pack articles using the current publishing settings, keeping their order. */
+function lpx_reslot_pack_posts(): int
+{
+    $ids = array_column(rows("SELECT id FROM posts WHERE source = 'pack' AND published_at > ? ORDER BY published_at, id", [now()]), 'id');
+    if (!$ids) return 0;
+    $park = '2099-01-01 00:00:00';
+    foreach ($ids as $id) q('UPDATE posts SET published_at = ? WHERE id = ?', [$park, $id]);
+    foreach ($ids as $id) q('UPDATE posts SET published_at = ? WHERE id = ?', [pack_next_slot(), $id]);
+    return count($ids);
 }
 
 /** Load the researched keyword plan into the queue (skips keywords already there). */

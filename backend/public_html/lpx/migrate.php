@@ -2,7 +2,7 @@
 /** Database upgrades after the first install. Safe to call on every admin load. */
 declare(strict_types=1);
 
-const LPX_DB_VERSION = 4;
+const LPX_DB_VERSION = 5;
 
 function lpx_exec_sql(string $sql): void
 {
@@ -106,6 +106,16 @@ ALTER TABLE posts ADD COLUMN source VARCHAR(20) NOT NULL DEFAULT 'manual'
         }
         @unlink(LPX_DIR . '/cache/catalogue.html');
         set_setting('db_version', '4');
+    }
+
+    if ($v < 5) {
+        // sites that ran v4 from an earlier package: point the old service links at /service
+        $now = now();
+        foreach (['/warranty-support' => '/service', '/service-support' => '/service', '/warranty' => '/service', '/export' => '/exports'] as $from => $to) {
+            if (row('SELECT id FROM redirects WHERE from_path = ?', [$from])) q('UPDATE redirects SET to_path = ? WHERE from_path = ?', [$to, $from]);
+            else insert('redirects', ['from_path' => $from, 'to_path' => $to, 'code' => 301, 'hits' => 0, 'created_at' => $now]);
+        }
+        set_setting('db_version', '5');
     }
 }
 

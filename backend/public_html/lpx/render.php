@@ -128,6 +128,9 @@ function lpx_service_chrome(string $html): string
         $html = str_replace(' class="active" aria-current="page"', '', $html);
         $html = preg_replace('~(<nav class="nav"[^>]*>.*?)<a href="' . $path . '">~s', '$1<a href="' . $path . '" class="active" aria-current="page">', $html, 1);
     }
+    $rev = setting('google_review_url') ?: 'https://search.google.com/local/writereview?placeid=ChIJ6Y20K6lNETkRnGAPpQFkybE';
+    $html = str_replace('https://search.google.com/local/writereview?placeid=ChIJ6Y20K6lNETkRnGAPpQFkybE', e($rev), $html);
+    $html = str_replace('<li><a href="/contact">Contact</a></li></ul>', '<li><a href="/contact">Contact</a></li><li><a href="' . e($rev) . '" target="_blank" rel="noopener">Review us on Google ★</a></li></ul>', $html);
     $html = str_replace('<li><a href="/about">About</a></li><li><a href="/lithium-battery-manufacturer-india">', '<li><a href="/about">About</a></li><li><a href="/service">Service &amp; warranty</a></li><li><a href="/exports">Exports</a></li><li><a href="/lithium-battery-manufacturer-india">', $html);
 
     $strip = '<div class="lx-svc" role="region" aria-label="Service and warranty helpline"><div class="wrap">'
@@ -420,6 +423,7 @@ function lpx_service_page(?string $msg = null): string
         . '<details><summary>How long is my battery’s warranty?</summary><p>It depends on the battery model. The warranty period is printed on your warranty card and invoice, and our team will confirm it when you call.</p></details>'
         . '<details><summary>I bought from a dealer. Whom should I contact?</summary><p>Either. You can call our helpline directly or visit your dealer. We work with the dealer on every claim.</p></details>'
         . '<details><summary>What does the warranty not cover?</summary><p>Usually physical damage, water damage, opening or modifying the pack, and using the wrong charger. The exact terms are on your warranty card; ask us if you are unsure.</p></details>'
+        . '<details><summary>How can I share feedback about the service?</summary><p>We read every review. If we helped you, please <a href="https://search.google.com/local/writereview?placeid=ChIJ6Y20K6lNETkRnGAPpQFkybE" target="_blank" rel="noopener" style="color:#ee5c5e;font-weight:700">write a Google review</a>. If something went wrong, call the helpline so we can put it right.</p></details>'
         . '<details><summary>Do you help with batteries out of warranty?</summary><p>Yes. Call us and we will tell you what can be checked or repaired, and what it would cost.</p></details>'
         . '</div></section>';
     $css = LPX_PAGE_CSS . '

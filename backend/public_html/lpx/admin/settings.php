@@ -21,6 +21,7 @@ const SET_GROUPS = [
     'Google' => [
         'ga4_id'     => ['Google Analytics 4 ID', 'G-XXXXXXXXXX'],
         'gsc_verify' => ['Search Console verification code', 'Only the content="…" value of the meta tag'],
+        'google_review_url' => ['Google review link', 'Leave empty to use the Litpax Sirsa Google Business Profile'],
     ],
     'Company' => [
         'company_name' => ['Company name', ''],
@@ -38,6 +39,7 @@ if (is_post()) {
             if (in_array($k, ['phone_care', 'phone_sales', 'phone_service'], true) && $v !== '' && strlen(preg_replace('/\D/', '', $v)) < 10) { $err[] = 'Check the ' . strtolower($g[$k][0]) . '.'; continue; }
             if ($k === 'notify_emails' && $v !== '') foreach (array_map('trim', explode(',', $v)) as $m) if (!filter_var($m, FILTER_VALIDATE_EMAIL)) { $err[] = '“' . $m . '” is not a valid email.'; continue 2; }
             if ($k === 'ga4_id' && $v !== '' && !preg_match('/^G-[A-Z0-9]{4,20}$/i', $v)) { $err[] = 'Google Analytics IDs look like G-ABC123XYZ.'; continue; }
+            if ($k === 'google_review_url' && $v !== '' && !preg_match('~^https://~', $v)) { $err[] = 'The Google review link must start with https://'; continue; }
             if ($k === 'gsc_verify') { if (preg_match('/content="([^"]+)"/', $v, $m)) $v = $m[1]; $v = preg_replace('/[^A-Za-z0-9_\-]/', '', $v); }
             set_setting($k, $v);
         }

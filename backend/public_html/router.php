@@ -52,6 +52,12 @@ if (preg_match('~^(/(?!site/|lpx/).*)\.html$~', $path, $m)) {
 try {
     /* ---------- redirects ---------- */
     $r = row('SELECT * FROM redirects WHERE from_path = ?', [$path]);
+    if (!$r && $path !== '/') {
+        // old links often differ only in letter case or a trailing slash
+        $p2 = rtrim($path, '/');
+        $r = row('SELECT * FROM redirects WHERE LOWER(from_path) = LOWER(?)', [$p2]);
+        if (!$r && $p2 !== $path) $r = row('SELECT * FROM redirects WHERE from_path = ?', [$p2]);
+    }
     if ($r) {
         q('UPDATE redirects SET hits = hits + 1 WHERE id = ?', [$r['id']]);
         $to = $r['to_path'];

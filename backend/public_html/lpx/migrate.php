@@ -96,10 +96,7 @@ ALTER TABLE posts ADD COLUMN source VARCHAR(20) NOT NULL DEFAULT 'manual'
             if (preg_match('~<meta name="description" content="([^"]*)"~', $head, $m)) $desc = html_entity_decode($m[1]);
             insert('seo_pages', ['path' => $path, 'file' => $file, 'title' => $title, 'description' => $desc, 'og_image' => '', 'noindex' => 0, 'in_sitemap' => 1, 'updated_at' => $now]);
         }
-        foreach (['/Contact-Us' => '/contact', '/About-Us' => '/about', '/News-Media' => '/blog', '/Solar-Battery' => '/products',
-                  '/Electric-Bike-Battery' => '/products/e-mobility', '/Electric-Rickshaw-Battery' => '/products/3-wheeler',
-                  '/Electric-Cycle-Battery' => '/products/e-cycle', '/Portable-Battery' => '/products/portable',
-                  '/Medical-Application' => '/products/medical'] as $from => $to) {
+        foreach (LPX_OLD_SITE_REDIRECTS as $from => $to) {
             if (!row('SELECT id FROM redirects WHERE from_path = ?', [$from])) insert('redirects', ['from_path' => $from, 'to_path' => $to, 'code' => 301, 'hits' => 0, 'created_at' => $now]);
         }
         @unlink(LPX_DIR . '/cache/catalogue.html');

@@ -28,6 +28,56 @@ const LPX_PAGES = [
     '/products/custom'                          => ['custom.html', 'Custom battery packs'],
 ];
 
+/** Addresses from the old litpaxtechnology.com (before Dec 2026) that Google still has. */
+const LPX_OLD_SITE_REDIRECTS = [
+    '/Contact-Us'                                                                            => '/contact',
+    '/About-Us'                                                                              => '/about',
+    '/News-Media'                                                                            => '/blog',
+    '/Solar-Battery'                                                                         => '/catalogue#cat-inv',
+    '/Privacy-Policy'                                                                        => '/privacy',
+    '/Electric-Bike-Battery'                                                                 => '/products/e-mobility',
+    '/Electric-Bike-Battery-48v'                                                             => '/products/electric-bike-battery-48v',
+    '/Electric-Bike-Battery-60v'                                                             => '/products/electric-bike-battery-60v',
+    '/Electric-Bike-Battery-74v'                                                             => '/products/electric-bike-battery-74v',
+    '/Electric-Rickshaw-Battery'                                                             => '/products/3-wheeler',
+    '/Electric-Rikshaw-Battery'                                                              => '/products/3-wheeler',
+    '/Electric-Rikshaw-Battery-51.2v'                                                        => '/products/electric-rikshaw-battery-51-2v',
+    '/Electric-Rikshaw-Battery-60v'                                                          => '/products/electric-rikshaw-battery-60v',
+    '/Inverter-Battery'                                                                      => '/catalogue#cat-inv',
+    '/Inverter-Battery-12.8v'                                                                => '/products/inverter-battery-12-8v',
+    '/Inverter-Battery-25.6v'                                                                => '/products/inverter-battery-25-6v',
+    '/Inverter-Battery-51.2v'                                                                => '/products/inverter-battery-51-2v',
+    '/Electric-Cycle-Battery'                                                                => '/products/e-cycle',
+    '/Portable-Battery'                                                                      => '/products/portable',
+    '/Medical-Application'                                                                   => '/products/medical',
+    '/assets/images/e-bike/battery-sizes.pdf'                                                => '/assets/docs/litpax-battery-sizes.pdf',
+    '/51.2V-150Ah-Battery-for-Electric-Rickshaw'                                             => '/blog/51-2v-150ah-battery-for-electric-rickshaw',
+    '/Difference-between-Lithium-Ion-and-Lead-Acid-Battery'                                  => '/blog/difference-between-lithium-ion-and-lead-acid-battery',
+    '/Lithium-ion-vs-Lead-Acid-Batteries'                                                    => '/blog/difference-between-lithium-ion-and-lead-acid-battery',
+    '/Lead-Acid-or-Lithium-Ion-Battery'                                                      => '/blog/difference-between-lithium-ion-and-lead-acid-battery',
+    '/Litpax-vs-Traditional-Batteries'                                                       => '/blog/difference-between-lithium-ion-and-lead-acid-battery',
+    '/Environmental-Impact-of-Lithium-Ion-vs-Lead-Acid-Batteries'                            => '/blog/environmental-impact-of-lithium-ion-vs-lead-acid-batteries',
+    '/Which-Battery-is-More-Eco-Friendly'                                                    => '/blog/environmental-impact-of-lithium-ion-vs-lead-acid-batteries',
+    '/Why-Litpax-Lithium-Ion-Batteries-Are-the-Smart-Choice'                                 => '/about',
+    '/Where-Power-Meets-Precision'                                                           => '/about',
+    '/Powering-Innovative-India-with-Advanced-Battery-Technology'                            => '/about',
+    '/How-Litpax-is-Transforming-Energy-Storage-with-Next-Generation-Lithium-Ion-Batteries'  => '/about',
+    '/Why-Litpax-Technology-Makes-the-Best-Electric-Bike-Batteries'                          => '/products/e-mobility',
+    '/Litpax-Batteries-for-Electric-Scooties-in-India'                                       => '/products/e-mobility',
+    '/Power-Your-Home-with-the-51.2V-Inverter-Battery'                                       => '/products/inverter-battery-51-2v',
+    '/Power-Your-Home-with-Reliability-and-Efficiency'                                       => '/blog/lithium-inverter-battery-backup-time-and-size',
+    '/Litpax-India-Foremost-Solar-Battery'                                                   => '/catalogue#cat-inv',
+    '/Powering-the-Future-Advanced-Solar-Battery-Solutions-by-Litpax-Technology'             => '/catalogue#cat-inv',
+    '/How-Solar-Batteries-Are-Transforming-Home-Energy-Storage'                              => '/catalogue#cat-inv',
+    '/Solar-Batteries-vs-Diesel-Generators'                                                  => '/catalogue#cat-inv',
+    '/Why-Lithium-Ion-Batteries-Are-the-Future-of-Electric-Rickshaws'                        => '/products/3-wheeler',
+    '/Power-Your-Ride-with-a-25.6V-Electric-Cycle-Battery'                                   => '/products/e-cycle',
+    '/Why-3.7V-Lithium-Batteries-Are-Best-for-Portable-Devices'                              => '/products/medical',
+    '/The-Lithium-Battery-Revolution'                                                        => '/blog',
+    '/How-To-Increase-Shelf-Life'                                                            => '/blog',
+    '/The-Evolution-of-EV-Batteries-in-India'                                                => '/blog',
+];
+
 function lpx_seed(): void
 {
     $now = now();
@@ -65,17 +115,7 @@ function lpx_seed(): void
     }
 
     // redirects for retired URLs
-    $redir = [
-        // old website (before Dec 2026)
-        '/Contact-Us'                => '/contact',
-        '/About-Us'                  => '/about',
-        '/News-Media'                => '/blog',
-        '/Solar-Battery'             => '/products',
-        '/Electric-Bike-Battery'     => '/products/e-mobility',
-        '/Electric-Rickshaw-Battery' => '/products/3-wheeler',
-        '/Electric-Cycle-Battery'    => '/products/e-cycle',
-        '/Portable-Battery'          => '/products/portable',
-        '/Medical-Application'       => '/products/medical',
+    $redir = LPX_OLD_SITE_REDIRECTS + [
         '/products/medical-3-2v-lithium-batteries'  => '/products/medical',
         '/products/medical-3-7v-lithium-batteries'  => '/products/medical',
         '/products/medical-7-4v-lithium-batteries'  => '/products/medical',

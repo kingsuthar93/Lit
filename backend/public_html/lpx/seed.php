@@ -30,6 +30,7 @@ const LPX_PAGES = [
 
 /** Addresses from the old litpaxtechnology.com (before Dec 2026) that Google still has. */
 const LPX_OLD_SITE_REDIRECTS = [
+    '/Home' => '/',
     '/Contact-Us'                                                                            => '/contact',
     '/About-Us'                                                                              => '/about',
     '/News-Media'                                                                            => '/blog',

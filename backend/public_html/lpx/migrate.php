@@ -2,7 +2,7 @@
 /** Database upgrades after the first install. Safe to call on every admin load. */
 declare(strict_types=1);
 
-const LPX_DB_VERSION = 6;
+const LPX_DB_VERSION = 7;
 
 function lpx_exec_sql(string $sql): void
 {
@@ -124,6 +124,25 @@ ALTER TABLE posts ADD COLUMN source VARCHAR(20) NOT NULL DEFAULT 'manual'
         set_setting('ai_per_day', '2');
         if (function_exists('pack_next_slot')) lpx_reslot_pack_posts();
         set_setting('db_version', '6');
+    }
+
+    if ($v < 7) {
+        // Clearer Google titles and descriptions for the 10 most-seen articles
+        foreach ([
+            "e-rickshaw-lithium-battery-hindi-guide" => ["ई-रिक्शा लिथियम बैटरी कौन सी लें? 51V या 60V | Litpax", "51.2V या 60V, 105Ah या 150Ah: आपके ई-रिक्शा के लिए कौन सी लिथियम बैटरी सही है, कितने साल चलती है, कैसे चार्ज करें और लेड-एसिड से क्या फर्क है।"],
+            "51-2v-150ah-battery-for-electric-rickshaw" => ["51.2V 150Ah E-Rickshaw Battery: 7.68 kWh, 4000+ Cycles", "How far a 51.2V 150Ah lithium e-rickshaw battery runs per charge, what 7.68 kWh means, 4000+ cycles, IP65 and 36-month warranty. Check it against your route."],
+            "lithium-inverter-battery-hindi-guide" => ["लिथियम इन्वर्टर बैटरी कौन सी लें? 12.8V, 25.6V, 51.2V", "घर के इन्वर्टर के लिए लिथियम बैटरी: कितना बैकअप मिलेगा, 12.8V, 25.6V या 51.2V में कौन सी सही है, ट्यूबलर से क्या फर्क है और लगाने से पहले क्या देखें।"],
+            "e-rickshaw-battery-price-105ah-150ah-200ah" => ["E-Rickshaw Battery Price 2026: 105Ah, 150Ah, 200Ah | Litpax", "E-rickshaw lithium battery prices in India (Dec 2026): 51.2V 105Ah ₹50,000–70,000, 150Ah ₹65,000–1,00,000. Range, payback and which Ah to buy."],
+            "e-rickshaw-battery-charging-time" => ["E-Rickshaw Battery Charging Time: How Many Hours? | Litpax", "How many hours an e-rickshaw lithium battery takes to charge: the simple Ah ÷ charger amps formula, worked examples, and the habits that add years of life."],
+            "difference-between-lithium-ion-and-lead-acid-battery" => ["Lithium vs Lead-Acid Battery: Which Is Better? | Litpax", "Lithium vs lead-acid side by side: life cycles, weight, charging time, usable capacity, maintenance and real lifetime cost, for home inverters and e-rickshaws."],
+            "48v-lithium-battery-for-electric-scooter" => ["48V Lithium Battery for Electric Scooter: Range & Fit | Litpax", "Will a 48V lithium battery fit your electric scooter? Check the motor and controller match, km per charge, charging, BMS protection and which Ah to choose."],
+            "environmental-impact-of-lithium-ion-vs-lead-acid-batteries" => ["Is Lithium Greener Than Lead-Acid? Battery Impact | Litpax", "Lithium vs lead-acid for the environment: toxic materials, mining, recycling and lifespan compared, and what India’s Battery Waste Management Rules mean for you."],
+            "51-2v-105ah-lithium-battery" => ["51.2V 105Ah Lithium Battery: 5.37 kWh, Range & Fit | Litpax", "51.2V 105Ah LiFePO₄ e-rickshaw battery: 5.37 kWh of energy, km per charge, charging, size and cycle life, and when to choose 150Ah instead."],
+            "60v-lithium-battery-for-e-rickshaw" => ["60V vs 51.2V E-Rickshaw Lithium Battery: Which to Buy?", "When a 60V lithium battery makes sense for an e-rickshaw or loader: motor and controller fit, 105Ah vs 150Ah, charging, and how it compares with 51.2V."],
+        ] as $slug => [$t, $d]) {
+            q('UPDATE posts SET seo_title = ?, seo_desc = ? WHERE slug = ?', [$t, $d, $slug]);
+        }
+        set_setting('db_version', '7');
     }
 }
 

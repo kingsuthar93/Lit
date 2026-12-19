@@ -8,7 +8,7 @@ declare(strict_types=1);
 
 define('LPX_DIR', __DIR__);
 define('LPX_ROOT', dirname(__DIR__));
-define('LPX_VERSION', '1.3.0');
+define('LPX_VERSION', '1.3.1');
 
 date_default_timezone_set('Asia/Kolkata');
 

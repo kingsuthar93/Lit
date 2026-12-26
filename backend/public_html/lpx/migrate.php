@@ -2,7 +2,7 @@
 /** Database upgrades after the first install. Safe to call on every admin load. */
 declare(strict_types=1);
 
-const LPX_DB_VERSION = 7;
+const LPX_DB_VERSION = 8;
 
 function lpx_exec_sql(string $sql): void
 {
@@ -143,6 +143,30 @@ ALTER TABLE posts ADD COLUMN source VARCHAR(20) NOT NULL DEFAULT 'manual'
             q('UPDATE posts SET seo_title = ?, seo_desc = ? WHERE slug = ?', [$t, $d, $slug]);
         }
         set_setting('db_version', '7');
+    }
+
+    if ($v < 8) {
+        // old-site .html addresses Google still crawls (404 in Search Console, 18 Dec)
+        $now = now();
+        foreach ([
+            '/gallery.html' => '/about',
+            '/e-rickshaw.html' => '/products/3-wheeler',
+            '/privacy.html' => '/privacy',
+            '/solar-battery.html' => '/catalogue#cat-inv',
+            '/medical-application.html' => '/products/medical',
+            '/about.html' => '/about',
+            '/contact.html' => '/contact',
+            '/home.html' => '/',
+            '/products.html' => '/catalogue',
+            '/inverter-battery.html' => '/catalogue#cat-inv',
+            '/electric-bike-battery.html' => '/products/e-mobility',
+            '/portable-battery.html' => '/products/portable',
+            '/e-cycle.html' => '/products/e-cycle',
+            '/news-media.html' => '/blog',
+        ] as $from => $to) {
+            if (!row('SELECT id FROM redirects WHERE from_path = ?', [$from])) insert('redirects', ['from_path' => $from, 'to_path' => $to, 'code' => 301, 'hits' => 0, 'created_at' => $now]);
+        }
+        set_setting('db_version', '8');
     }
 }
 

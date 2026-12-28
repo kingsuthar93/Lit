@@ -13,5 +13,8 @@
   "pack-2026-c08.json",
   "pack-2026-w52.json",
   "pack-2026-w53.json"
+ ],
+ "updates": [
+  "pack-2026-u01.json"
  ]
 }

@@ -69,10 +69,21 @@ function pack_import(array $pack, string $origin): array
         $title = trim((string) ($a['title'] ?? '')); $bodyIn = (string) ($a['body_html'] ?? '');
         $slug = slugify((string) ($a['slug'] ?? ''));
         if ($title === '' || $bodyIn === '' || $slug === 'item') { $skipped++; $msgs[] = 'Skipped an article with no title, body or web address.'; continue; }
-        if (row('SELECT id FROM posts WHERE slug = ?', [$slug])) { $skipped++; $msgs[] = 'Already on the site: /blog/' . $slug; continue; }
+        $existing = row('SELECT id, source, published_at FROM posts WHERE slug = ?', [$slug]);
         $body = ai_clean_links(preg_replace('~</?h1[^>]*>~i', '', lpx_safe_html($bodyIn)), array_merge(ai_links(), ['/blog/' . $slug]));
         $cover = (string) ($a['cover'] ?? '');
         if (!preg_match('~^/uploads/products/[a-z0-9.-]+\.(webp|jpg|png)$~', $cover) || !is_file(LPX_ROOT . $cover)) $cover = '/uploads/products/cat-3w.webp';
+        if ($existing) {
+            // An "update" pack replaces articles that are still waiting to be published; live articles are left alone.
+            if (!empty($pack['update']) && $existing['source'] === 'pack' && $existing['published_at'] && $existing['published_at'] > now()) {
+                update('posts', ['title' => mb_substr($title, 0, 255), 'excerpt' => mb_substr(trim((string) ($a['excerpt'] ?? '')), 0, 400), 'body' => $body, 'cover' => $cover,
+                    'seo_title' => mb_substr(trim((string) ($a['seo_title'] ?? '')), 0, 255), 'seo_desc' => mb_substr(trim((string) ($a['seo_desc'] ?? '')), 0, 255), 'updated_at' => now()], (int) $existing['id']);
+                $done++;
+                insert('ai_runs', ['keyword_id' => null, 'post_id' => (int) $existing['id'], 'status' => 'ok', 'trigger_by' => $origin, 'message' => 'Updated before publishing: ' . $title, 'created_at' => now()]);
+            } else { $skipped++; $msgs[] = 'Already on the site: /blog/' . $slug; }
+            continue;
+        }
+        if (!empty($pack['update'])) { $skipped++; $msgs[] = 'Update for an article not on the site: /blog/' . $slug; continue; }
         $when = $auto ? pack_next_slot() : null;
         $t = now();
         $postId = insert('posts', [
@@ -132,6 +143,18 @@ function pack_fetch(bool $force = false): array
         [$n] = pack_import($pack, 'github');
         $seen[] = $name; $new++; $articles += $n;
         set_setting('packs_imported', json_encode($seen));
+    }
+    // "updates": packs that improve articles still waiting to be published (pack_import update mode)
+    $seenU = json_decode(setting('updates_imported', '[]'), true) ?: [];
+    foreach (($index['updates'] ?? []) as $name) {
+        $name = (string) $name;
+        if (!preg_match('~^[A-Za-z0-9._-]+\.json$~', $name) || in_array($name, $seenU, true)) continue;
+        $pack = json_decode(pack_http_get($base . $name), true);
+        if (!is_array($pack)) throw new RuntimeException($name . ' is not valid JSON.');
+        $pack['update'] = true;
+        [$n] = pack_import($pack, 'github');
+        $seenU[] = $name; $new++; $articles += $n;
+        set_setting('updates_imported', json_encode($seenU));
     }
     return ['checked' => true, 'new_packs' => $new, 'articles' => $articles];
 }

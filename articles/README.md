@@ -46,3 +46,8 @@ any pack it has not seen. Each article is given the next free publish slot
 Source: `src/c1_erickshaw.py` … `src/c5_business_other.py` (helpers in `src/cluster_common.py`).
 They are ordered so an article is published after the articles it links to.
 The site publishes them at the "Articles per week / Most per day" settings (10 / 2 from DB v6).
+
+## Update packs (`updates` in index.json)
+A pack listed under `updates` (not `packs`) replaces articles that are already queued on the site but not yet
+published, matched by slug. Live articles are never changed. Needs site version 1.4.0 or later.
+`pack-2026-u01.json`: longer versions (1,200+ words, 2+ tables, 6 FAQs) of 20 queued cluster articles.

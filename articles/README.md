@@ -36,7 +36,10 @@ any pack it has not seen. Each article is given the next free publish slot
   skip any keyword already used in an earlier pack.
 - Links: only to site paths (e.g. `/products/3-wheeler`, `/catalogue#cat-inv`, `/blog/<slug>`).
   The website removes any other link.
-- 250–1,000 words (answer the search first, no padding), short paragraphs, H2 sections, one table or list, an FAQ (`<h2>FAQ</h2>` + 3 `<h3>` questions).
+- 1,200–1,800 words. Answer the search in the first two short paragraphs, then go deeper; no padding or repetition.
+- Easy to read: paragraphs of 2–3 sentences, an H2 every 150–250 words, bullet lists for steps and checklists, bold for the key number or answer.
+- At least 2 tables (`<table>` with a header row), e.g. sizes/specs, a comparison, costs or backup hours, a do/don't or problem/cause/fix table.
+- FAQ at the end: `<h2>FAQ</h2>` + 5–6 `<h3>` questions written the way people search, each answered in 1–2 plain sentences that start with the answer (yes/no, the number, or the choice).
 
 ## Keyword cluster packs (`pack-2026-c01` … `c08`)
 79 articles built from the top-2000 search list, one article per group of related searches.

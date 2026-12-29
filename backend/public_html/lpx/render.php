@@ -131,7 +131,7 @@ function lpx_service_chrome(string $html): string
     $rev = setting('google_review_url') ?: 'https://search.google.com/local/writereview?placeid=ChIJ6Y20K6lNETkRnGAPpQFkybE';
     $html = str_replace('https://search.google.com/local/writereview?placeid=ChIJ6Y20K6lNETkRnGAPpQFkybE', e($rev), $html);
     $html = str_replace('<li><a href="/contact">Contact</a></li></ul>', '<li><a href="/contact">Contact</a></li><li><a href="' . e($rev) . '" target="_blank" rel="noopener">Review us on Google ★</a></li></ul>', $html);
-    $html = str_replace('<li><a href="/about">About</a></li><li><a href="/lithium-battery-manufacturer-india">', '<li><a href="/about">About</a></li><li><a href="/service">Service &amp; warranty</a></li><li><a href="/exports">Exports</a></li><li><a href="/lithium-battery-manufacturer-india">', $html);
+    $html = str_replace('<li><a href="/about">About</a></li><li><a href="/lithium-battery-manufacturer-india">', '<li><a href="/about">About</a></li><li><a href="/service">Service &amp; warranty</a></li><li><a href="/exports">Exports</a></li><li><a href="/ev-battery-dealership">EV battery dealership</a></li><li><a href="/lithium-battery-manufacturer-india">', $html);
 
     $strip = '<div class="lx-svc" role="region" aria-label="Service and warranty helpline"><div class="wrap">'
         . '<b>' . $ic['tool'] . '<span><span class="lbl-long">Service &amp; </span>warranty claims</span></b>'
@@ -377,7 +377,7 @@ function lpx_dealers_page(string $state = '', ?string $msg = null): string
         . '<input type="hidden" name="_t" value="' . time() . '">'
         . '<button class="btn btn-coral" type="submit">Send application</button>'
         . '<small style="color:#65788a">Or WhatsApp our sales team: <a href="https://wa.me/' . $wa . '" target="_blank" rel="noopener">' . e(lpx_fmt_mobile($wa)) . '</a></small></form>'
-        . '<div class="lp-perks"><div class="lp-perk"><b>Dealer pricing</b><span>Margins that work for your shop, with clear price lists.</span></div><div class="lp-perk"><b>Factory warranty support</b><span>Direct service help from our Sirsa plant.</span></div><div class="lp-perk"><b>Marketing material</b><span>Shop boards, brochures and an online catalogue you can share.</span></div><div class="lp-perk"><b>Fast dispatch</b><span>Common e-rickshaw and inverter packs ready to ship.</span></div></div>'
+        . '<div class="lp-perks"><div class="lp-perk"><b>Dealer pricing</b><span>Margins that work for your shop, with clear price lists.</span></div><div class="lp-perk"><b>Factory warranty support</b><span>Direct service help from our Sirsa plant.</span></div><div class="lp-perk"><b>Marketing material</b><span>Shop boards, brochures and an online catalogue you can share.</span></div><div class="lp-perk"><b>Fast dispatch</b><span>Common e-rickshaw and inverter packs ready to ship.</span></div><div class="lp-perk" style="border-color:#ee5c5e"><b>EV battery dealership</b><span>Exclusive territory, low investment and high margins for e-rickshaw and scooter batteries. <a href="/ev-battery-dealership" style="color:#ee5c5e;font-weight:700">See the programme →</a></span></div></div>'
         . '</div></section>'
         . ($cards ? '<section class="lp-sec" style="padding-top:0"><div class="wrap"><h2 class="lp-h2">Find a dealer near you</h2><div class="lp-dl">' . $cards . '</div></div></section>' : '');
     $seo = row('SELECT * FROM seo_pages WHERE path = ?', ['/dealers']) ?: [];
@@ -609,6 +609,8 @@ function lpx_sitemap(): string
     $add('/dealers', now(), '0.5');
     $add('/service', now(), '0.7');
     $add('/exports', now(), '0.6');
+    $add('/ev-battery-dealership', now(), '0.8');
+    try { foreach (rows('SELECT slug, updated_at, publish_at FROM dealer_cities WHERE publish_at <= ? ORDER BY id', [now()]) as $c) $add('/ev-battery-dealership/' . $c['slug'], max((string) $c['updated_at'], (string) $c['publish_at']), '0.7'); } catch (Throwable $e) {}
     foreach (rows("SELECT slug, updated_at FROM posts WHERE status = 'published' AND published_at <= ? ORDER BY published_at DESC", [now()]) as $p) $add('/blog/' . $p['slug'], $p['updated_at'], '0.5');
     return $x . '</urlset>';
 }

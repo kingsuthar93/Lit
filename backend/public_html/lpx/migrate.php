@@ -2,7 +2,7 @@
 /** Database upgrades after the first install. Safe to call on every admin load. */
 declare(strict_types=1);
 
-const LPX_DB_VERSION = 9;
+const LPX_DB_VERSION = 10;
 
 function lpx_exec_sql(string $sql): void
 {
@@ -176,6 +176,35 @@ ALTER TABLE posts ADD COLUMN source VARCHAR(20) NOT NULL DEFAULT 'manual'
         set_setting('notify_emails', implode(', ', $to));
         @unlink(LPX_DIR . '/cache/catalogue.html');
         set_setting('db_version', '9');
+    }
+
+    if ($v < 10) {
+        // EV battery dealership city pages
+        lpx_exec_sql("
+CREATE TABLE dealer_cities (
+  id INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+  slug VARCHAR(120) NOT NULL,
+  city VARCHAR(120) NOT NULL,
+  state VARCHAR(120) NOT NULL DEFAULT '',
+  state_slug VARCHAR(120) NOT NULL DEFAULT '',
+  tier VARCHAR(10) NOT NULL DEFAULT '',
+  seo_title VARCHAR(255) NOT NULL DEFAULT '',
+  seo_desc VARCHAR(255) NOT NULL DEFAULT '',
+  h1 VARCHAR(255) NOT NULL DEFAULT '',
+  intro VARCHAR(600) NOT NULL DEFAULT '',
+  body MEDIUMTEXT NULL,
+  nearby TEXT NULL,
+  faq MEDIUMTEXT NULL,
+  banner VARCHAR(255) NOT NULL DEFAULT '',
+  publish_at DATETIME NOT NULL,
+  created_at DATETIME NOT NULL,
+  updated_at DATETIME NOT NULL
+);
+CREATE UNIQUE INDEX dealer_cities_slug ON dealer_cities (slug)");
+        foreach (['/dealership' => '/ev-battery-dealership', '/ev-dealership' => '/ev-battery-dealership', '/lithium-battery-dealership' => '/ev-battery-dealership'] as $from => $to) {
+            if (!row('SELECT id FROM redirects WHERE from_path = ?', [$from])) insert('redirects', ['from_path' => $from, 'to_path' => $to, 'code' => 301, 'hits' => 0, 'created_at' => now()]);
+        }
+        set_setting('db_version', '10');
     }
 }
 

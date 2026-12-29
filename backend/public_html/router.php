@@ -98,6 +98,22 @@ try {
         lpx_send($path === '/service' ? lpx_service_page($msg) : lpx_exports_page($msg), 200, 'text/html; charset=UTF-8', $msg ? 0 : 300);
     }
 
+    if ($path === '/ev-battery-dealership' || strpos($path, '/ev-battery-dealership/') === 0) {
+        require_once __DIR__ . '/lpx/dealership.php';
+        $slug = trim(substr($path, strlen('/ev-battery-dealership')), '/');
+        $c = $slug === '' ? null : row('SELECT * FROM dealer_cities WHERE slug = ? AND publish_at <= ?', [$slug, now()]);
+        if ($slug === '' || $c) {
+            $msg = null;
+            if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+                require __DIR__ . '/lpx/intake.php';
+                $in = $_POST;
+                $in['notes'] = trim('Applied from ' . $path . "\n" . (string) ($in['notes'] ?? ''));
+                $msg = lpx_dealer_apply($in);
+            }
+            lpx_send($c ? lpx_dealership_city($c, $msg) : lpx_dealership_main($msg), 200, 'text/html; charset=UTF-8', $msg ? 0 : 300);
+        }
+    }
+
     if ($path === '/dealers') {
         $msg = null;
         if ($_SERVER['REQUEST_METHOD'] === 'POST') {

@@ -1,0 +1,430 @@
+{
+ "note": "Order in which dealership city pages are written, 15 a week. West Bengal batch (cities-2026-wb.json) is already done.",
+ "cities": [
+  {
+   "city": "Patna",
+   "state": "Bihar",
+   "tier": "2"
+  },
+  {
+   "city": "Gaya",
+   "state": "Bihar",
+   "tier": "2"
+  },
+  {
+   "city": "Muzaffarpur",
+   "state": "Bihar",
+   "tier": "2"
+  },
+  {
+   "city": "Bhagalpur",
+   "state": "Bihar",
+   "tier": "2"
+  },
+  {
+   "city": "Ranchi",
+   "state": "Jharkhand",
+   "tier": "2"
+  },
+  {
+   "city": "Jamshedpur",
+   "state": "Jharkhand",
+   "tier": "2"
+  },
+  {
+   "city": "Dhanbad",
+   "state": "Jharkhand",
+   "tier": "2"
+  },
+  {
+   "city": "Bokaro Steel City",
+   "state": "Jharkhand",
+   "tier": "2"
+  },
+  {
+   "city": "Guwahati",
+   "state": "Assam",
+   "tier": "2"
+  },
+  {
+   "city": "Bhubaneswar",
+   "state": "Odisha",
+   "tier": "2"
+  },
+  {
+   "city": "Cuttack",
+   "state": "Odisha",
+   "tier": "2"
+  },
+  {
+   "city": "Rourkela",
+   "state": "Odisha",
+   "tier": "2"
+  },
+  {
+   "city": "Delhi",
+   "state": "Delhi",
+   "tier": "1"
+  },
+  {
+   "city": "Noida",
+   "state": "Uttar Pradesh",
+   "tier": "2"
+  },
+  {
+   "city": "Ghaziabad",
+   "state": "Uttar Pradesh",
+   "tier": "2"
+  },
+  {
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "tier": "2"
+  },
+  {
+   "city": "Kanpur",
+   "state": "Uttar Pradesh",
+   "tier": "2"
+  },
+  {
+   "city": "Varanasi",
+   "state": "Uttar Pradesh",
+   "tier": "2"
+  },
+  {
+   "city": "Prayagraj",
+   "state": "Uttar Pradesh",
+   "tier": "2"
+  },
+  {
+   "city": "Gorakhpur",
+   "state": "Uttar Pradesh",
+   "tier": "2"
+  },
+  {
+   "city": "Agra",
+   "state": "Uttar Pradesh",
+   "tier": "2"
+  },
+  {
+   "city": "Meerut",
+   "state": "Uttar Pradesh",
+   "tier": "2"
+  },
+  {
+   "city": "Bareilly",
+   "state": "Uttar Pradesh",
+   "tier": "2"
+  },
+  {
+   "city": "Aligarh",
+   "state": "Uttar Pradesh",
+   "tier": "2"
+  },
+  {
+   "city": "Moradabad",
+   "state": "Uttar Pradesh",
+   "tier": "2"
+  },
+  {
+   "city": "Gurugram",
+   "state": "Haryana",
+   "tier": "2"
+  },
+  {
+   "city": "Faridabad",
+   "state": "Haryana",
+   "tier": "2"
+  },
+  {
+   "city": "Hisar",
+   "state": "Haryana",
+   "tier": "2"
+  },
+  {
+   "city": "Rohtak",
+   "state": "Haryana",
+   "tier": "2"
+  },
+  {
+   "city": "Panipat",
+   "state": "Haryana",
+   "tier": "2"
+  },
+  {
+   "city": "Karnal",
+   "state": "Haryana",
+   "tier": "2"
+  },
+  {
+   "city": "Sirsa",
+   "state": "Haryana",
+   "tier": "3"
+  },
+  {
+   "city": "Jaipur",
+   "state": "Rajasthan",
+   "tier": "2"
+  },
+  {
+   "city": "Jodhpur",
+   "state": "Rajasthan",
+   "tier": "2"
+  },
+  {
+   "city": "Kota",
+   "state": "Rajasthan",
+   "tier": "2"
+  },
+  {
+   "city": "Bikaner",
+   "state": "Rajasthan",
+   "tier": "2"
+  },
+  {
+   "city": "Ajmer",
+   "state": "Rajasthan",
+   "tier": "2"
+  },
+  {
+   "city": "Udaipur",
+   "state": "Rajasthan",
+   "tier": "2"
+  },
+  {
+   "city": "Chandigarh",
+   "state": "Chandigarh",
+   "tier": "2"
+  },
+  {
+   "city": "Ludhiana",
+   "state": "Punjab",
+   "tier": "2"
+  },
+  {
+   "city": "Amritsar",
+   "state": "Punjab",
+   "tier": "2"
+  },
+  {
+   "city": "Jalandhar",
+   "state": "Punjab",
+   "tier": "2"
+  },
+  {
+   "city": "Patiala",
+   "state": "Punjab",
+   "tier": "2"
+  },
+  {
+   "city": "Dehradun",
+   "state": "Uttarakhand",
+   "tier": "2"
+  },
+  {
+   "city": "Jammu",
+   "state": "Jammu and Kashmir",
+   "tier": "2"
+  },
+  {
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "tier": "1"
+  },
+  {
+   "city": "Pune",
+   "state": "Maharashtra",
+   "tier": "1"
+  },
+  {
+   "city": "Nagpur",
+   "state": "Maharashtra",
+   "tier": "2"
+  },
+  {
+   "city": "Nashik",
+   "state": "Maharashtra",
+   "tier": "2"
+  },
+  {
+   "city": "Aurangabad",
+   "state": "Maharashtra",
+   "tier": "2"
+  },
+  {
+   "city": "Ahmedabad",
+   "state": "Gujarat",
+   "tier": "1"
+  },
+  {
+   "city": "Surat",
+   "state": "Gujarat",
+   "tier": "2"
+  },
+  {
+   "city": "Vadodara",
+   "state": "Gujarat",
+   "tier": "2"
+  },
+  {
+   "city": "Rajkot",
+   "state": "Gujarat",
+   "tier": "2"
+  },
+  {
+   "city": "Indore",
+   "state": "Madhya Pradesh",
+   "tier": "2"
+  },
+  {
+   "city": "Bhopal",
+   "state": "Madhya Pradesh",
+   "tier": "2"
+  },
+  {
+   "city": "Jabalpur",
+   "state": "Madhya Pradesh",
+   "tier": "2"
+  },
+  {
+   "city": "Gwalior",
+   "state": "Madhya Pradesh",
+   "tier": "2"
+  },
+  {
+   "city": "Raipur",
+   "state": "Chhattisgarh",
+   "tier": "2"
+  },
+  {
+   "city": "Bilaspur",
+   "state": "Chhattisgarh",
+   "tier": "2"
+  },
+  {
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "tier": "1"
+  },
+  {
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "tier": "1"
+  },
+  {
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "tier": "1"
+  },
+  {
+   "city": "Coimbatore",
+   "state": "Tamil Nadu",
+   "tier": "2"
+  },
+  {
+   "city": "Madurai",
+   "state": "Tamil Nadu",
+   "tier": "2"
+  },
+  {
+   "city": "Tiruchirappalli",
+   "state": "Tamil Nadu",
+   "tier": "2"
+  },
+  {
+   "city": "Salem",
+   "state": "Tamil Nadu",
+   "tier": "2"
+  },
+  {
+   "city": "Kochi",
+   "state": "Kerala",
+   "tier": "2"
+  },
+  {
+   "city": "Thiruvananthapuram",
+   "state": "Kerala",
+   "tier": "2"
+  },
+  {
+   "city": "Kozhikode",
+   "state": "Kerala",
+   "tier": "2"
+  },
+  {
+   "city": "Visakhapatnam",
+   "state": "Andhra Pradesh",
+   "tier": "2"
+  },
+  {
+   "city": "Vijayawada",
+   "state": "Andhra Pradesh",
+   "tier": "2"
+  },
+  {
+   "city": "Guntur",
+   "state": "Andhra Pradesh",
+   "tier": "2"
+  },
+  {
+   "city": "Warangal",
+   "state": "Telangana",
+   "tier": "2"
+  },
+  {
+   "city": "Mysuru",
+   "state": "Karnataka",
+   "tier": "2"
+  },
+  {
+   "city": "Hubballi-Dharwad",
+   "state": "Karnataka",
+   "tier": "2"
+  },
+  {
+   "city": "Mangaluru",
+   "state": "Karnataka",
+   "tier": "2"
+  },
+  {
+   "city": "Belagavi",
+   "state": "Karnataka",
+   "tier": "2"
+  },
+  {
+   "city": "Puducherry",
+   "state": "Puducherry",
+   "tier": "2"
+  },
+  {
+   "city": "Goa (Panaji)",
+   "state": "Goa",
+   "tier": "2"
+  },
+  {
+   "city": "Srinagar",
+   "state": "Jammu and Kashmir",
+   "tier": "2"
+  },
+  {
+   "city": "Shimla",
+   "state": "Himachal Pradesh",
+   "tier": "2"
+  },
+  {
+   "city": "Agartala",
+   "state": "Tripura",
+   "tier": "2"
+  },
+  {
+   "city": "Imphal",
+   "state": "Manipur",
+   "tier": "2"
+  },
+  {
+   "city": "Shillong",
+   "state": "Meghalaya",
+   "tier": "2"
+  }
+ ]
+}

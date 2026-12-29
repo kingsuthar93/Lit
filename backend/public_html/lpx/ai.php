@@ -156,6 +156,18 @@ function pack_fetch(bool $force = false): array
         $seenU[] = $name; $new++; $articles += $n;
         set_setting('updates_imported', json_encode($seenU));
     }
+    // "cities": dealership city pages
+    $seenC = json_decode(setting('cities_imported', '[]'), true) ?: [];
+    foreach (($index['cities'] ?? []) as $name) {
+        $name = (string) $name;
+        if (!preg_match('~^[A-Za-z0-9._-]+\\.json$~', $name) || in_array($name, $seenC, true)) continue;
+        $pack = json_decode(pack_http_get($base . $name), true);
+        if (!is_array($pack)) throw new RuntimeException($name . ' is not valid JSON.');
+        require_once LPX_DIR . '/dealership.php';
+        lpx_cities_import($pack);
+        $seenC[] = $name; $new++;
+        set_setting('cities_imported', json_encode($seenC));
+    }
     return ['checked' => true, 'new_packs' => $new, 'articles' => $articles];
 }
 

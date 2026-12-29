@@ -51,3 +51,13 @@ The site publishes them at the "Articles per week / Most per day" settings (10 /
 A pack listed under `updates` (not `packs`) replaces articles that are already queued on the site but not yet
 published, matched by slug. Live articles are never changed. Needs site version 1.4.0 or later.
 `pack-2026-u01.json`: longer versions (1,200+ words, 2+ tables, 6 FAQs) of 20 queued cluster articles.
+
+## Dealership city pages (`cities` in index.json)
+Files listed under `cities` add or update city pages at /ev-battery-dealership/<slug> (site 1.5.0+).
+Shape: see `cities-2026-wb.json`; generator `src/cities_wb.py`. Each city: slug, city, state, state_slug, tier,
+seo_title (≤60, ends "| Litpax"), seo_desc (120–155), lead, local_html (h2 sections, ≥1 table, local facts only),
+nearby (8–12 real nearby towns/areas), faq (3 city-specific [q, a]), banner (/uploads/dealer/*.jpg), publish_at.
+Order of remaining cities: `cities-queue.json`, 15 a week. Facts: geography and well-known city roles only;
+never invent statistics, dealer counts, local laws or subsidies; never name competitors.
+Dealer offer to state: exclusive territory, low starting investment, high dealer margins (no figures),
+training and marketing support, factory warranty support, 24×7 service helpline.

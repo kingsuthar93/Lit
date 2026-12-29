@@ -104,7 +104,7 @@ function lpx_seed(): void
         'whatsapp_sales' => '919729082922',
         'whatsapp_care'  => '917988982922',
         'email_main'     => 'info@litpaxtechnology.com',
-        'notify_emails'  => 'info@litpaxtechnology.com',
+        'notify_emails'  => 'crm@litpaxtechnology.com, info@litpaxtechnology.com',
         'address'        => '72B HSIIDC Industrial Area, Hisar Road, Sirsa – 125055, Haryana, India',
         'banner_on'      => '0',
         'banner_text'    => '',

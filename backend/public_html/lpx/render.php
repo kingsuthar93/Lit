@@ -455,7 +455,7 @@ function lpx_exports_page(?string $msg = null): string
     $cats = ['E-rickshaw / e-loader batteries (LiFePO4)', 'Electric scooter & bike batteries', 'Inverter & solar batteries (LiFePO4)', 'E-cycle batteries', 'Portable power', 'Medical batteries', 'Custom battery packs'];
     $opt = '<option value="">Choose…</option>'; foreach ($cats as $c) $opt .= '<option>' . e($c) . '</option>';
     $note = $msg === 'ok' ? '<p class="lp-ok" role="status">Thank you. Your export enquiry has reached our team. We will reply by email or WhatsApp within 2 working days.</p>' : ($msg ? '<p class="lp-err" role="alert">' . e($msg) . '</p>' : '');
-    $main = lpx_hero('Exports', 'Lithium batteries made in India, <span class="acc">for buyers worldwide</span>', 'Litpax designs, assembles and tests LiFePO₄ and lithium-ion battery packs in Sirsa, India, for importers, distributors and OEMs outside India.', ['' => 'Exports'])
+    $main = lpx_hero('Exports', 'Lithium batteries made in India, <span class="acc">for buyers worldwide</span>', 'Litpax designs, assembles and tests LiFePO₄ and lithium-ion battery packs in Sirsa, India, for importers, distributors and OEMs in Nepal, Africa and other markets.', ['' => 'Exports'])
         . '<section class="lp-sec"><div class="wrap"><span class="eyebrow">What we can supply</span><h2 class="lp-h2">Battery packs we build for you</h2>'
         . '<div class="lp-grid ex-grid">'
         . '<a class="lp-card" href="/products/3-wheeler"><div class="bd"><small>LiFePO₄ · 51.2V, 60V</small><h3>E-rickshaw &amp; e-loader</h3><p>Long-life packs for three-wheelers and cargo loaders.</p></div></a>'
@@ -464,6 +464,12 @@ function lpx_exports_page(?string $msg = null): string
         . '<a class="lp-card" href="/products/e-cycle"><div class="bd"><small>25.6V, 36V</small><h3>E-cycle</h3><p>Batteries for electric bicycles.</p></div></a>'
         . '<a class="lp-card" href="/products/medical"><div class="bd"><small>3.2V to 14.8V</small><h3>Medical &amp; devices</h3><p>Small packs for medical and portable equipment.</p></div></a>'
         . '<a class="lp-card" href="/products/custom"><div class="bd"><small>NMC or LiFePO₄</small><h3>Custom packs</h3><p>Your voltage, capacity, connector and case.</p></div></a>'
+        . '</div></div></section>'
+        . '<section class="lp-sec" style="padding-top:0"><div class="wrap"><span class="eyebrow">Export markets</span><h2 class="lp-h2">Where we supply</h2>'
+        . '<div class="ex-mk">'
+        . '<div class="ex-m"><h3>Nepal</h3><p>Overland supply from North India for distributors, dealers and fleet operators. E-rickshaw, electric scooter, inverter and solar batteries, plus custom packs.</p></div>'
+        . '<div class="ex-m"><h3>Africa</h3><p>Sea shipments from Indian ports for importers and distributors. Solar and inverter storage, e-mobility batteries and custom packs for African markets.</p></div>'
+        . '<div class="ex-m"><h3>Other countries</h3><p>Importers and OEMs elsewhere are welcome to send their requirement. We confirm the pack design, documents and shipping terms with you.</p></div>'
         . '</div></div></section>'
         . '<section class="lp-sec" style="padding-top:0"><div class="wrap"><span class="eyebrow">Working with Litpax</span><h2 class="lp-h2">How an export order works</h2>'
         . '<ol class="sv-steps"><li><b>Send your requirement</b><span>Application, voltage and capacity, quantity, destination country and any standards your market needs.</span></li>'
@@ -492,11 +498,12 @@ function lpx_exports_page(?string $msg = null): string
 .sv-steps li{counter-increment:s;background:#fff;border:1px solid #e0e6eb;border-radius:18px;padding:20px}
 .sv-steps li::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#ee5c5e;color:#fff;font-weight:700;margin-bottom:12px}
 .sv-steps b{display:block;color:#061c38;font-size:17px;margin-bottom:6px}.sv-steps span{color:#65788a;font-size:14.5px;line-height:1.55}
+.ex-mk{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}.ex-m{background:#fff;border:1px solid #e0e6eb;border-radius:18px;padding:20px}.ex-m h3{margin:0 0 8px;color:#061c38;font-size:20px}.ex-m p{margin:0;color:#65788a;font-size:15px;line-height:1.55}
 .ex-grid{margin-top:20px}.ex-facts{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}.ex-facts div{background:#061c38;color:#fff;border-radius:16px;padding:16px 18px}.ex-facts b{display:block;color:#b8d9ee;font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px}.ex-facts span{font-size:15px;line-height:1.45}
 .lp-h2{font-size:clamp(26px,3vw,36px);line-height:1.15;color:#061c38;margin:8px 0 0}
-@media (max-width:900px){.sv-steps,.ex-facts{grid-template-columns:1fr 1fr}}
-@media (max-width:640px){.sv-steps,.ex-facts{grid-template-columns:1fr}}';
-    $meta = ['title' => 'Lithium Battery Exporter from India | Litpax Technology', 'description' => 'Export enquiries for LiFePO4 and lithium-ion battery packs made in India: e-rickshaw, EV, inverter and solar, medical and custom packs from Litpax, Sirsa.'];
+@media (max-width:900px){.sv-steps,.ex-facts,.ex-mk{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.sv-steps,.ex-facts,.ex-mk{grid-template-columns:1fr}}';
+    $meta = ['title' => 'Lithium Battery Exporter from India | Litpax Technology', 'description' => 'Lithium battery exporter from India to Nepal, Africa and more: LiFePO4 and lithium-ion e-rickshaw, EV, inverter, solar and custom packs from Litpax, Sirsa.'];
     $meta['jsonld'] = [lpx_breadcrumb('/exports', 'Exports')];
     return lpx_page('/exports', $meta, $main, $css);
 }

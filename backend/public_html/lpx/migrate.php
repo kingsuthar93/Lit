@@ -2,7 +2,7 @@
 /** Database upgrades after the first install. Safe to call on every admin load. */
 declare(strict_types=1);
 
-const LPX_DB_VERSION = 8;
+const LPX_DB_VERSION = 9;
 
 function lpx_exec_sql(string $sql): void
 {
@@ -167,6 +167,15 @@ ALTER TABLE posts ADD COLUMN source VARCHAR(20) NOT NULL DEFAULT 'manual'
             if (!row('SELECT id FROM redirects WHERE from_path = ?', [$from])) insert('redirects', ['from_path' => $from, 'to_path' => $to, 'code' => 301, 'hits' => 0, 'created_at' => $now]);
         }
         set_setting('db_version', '8');
+    }
+
+    if ($v < 9) {
+        // form enquiries also go to the CRM inbox
+        $to = array_filter(array_map('trim', explode(',', setting('notify_emails'))));
+        if (!in_array('crm@litpaxtechnology.com', array_map('strtolower', $to), true)) array_unshift($to, 'crm@litpaxtechnology.com');
+        set_setting('notify_emails', implode(', ', $to));
+        @unlink(LPX_DIR . '/cache/catalogue.html');
+        set_setting('db_version', '9');
     }
 }
 

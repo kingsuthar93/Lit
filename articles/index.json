@@ -18,6 +18,7 @@
   "pack-2026-u01.json"
  ],
  "cities": [
-  "cities-2026-wb.json"
+  "cities-2026-wb.json",
+  "cities-2026-w53.json"
  ]
 }

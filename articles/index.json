@@ -12,10 +12,12 @@
   "pack-2026-c07.json",
   "pack-2026-c08.json",
   "pack-2026-w52.json",
-  "pack-2026-w53.json"
+  "pack-2026-w53.json",
+  "pack-2027-w01.json"
  ],
  "updates": [
-  "pack-2026-u01.json"
+  "pack-2026-u01.json",
+  "pack-2026-u02.json"
  ],
  "cities": [
   "cities-2026-wb.json",
